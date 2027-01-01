@@ -1,0 +1,116 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 50,
+  "frames": 320,
+  "cut": 160,
+  "seconds": 6.4,
+  "side": [
+    800,
+    959
+  ],
+  "onboard": [
+    1114,
+    1273
+  ],
+  "wet_side": [
+    856,
+    959
+  ],
+  "wet_onboard_stage": [
+    0,
+    159
+  ],
+  "matched_dry": 107,
+  "dry_sha256": "a05f8203be7dac005e14fbf1192f829f16e600a46cd740ad7bb932f3529fc408",
+  "wipe_source_sha256": "09965d753a69f0d9c94f8950897de7a4382954db98429f6fd21d22683667561a",
+  "wipe_compiled_input_sha256": "ceafcdbbbe93698365e9e5d34ced1b378b7bd052a61e35a764f23e3eee92554c",
+  "audio_sha256": "7f304fb1ca8c58e0c2de75013f33e608a600419c9c3186f87b6962af99e51f36",
+  "wet_frames": 264,
+  "wet_shutters": 2112,
+  "shutters_per_frame": 8,
+  "spp": 32,
+  "cover_check": {
+    "stage_sha256": "2b5e13ffe57b57f67c1579551a57e0242b1e7fad1512db91117b9387a26b29bb",
+    "initial": "85411358cc51c867270cb7a11f32170fb85af7815741941f21f3de78e5a96610",
+    "repaired": "7119d721892c478fef79225d19b9cc7eabe21d6e4cb32e671d4d73ce1bf9664d",
+    "source": 1115,
+    "same_layer": true,
+    "bytes": 304419066
+  },
+  "reference": {
+    "onboard": {
+      "reference_frame": 1115,
+      "parameters": {
+        "albedo": 0.387,
+        "extinction": 0.56,
+        "droplet_fraction": 1.4,
+        "spread": 0.93,
+        "contrast": 1.22,
+        "optical": 3.25,
+        "cover": "bhxcover30",
+        "cover_scale": 1.8,
+        "cover_blur": 0.037,
+        "cover_curve": 0.31
+      },
+      "renderer": {
+        "camera": "/World/Cars/W09_44/ReplayCam",
+        "size": [
+          2688,
+          1512
+        ],
+        "mode": "PathTracing",
+        "aov": "HdrColor",
+        "spp": 32,
+        "bounces": 3,
+        "denoise": true
+      },
+      "engine": [
+        0,
+        7,
+        0
+      ],
+      "shutter_seconds": 0.0095,
+      "rgb_sha256": "916f2c528af7fd1bf58d6ea3b57e9045d5ec7d2f97d93171a2eb5222a4410ff7",
+      "sha256": "2238a794e9fc58093c6a432d86fb0f532d4b0a9f845fb6089d75359f09b077c1"
+    },
+    "side": {
+      "reference_frame": 947,
+      "parameters": {
+        "albedo": 0.477,
+        "extinction": 0.79,
+        "droplet_fraction": 2.5,
+        "spread": 0.86,
+        "contrast": 1.64,
+        "optical": 4.25,
+        "skins": {
+          "diffuse": 0.22,
+          "roughness": 0.054,
+          "density": 1.55,
+          "fraction": 0.37,
+          "max_radius": 1.22
+        }
+      },
+      "renderer": {
+        "camera": "/World/ShotCam",
+        "size": [
+          1920,
+          1080
+        ],
+        "mode": "PathTracing",
+        "aov": "HdrColor",
+        "spp": 32,
+        "bounces": 8,
+        "denoise": true
+      },
+      "engine": [
+        0,
+        7,
+        0
+      ],
+      "shutter_seconds": 0.008,
+      "rgb_sha256": "ce7214a3c404f6c9448b84f14d4c4a64c692da2596b0c78cb41c5174223ec3b7",
+      "sha256": "ec991fd271c5a9aa6b681b9a43615671af98e9e2b5da6942ca26090545f9761a"
+    }
+  }
+}

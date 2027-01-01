@@ -1,0 +1,28 @@
+{
+  "physics": "demo.npz",
+  "links": "demo_links.npz",
+  "check": "control layers with empty static component trees",
+  "tires": "wet",
+  "step": 1,
+  "usd": [
+    0,
+    26,
+    5
+  ],
+  "samples": {
+    "W09_44": {
+      "frames": 1080,
+      "rods": 25920,
+      "peak": {
+        "hub_m": 9.971933995981751e-08,
+        "upright_rotation": 3.79665796174261e-08,
+        "spin_rad": 2.842170943040401e-14,
+        "inboard_m": 1.0659329981323352e-07,
+        "outboard_m": 8.994743130557166e-05,
+        "rigid_length_m": 4.634315153850821e-11,
+        "tip_to_upright_m": 8.994743132162428e-05
+      }
+    }
+  },
+  "ok": true
+}

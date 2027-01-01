@@ -1,0 +1,3659 @@
+{
+  "W09_44": {
+    "number": 44,
+    "chassis": "Mercedes-AMG F1 W09 EQ Power+",
+    "constructor": "Mercedes",
+    "usd": "W09_44/car.usd",
+    "default_prim": "/Car",
+    "source": "W09_44/source.json",
+    "source_root": "../apex",
+    "rig_api": "rig.py",
+    "historical_notes": "SOURCES.md",
+    "builder": "build.sh",
+    "path_convention": "file paths relative to cars/manifest.json; prim paths relative to the referenced /Car",
+    "units": "meters",
+    "meters_per_unit": 1,
+    "time_unit": "seconds",
+    "axes": {
+      "forward": "+X",
+      "left": "+Y",
+      "up": "+Z",
+      "handedness": "right"
+    },
+    "origin": "ground below rear axle midpoint at nominal ride height",
+    "body_offset_m": [
+      1.7,
+      0.0,
+      0.29
+    ],
+    "body_offset_direction": "asset origin to physics body frame, expressed in asset axes",
+    "wheelbase_m": 3.725,
+    "track_m": {
+      "front": 1.628,
+      "rear": 1.544
+    },
+    "floor_rake_deg": 0.687516,
+    "overhang_m": {
+      "front": 1.1864,
+      "rear": 0.7045
+    },
+    "chassis_proxy": "Proxies/Chassis",
+    "wheel_order": [
+      "FL",
+      "FR",
+      "RL",
+      "RR"
+    ],
+    "wheels": {
+      "FL": {
+        "path": "Corners/FL",
+        "center_m": [
+          3.725,
+          0.814,
+          0.32741
+        ],
+        "contact_m": [
+          3.725,
+          0.814,
+          0.0
+        ],
+        "loaded_radius_m": 0.32741,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.305,
+        "section_width_m": 0.372,
+        "rim_diameter_m": 0.3302,
+        "size": "305/670-13",
+        "camber_x_deg": 3.4,
+        "steered": true,
+        "steering_axis": {
+          "point_m": [
+            3.735,
+            0.63,
+            0.20741
+          ],
+          "unit": [
+            -0.08233970178887218,
+            -0.13009672882641843,
+            0.9880764214664698
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/FL/Upright",
+        "axle": "Corners/FL/Upright/Axle",
+        "caliper": "Corners/FL/Upright/Axle/Caliper",
+        "duct": "Corners/FL/Upright/Axle/BrakeDuct",
+        "spin": "Corners/FL/Upright/Axle/Spin",
+        "tire": "Corners/FL/Upright/Axle/Spin/Tire",
+        "rim": "Corners/FL/Upright/Axle/Spin/Rim",
+        "disc": "Corners/FL/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/FL/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/FL/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/FL/Links/UpperForward",
+            "in_m": [
+              3.895,
+              0.078,
+              0.49
+            ],
+            "out_m": [
+              3.71,
+              0.5905,
+              0.50741
+            ],
+            "length_m": 0.5451461805,
+            "apex_label": "front upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/FL/Links/UpperAft",
+            "in_m": [
+              3.305,
+              0.168,
+              0.512
+            ],
+            "out_m": [
+              3.71,
+              0.5905,
+              0.50741
+            ],
+            "length_m": 0.5852796922,
+            "apex_label": "front upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/FL/Links/LowerForward",
+            "in_m": [
+              3.893,
+              0.062,
+              0.386
+            ],
+            "out_m": [
+              3.735,
+              0.63,
+              0.20741
+            ],
+            "length_m": 0.6160214185,
+            "apex_label": "front lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/FL/Links/LowerAft",
+            "in_m": [
+              3.275,
+              0.15,
+              0.376
+            ],
+            "out_m": [
+              3.735,
+              0.63,
+              0.20741
+            ],
+            "length_m": 0.6858735948,
+            "apex_label": "front lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pushrod",
+            "path": "Corners/FL/Links/Pushrod",
+            "in_m": [
+              3.665,
+              0.09,
+              0.54
+            ],
+            "out_m": [
+              3.721,
+              0.6105,
+              0.22841
+            ],
+            "length_m": 0.6092163639,
+            "apex_label": "front pushrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "TrackRod",
+            "path": "Corners/FL/Links/TrackRod",
+            "in_m": [
+              3.975,
+              0.066,
+              0.42
+            ],
+            "out_m": [
+              3.841,
+              0.6085,
+              0.21641
+            ],
+            "length_m": 0.594736192,
+            "apex_label": "front track rod",
+            "inboard_joint": "rack"
+          }
+        ],
+        "services": [
+          {
+            "name": "BrakeLine",
+            "path": "Corners/FL/Services/BrakeLine",
+            "in_m": [
+              3.525,
+              0.12,
+              0.512
+            ],
+            "out_m": [
+              3.699,
+              0.6055,
+              0.44741
+            ],
+            "length_m": 0.5197673692
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/FL/Services/SensorLoom",
+            "in_m": [
+              3.513,
+              0.12,
+              0.512
+            ],
+            "out_m": [
+              3.689,
+              0.6055,
+              0.44741
+            ],
+            "length_m": 0.5204403118
+          }
+        ]
+      },
+      "FR": {
+        "path": "Corners/FR",
+        "center_m": [
+          3.725,
+          -0.814,
+          0.32741
+        ],
+        "contact_m": [
+          3.725,
+          -0.814,
+          0.0
+        ],
+        "loaded_radius_m": 0.32741,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.305,
+        "section_width_m": 0.372,
+        "rim_diameter_m": 0.3302,
+        "size": "305/670-13",
+        "camber_x_deg": -3.4,
+        "steered": true,
+        "steering_axis": {
+          "point_m": [
+            3.735,
+            -0.63,
+            0.20741
+          ],
+          "unit": [
+            -0.08233970178887218,
+            0.13009672882641843,
+            0.9880764214664698
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/FR/Upright",
+        "axle": "Corners/FR/Upright/Axle",
+        "caliper": "Corners/FR/Upright/Axle/Caliper",
+        "duct": "Corners/FR/Upright/Axle/BrakeDuct",
+        "spin": "Corners/FR/Upright/Axle/Spin",
+        "tire": "Corners/FR/Upright/Axle/Spin/Tire",
+        "rim": "Corners/FR/Upright/Axle/Spin/Rim",
+        "disc": "Corners/FR/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/FR/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/FR/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/FR/Links/UpperForward",
+            "in_m": [
+              3.895,
+              -0.078,
+              0.49
+            ],
+            "out_m": [
+              3.71,
+              -0.5905,
+              0.50741
+            ],
+            "length_m": 0.5451461805,
+            "apex_label": "front upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/FR/Links/UpperAft",
+            "in_m": [
+              3.305,
+              -0.168,
+              0.512
+            ],
+            "out_m": [
+              3.71,
+              -0.5905,
+              0.50741
+            ],
+            "length_m": 0.5852796922,
+            "apex_label": "front upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/FR/Links/LowerForward",
+            "in_m": [
+              3.893,
+              -0.062,
+              0.386
+            ],
+            "out_m": [
+              3.735,
+              -0.63,
+              0.20741
+            ],
+            "length_m": 0.6160214185,
+            "apex_label": "front lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/FR/Links/LowerAft",
+            "in_m": [
+              3.275,
+              -0.15,
+              0.376
+            ],
+            "out_m": [
+              3.735,
+              -0.63,
+              0.20741
+            ],
+            "length_m": 0.6858735948,
+            "apex_label": "front lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pushrod",
+            "path": "Corners/FR/Links/Pushrod",
+            "in_m": [
+              3.665,
+              -0.09,
+              0.54
+            ],
+            "out_m": [
+              3.721,
+              -0.6105,
+              0.22841
+            ],
+            "length_m": 0.6092163639,
+            "apex_label": "front pushrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "TrackRod",
+            "path": "Corners/FR/Links/TrackRod",
+            "in_m": [
+              3.975,
+              -0.066,
+              0.42
+            ],
+            "out_m": [
+              3.841,
+              -0.6085,
+              0.21641
+            ],
+            "length_m": 0.594736192,
+            "apex_label": "front track rod",
+            "inboard_joint": "rack"
+          }
+        ],
+        "services": [
+          {
+            "name": "BrakeLine",
+            "path": "Corners/FR/Services/BrakeLine",
+            "in_m": [
+              3.525,
+              -0.12,
+              0.512
+            ],
+            "out_m": [
+              3.699,
+              -0.6055,
+              0.44741
+            ],
+            "length_m": 0.5197673692
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/FR/Services/SensorLoom",
+            "in_m": [
+              3.513,
+              -0.12,
+              0.512
+            ],
+            "out_m": [
+              3.689,
+              -0.6055,
+              0.44741
+            ],
+            "length_m": 0.5204403118
+          }
+        ]
+      },
+      "RL": {
+        "path": "Corners/RL",
+        "center_m": [
+          0.0,
+          0.772,
+          0.326835
+        ],
+        "contact_m": [
+          0.0,
+          0.772,
+          0.0
+        ],
+        "loaded_radius_m": 0.326835,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.405,
+        "section_width_m": 0.456,
+        "rim_diameter_m": 0.3302,
+        "size": "405/670-13",
+        "camber_x_deg": 1.8,
+        "steered": false,
+        "steering_axis": {
+          "point_m": [
+            0.005,
+            0.5938,
+            0.204835
+          ],
+          "unit": [
+            -0.060011878959336816,
+            -0.1623850842429115,
+            0.9849008370385277
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/RL/Upright",
+        "axle": "Corners/RL/Upright/Axle",
+        "caliper": "Corners/RL/Upright/Axle/Caliper",
+        "duct": "Corners/RL/Upright/Axle/BrakeDuct",
+        "spin": "Corners/RL/Upright/Axle/Spin",
+        "tire": "Corners/RL/Upright/Axle/Spin/Tire",
+        "rim": "Corners/RL/Upright/Axle/Spin/Rim",
+        "disc": "Corners/RL/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/RL/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/RL/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/RL/Links/UpperForward",
+            "in_m": [
+              0.475,
+              0.14,
+              0.42
+            ],
+            "out_m": [
+              -0.012,
+              0.5478,
+              0.483835
+            ],
+            "length_m": 0.6383923145,
+            "apex_label": "rear upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/RL/Links/UpperAft",
+            "in_m": [
+              -0.075,
+              0.09,
+              0.46
+            ],
+            "out_m": [
+              -0.012,
+              0.5478,
+              0.483835
+            ],
+            "length_m": 0.4627288053,
+            "apex_label": "rear upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/RL/Links/LowerForward",
+            "in_m": [
+              0.575,
+              0.13,
+              0.214
+            ],
+            "out_m": [
+              0.005,
+              0.5938,
+              0.204835
+            ],
+            "length_m": 0.7349111764,
+            "apex_label": "rear lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/RL/Links/LowerAft",
+            "in_m": [
+              0.005,
+              0.07,
+              0.226
+            ],
+            "out_m": [
+              0.005,
+              0.5938,
+              0.204835
+            ],
+            "length_m": 0.5242274289,
+            "apex_label": "rear lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pullrod",
+            "path": "Corners/RL/Links/Pullrod",
+            "in_m": [
+              0.345,
+              0.13,
+              0.17
+            ],
+            "out_m": [
+              0.025,
+              0.5418,
+              0.453835
+            ],
+            "length_m": 0.5937520924,
+            "apex_label": "rear pullrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "ToeLink",
+            "path": "Corners/RL/Links/ToeLink",
+            "in_m": [
+              -0.155,
+              0.07,
+              0.3
+            ],
+            "out_m": [
+              -0.12,
+              0.5888,
+              0.291835
+            ],
+            "length_m": 0.5200433705,
+            "apex_label": "rear toe link",
+            "inboard_joint": "fixed_ball"
+          }
+        ],
+        "services": [
+          {
+            "name": "Halfshaft",
+            "path": "Corners/RL/Services/Halfshaft",
+            "in_m": [
+              0.065,
+              0.09,
+              0.32
+            ],
+            "out_m": [
+              0.0,
+              0.6038,
+              0.321835
+            ],
+            "length_m": 0.5178984526
+          },
+          {
+            "name": "BrakeLine",
+            "path": "Corners/RL/Services/BrakeLine",
+            "in_m": [
+              0.165,
+              0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              0.5588,
+              0.431835
+            ],
+            "length_m": 0.482785726
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/RL/Services/SensorLoom",
+            "in_m": [
+              0.153,
+              0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              0.5588,
+              0.431835
+            ],
+            "length_m": 0.4779393866
+          }
+        ]
+      },
+      "RR": {
+        "path": "Corners/RR",
+        "center_m": [
+          0.0,
+          -0.772,
+          0.326835
+        ],
+        "contact_m": [
+          0.0,
+          -0.772,
+          0.0
+        ],
+        "loaded_radius_m": 0.326835,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.405,
+        "section_width_m": 0.456,
+        "rim_diameter_m": 0.3302,
+        "size": "405/670-13",
+        "camber_x_deg": -1.8,
+        "steered": false,
+        "steering_axis": {
+          "point_m": [
+            0.005,
+            -0.5938,
+            0.204835
+          ],
+          "unit": [
+            -0.060011878959336816,
+            0.1623850842429115,
+            0.9849008370385277
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/RR/Upright",
+        "axle": "Corners/RR/Upright/Axle",
+        "caliper": "Corners/RR/Upright/Axle/Caliper",
+        "duct": "Corners/RR/Upright/Axle/BrakeDuct",
+        "spin": "Corners/RR/Upright/Axle/Spin",
+        "tire": "Corners/RR/Upright/Axle/Spin/Tire",
+        "rim": "Corners/RR/Upright/Axle/Spin/Rim",
+        "disc": "Corners/RR/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/RR/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/RR/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/RR/Links/UpperForward",
+            "in_m": [
+              0.475,
+              -0.14,
+              0.42
+            ],
+            "out_m": [
+              -0.012,
+              -0.5478,
+              0.483835
+            ],
+            "length_m": 0.6383923145,
+            "apex_label": "rear upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/RR/Links/UpperAft",
+            "in_m": [
+              -0.075,
+              -0.09,
+              0.46
+            ],
+            "out_m": [
+              -0.012,
+              -0.5478,
+              0.483835
+            ],
+            "length_m": 0.4627288053,
+            "apex_label": "rear upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/RR/Links/LowerForward",
+            "in_m": [
+              0.575,
+              -0.13,
+              0.214
+            ],
+            "out_m": [
+              0.005,
+              -0.5938,
+              0.204835
+            ],
+            "length_m": 0.7349111764,
+            "apex_label": "rear lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/RR/Links/LowerAft",
+            "in_m": [
+              0.005,
+              -0.07,
+              0.226
+            ],
+            "out_m": [
+              0.005,
+              -0.5938,
+              0.204835
+            ],
+            "length_m": 0.5242274289,
+            "apex_label": "rear lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pullrod",
+            "path": "Corners/RR/Links/Pullrod",
+            "in_m": [
+              0.345,
+              -0.13,
+              0.17
+            ],
+            "out_m": [
+              0.025,
+              -0.5418,
+              0.453835
+            ],
+            "length_m": 0.5937520924,
+            "apex_label": "rear pullrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "ToeLink",
+            "path": "Corners/RR/Links/ToeLink",
+            "in_m": [
+              -0.155,
+              -0.07,
+              0.3
+            ],
+            "out_m": [
+              -0.12,
+              -0.5888,
+              0.291835
+            ],
+            "length_m": 0.5200433705,
+            "apex_label": "rear toe link",
+            "inboard_joint": "fixed_ball"
+          }
+        ],
+        "services": [
+          {
+            "name": "Halfshaft",
+            "path": "Corners/RR/Services/Halfshaft",
+            "in_m": [
+              0.065,
+              -0.09,
+              0.32
+            ],
+            "out_m": [
+              0.0,
+              -0.6038,
+              0.321835
+            ],
+            "length_m": 0.5178984526
+          },
+          {
+            "name": "BrakeLine",
+            "path": "Corners/RR/Services/BrakeLine",
+            "in_m": [
+              0.165,
+              -0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              -0.5588,
+              0.431835
+            ],
+            "length_m": 0.482785726
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/RR/Services/SensorLoom",
+            "in_m": [
+              0.153,
+              -0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              -0.5588,
+              0.431835
+            ],
+            "length_m": 0.4779393866
+          }
+        ]
+      }
+    },
+    "tires": {
+      "variant_set": "tires",
+      "default": "dry",
+      "dry": {
+        "compound": "Soft",
+        "marking": "yellow",
+        "ink_linear_rgb": [
+          0.62,
+          0.56,
+          0.042
+        ],
+        "unloaded_diameter_m": 0.67,
+        "sizes": [
+          "305/670-13",
+          "405/670-13"
+        ]
+      },
+      "wet": {
+        "compound": "Intermediate",
+        "marking": "green",
+        "ink_linear_rgb": [
+          0.035,
+          0.57,
+          0.066
+        ],
+        "unloaded_diameter_m": 0.675,
+        "sizes": [
+          "305/675-13",
+          "405/675-13"
+        ],
+        "loaded_radius": "same cambered support envelope as dry, see wheels[*].loaded_radius_m",
+        "model": "directional chevron with circumferential channels",
+        "groove_depth_m": 0.0043
+      }
+    },
+    "cockpit": {
+      "path": "Cockpit/Steering",
+      "pivot_m": [
+        2.67,
+        0.0,
+        0.697
+      ],
+      "axis": [
+        -0.9961946980917455,
+        0.0,
+        -0.08715574274765817
+      ],
+      "insert": "generic helmeted insert, opaque metallic visor"
+    },
+    "drs": {
+      "path": "Aero/Rear/Flap",
+      "hinge_m": [
+        -0.4871,
+        0.0,
+        0.876
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "range_rad": [
+        0,
+        -0.385
+      ],
+      "actuator": "Aero/Rear/Actuator"
+    },
+    "limits": {
+      "front_steer_rad": [
+        -0.42,
+        0.42
+      ],
+      "compression_m": [
+        -0.045,
+        0.045
+      ],
+      "cockpit_rad": [
+        -3.49,
+        3.49
+      ],
+      "spin_rad": "continuous, unwrapped",
+      "drs_fraction": [
+        0,
+        1
+      ]
+    },
+    "estimated": [
+      "common wheelbase, tracks, overhangs and floor slope",
+      "body-frame offset, pickup coordinates, steering axes and control limits",
+      "inflated sections, rounded loaded envelopes and intermediate tread pattern",
+      "unseen surfaces, wing slots, underfloor details and small artwork"
+    ],
+    "visual_features": [
+      "Narrow cross-section nose and under-nose cape",
+      "Raised front and rear upper pickups, separate upright horns",
+      "Silver monocoque and graphite taper with teal bands",
+      "Raised red 44, mapped nose and flank artwork"
+    ],
+    "studio": "W09_44/studio.usda",
+    "studio_wet": "W09_44/studio_wet.usda",
+    "studio_gray": "W09_44/studio_gray.usda"
+  },
+  "MCL33_14": {
+    "number": 14,
+    "chassis": "McLaren MCL33",
+    "constructor": "McLaren Renault",
+    "usd": "MCL33_14/car.usd",
+    "default_prim": "/Car",
+    "source": "MCL33_14/source.json",
+    "source_root": "../apex",
+    "rig_api": "rig.py",
+    "historical_notes": "SOURCES.md",
+    "builder": "build.sh",
+    "path_convention": "file paths relative to cars/manifest.json; prim paths relative to the referenced /Car",
+    "units": "meters",
+    "meters_per_unit": 1,
+    "time_unit": "seconds",
+    "axes": {
+      "forward": "+X",
+      "left": "+Y",
+      "up": "+Z",
+      "handedness": "right"
+    },
+    "origin": "ground below rear axle midpoint at nominal ride height",
+    "body_offset_m": [
+      1.7,
+      0.0,
+      0.29
+    ],
+    "body_offset_direction": "asset origin to physics body frame, expressed in asset axes",
+    "wheelbase_m": 3.725,
+    "track_m": {
+      "front": 1.628,
+      "rear": 1.544
+    },
+    "floor_rake_deg": 0.687516,
+    "overhang_m": {
+      "front": 1.1864,
+      "rear": 0.7045
+    },
+    "chassis_proxy": "Proxies/Chassis",
+    "wheel_order": [
+      "FL",
+      "FR",
+      "RL",
+      "RR"
+    ],
+    "wheels": {
+      "FL": {
+        "path": "Corners/FL",
+        "center_m": [
+          3.725,
+          0.814,
+          0.32741
+        ],
+        "contact_m": [
+          3.725,
+          0.814,
+          0.0
+        ],
+        "loaded_radius_m": 0.32741,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.305,
+        "section_width_m": 0.372,
+        "rim_diameter_m": 0.3302,
+        "size": "305/670-13",
+        "camber_x_deg": 3.4,
+        "steered": true,
+        "steering_axis": {
+          "point_m": [
+            3.735,
+            0.63,
+            0.20741
+          ],
+          "unit": [
+            -0.08233970178887218,
+            -0.13009672882641843,
+            0.9880764214664698
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/FL/Upright",
+        "axle": "Corners/FL/Upright/Axle",
+        "caliper": "Corners/FL/Upright/Axle/Caliper",
+        "duct": "Corners/FL/Upright/Axle/BrakeDuct",
+        "spin": "Corners/FL/Upright/Axle/Spin",
+        "tire": "Corners/FL/Upright/Axle/Spin/Tire",
+        "rim": "Corners/FL/Upright/Axle/Spin/Rim",
+        "disc": "Corners/FL/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/FL/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/FL/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/FL/Links/UpperForward",
+            "in_m": [
+              3.895,
+              0.078,
+              0.49
+            ],
+            "out_m": [
+              3.71,
+              0.5905,
+              0.50741
+            ],
+            "length_m": 0.5451461805,
+            "apex_label": "front upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/FL/Links/UpperAft",
+            "in_m": [
+              3.305,
+              0.168,
+              0.512
+            ],
+            "out_m": [
+              3.71,
+              0.5905,
+              0.50741
+            ],
+            "length_m": 0.5852796922,
+            "apex_label": "front upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/FL/Links/LowerForward",
+            "in_m": [
+              3.893,
+              0.062,
+              0.386
+            ],
+            "out_m": [
+              3.735,
+              0.63,
+              0.20741
+            ],
+            "length_m": 0.6160214185,
+            "apex_label": "front lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/FL/Links/LowerAft",
+            "in_m": [
+              3.275,
+              0.15,
+              0.376
+            ],
+            "out_m": [
+              3.735,
+              0.63,
+              0.20741
+            ],
+            "length_m": 0.6858735948,
+            "apex_label": "front lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pushrod",
+            "path": "Corners/FL/Links/Pushrod",
+            "in_m": [
+              3.665,
+              0.09,
+              0.54
+            ],
+            "out_m": [
+              3.721,
+              0.6105,
+              0.22841
+            ],
+            "length_m": 0.6092163639,
+            "apex_label": "front pushrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "TrackRod",
+            "path": "Corners/FL/Links/TrackRod",
+            "in_m": [
+              3.975,
+              0.066,
+              0.42
+            ],
+            "out_m": [
+              3.841,
+              0.6085,
+              0.21641
+            ],
+            "length_m": 0.594736192,
+            "apex_label": "front track rod",
+            "inboard_joint": "rack"
+          }
+        ],
+        "services": [
+          {
+            "name": "BrakeLine",
+            "path": "Corners/FL/Services/BrakeLine",
+            "in_m": [
+              3.525,
+              0.12,
+              0.512
+            ],
+            "out_m": [
+              3.699,
+              0.6055,
+              0.44741
+            ],
+            "length_m": 0.5197673692
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/FL/Services/SensorLoom",
+            "in_m": [
+              3.513,
+              0.12,
+              0.512
+            ],
+            "out_m": [
+              3.689,
+              0.6055,
+              0.44741
+            ],
+            "length_m": 0.5204403118
+          }
+        ]
+      },
+      "FR": {
+        "path": "Corners/FR",
+        "center_m": [
+          3.725,
+          -0.814,
+          0.32741
+        ],
+        "contact_m": [
+          3.725,
+          -0.814,
+          0.0
+        ],
+        "loaded_radius_m": 0.32741,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.305,
+        "section_width_m": 0.372,
+        "rim_diameter_m": 0.3302,
+        "size": "305/670-13",
+        "camber_x_deg": -3.4,
+        "steered": true,
+        "steering_axis": {
+          "point_m": [
+            3.735,
+            -0.63,
+            0.20741
+          ],
+          "unit": [
+            -0.08233970178887218,
+            0.13009672882641843,
+            0.9880764214664698
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/FR/Upright",
+        "axle": "Corners/FR/Upright/Axle",
+        "caliper": "Corners/FR/Upright/Axle/Caliper",
+        "duct": "Corners/FR/Upright/Axle/BrakeDuct",
+        "spin": "Corners/FR/Upright/Axle/Spin",
+        "tire": "Corners/FR/Upright/Axle/Spin/Tire",
+        "rim": "Corners/FR/Upright/Axle/Spin/Rim",
+        "disc": "Corners/FR/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/FR/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/FR/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/FR/Links/UpperForward",
+            "in_m": [
+              3.895,
+              -0.078,
+              0.49
+            ],
+            "out_m": [
+              3.71,
+              -0.5905,
+              0.50741
+            ],
+            "length_m": 0.5451461805,
+            "apex_label": "front upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/FR/Links/UpperAft",
+            "in_m": [
+              3.305,
+              -0.168,
+              0.512
+            ],
+            "out_m": [
+              3.71,
+              -0.5905,
+              0.50741
+            ],
+            "length_m": 0.5852796922,
+            "apex_label": "front upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/FR/Links/LowerForward",
+            "in_m": [
+              3.893,
+              -0.062,
+              0.386
+            ],
+            "out_m": [
+              3.735,
+              -0.63,
+              0.20741
+            ],
+            "length_m": 0.6160214185,
+            "apex_label": "front lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/FR/Links/LowerAft",
+            "in_m": [
+              3.275,
+              -0.15,
+              0.376
+            ],
+            "out_m": [
+              3.735,
+              -0.63,
+              0.20741
+            ],
+            "length_m": 0.6858735948,
+            "apex_label": "front lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pushrod",
+            "path": "Corners/FR/Links/Pushrod",
+            "in_m": [
+              3.665,
+              -0.09,
+              0.54
+            ],
+            "out_m": [
+              3.721,
+              -0.6105,
+              0.22841
+            ],
+            "length_m": 0.6092163639,
+            "apex_label": "front pushrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "TrackRod",
+            "path": "Corners/FR/Links/TrackRod",
+            "in_m": [
+              3.975,
+              -0.066,
+              0.42
+            ],
+            "out_m": [
+              3.841,
+              -0.6085,
+              0.21641
+            ],
+            "length_m": 0.594736192,
+            "apex_label": "front track rod",
+            "inboard_joint": "rack"
+          }
+        ],
+        "services": [
+          {
+            "name": "BrakeLine",
+            "path": "Corners/FR/Services/BrakeLine",
+            "in_m": [
+              3.525,
+              -0.12,
+              0.512
+            ],
+            "out_m": [
+              3.699,
+              -0.6055,
+              0.44741
+            ],
+            "length_m": 0.5197673692
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/FR/Services/SensorLoom",
+            "in_m": [
+              3.513,
+              -0.12,
+              0.512
+            ],
+            "out_m": [
+              3.689,
+              -0.6055,
+              0.44741
+            ],
+            "length_m": 0.5204403118
+          }
+        ]
+      },
+      "RL": {
+        "path": "Corners/RL",
+        "center_m": [
+          0.0,
+          0.772,
+          0.326835
+        ],
+        "contact_m": [
+          0.0,
+          0.772,
+          0.0
+        ],
+        "loaded_radius_m": 0.326835,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.405,
+        "section_width_m": 0.456,
+        "rim_diameter_m": 0.3302,
+        "size": "405/670-13",
+        "camber_x_deg": 1.8,
+        "steered": false,
+        "steering_axis": {
+          "point_m": [
+            0.005,
+            0.5938,
+            0.204835
+          ],
+          "unit": [
+            -0.060011878959336816,
+            -0.1623850842429115,
+            0.9849008370385277
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/RL/Upright",
+        "axle": "Corners/RL/Upright/Axle",
+        "caliper": "Corners/RL/Upright/Axle/Caliper",
+        "duct": "Corners/RL/Upright/Axle/BrakeDuct",
+        "spin": "Corners/RL/Upright/Axle/Spin",
+        "tire": "Corners/RL/Upright/Axle/Spin/Tire",
+        "rim": "Corners/RL/Upright/Axle/Spin/Rim",
+        "disc": "Corners/RL/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/RL/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/RL/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/RL/Links/UpperForward",
+            "in_m": [
+              0.475,
+              0.14,
+              0.42
+            ],
+            "out_m": [
+              -0.012,
+              0.5478,
+              0.483835
+            ],
+            "length_m": 0.6383923145,
+            "apex_label": "rear upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/RL/Links/UpperAft",
+            "in_m": [
+              -0.075,
+              0.09,
+              0.46
+            ],
+            "out_m": [
+              -0.012,
+              0.5478,
+              0.483835
+            ],
+            "length_m": 0.4627288053,
+            "apex_label": "rear upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/RL/Links/LowerForward",
+            "in_m": [
+              0.575,
+              0.13,
+              0.214
+            ],
+            "out_m": [
+              0.005,
+              0.5938,
+              0.204835
+            ],
+            "length_m": 0.7349111764,
+            "apex_label": "rear lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/RL/Links/LowerAft",
+            "in_m": [
+              0.005,
+              0.07,
+              0.226
+            ],
+            "out_m": [
+              0.005,
+              0.5938,
+              0.204835
+            ],
+            "length_m": 0.5242274289,
+            "apex_label": "rear lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pullrod",
+            "path": "Corners/RL/Links/Pullrod",
+            "in_m": [
+              0.345,
+              0.13,
+              0.17
+            ],
+            "out_m": [
+              0.025,
+              0.5418,
+              0.453835
+            ],
+            "length_m": 0.5937520924,
+            "apex_label": "rear pullrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "ToeLink",
+            "path": "Corners/RL/Links/ToeLink",
+            "in_m": [
+              -0.155,
+              0.07,
+              0.3
+            ],
+            "out_m": [
+              -0.12,
+              0.5888,
+              0.291835
+            ],
+            "length_m": 0.5200433705,
+            "apex_label": "rear toe link",
+            "inboard_joint": "fixed_ball"
+          }
+        ],
+        "services": [
+          {
+            "name": "Halfshaft",
+            "path": "Corners/RL/Services/Halfshaft",
+            "in_m": [
+              0.065,
+              0.09,
+              0.32
+            ],
+            "out_m": [
+              0.0,
+              0.6038,
+              0.321835
+            ],
+            "length_m": 0.5178984526
+          },
+          {
+            "name": "BrakeLine",
+            "path": "Corners/RL/Services/BrakeLine",
+            "in_m": [
+              0.165,
+              0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              0.5588,
+              0.431835
+            ],
+            "length_m": 0.482785726
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/RL/Services/SensorLoom",
+            "in_m": [
+              0.153,
+              0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              0.5588,
+              0.431835
+            ],
+            "length_m": 0.4779393866
+          }
+        ]
+      },
+      "RR": {
+        "path": "Corners/RR",
+        "center_m": [
+          0.0,
+          -0.772,
+          0.326835
+        ],
+        "contact_m": [
+          0.0,
+          -0.772,
+          0.0
+        ],
+        "loaded_radius_m": 0.326835,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.405,
+        "section_width_m": 0.456,
+        "rim_diameter_m": 0.3302,
+        "size": "405/670-13",
+        "camber_x_deg": -1.8,
+        "steered": false,
+        "steering_axis": {
+          "point_m": [
+            0.005,
+            -0.5938,
+            0.204835
+          ],
+          "unit": [
+            -0.060011878959336816,
+            0.1623850842429115,
+            0.9849008370385277
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/RR/Upright",
+        "axle": "Corners/RR/Upright/Axle",
+        "caliper": "Corners/RR/Upright/Axle/Caliper",
+        "duct": "Corners/RR/Upright/Axle/BrakeDuct",
+        "spin": "Corners/RR/Upright/Axle/Spin",
+        "tire": "Corners/RR/Upright/Axle/Spin/Tire",
+        "rim": "Corners/RR/Upright/Axle/Spin/Rim",
+        "disc": "Corners/RR/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/RR/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/RR/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/RR/Links/UpperForward",
+            "in_m": [
+              0.475,
+              -0.14,
+              0.42
+            ],
+            "out_m": [
+              -0.012,
+              -0.5478,
+              0.483835
+            ],
+            "length_m": 0.6383923145,
+            "apex_label": "rear upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/RR/Links/UpperAft",
+            "in_m": [
+              -0.075,
+              -0.09,
+              0.46
+            ],
+            "out_m": [
+              -0.012,
+              -0.5478,
+              0.483835
+            ],
+            "length_m": 0.4627288053,
+            "apex_label": "rear upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/RR/Links/LowerForward",
+            "in_m": [
+              0.575,
+              -0.13,
+              0.214
+            ],
+            "out_m": [
+              0.005,
+              -0.5938,
+              0.204835
+            ],
+            "length_m": 0.7349111764,
+            "apex_label": "rear lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/RR/Links/LowerAft",
+            "in_m": [
+              0.005,
+              -0.07,
+              0.226
+            ],
+            "out_m": [
+              0.005,
+              -0.5938,
+              0.204835
+            ],
+            "length_m": 0.5242274289,
+            "apex_label": "rear lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pullrod",
+            "path": "Corners/RR/Links/Pullrod",
+            "in_m": [
+              0.345,
+              -0.13,
+              0.17
+            ],
+            "out_m": [
+              0.025,
+              -0.5418,
+              0.453835
+            ],
+            "length_m": 0.5937520924,
+            "apex_label": "rear pullrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "ToeLink",
+            "path": "Corners/RR/Links/ToeLink",
+            "in_m": [
+              -0.155,
+              -0.07,
+              0.3
+            ],
+            "out_m": [
+              -0.12,
+              -0.5888,
+              0.291835
+            ],
+            "length_m": 0.5200433705,
+            "apex_label": "rear toe link",
+            "inboard_joint": "fixed_ball"
+          }
+        ],
+        "services": [
+          {
+            "name": "Halfshaft",
+            "path": "Corners/RR/Services/Halfshaft",
+            "in_m": [
+              0.065,
+              -0.09,
+              0.32
+            ],
+            "out_m": [
+              0.0,
+              -0.6038,
+              0.321835
+            ],
+            "length_m": 0.5178984526
+          },
+          {
+            "name": "BrakeLine",
+            "path": "Corners/RR/Services/BrakeLine",
+            "in_m": [
+              0.165,
+              -0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              -0.5588,
+              0.431835
+            ],
+            "length_m": 0.482785726
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/RR/Services/SensorLoom",
+            "in_m": [
+              0.153,
+              -0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              -0.5588,
+              0.431835
+            ],
+            "length_m": 0.4779393866
+          }
+        ]
+      }
+    },
+    "tires": {
+      "variant_set": "tires",
+      "default": "dry",
+      "dry": {
+        "compound": "Soft",
+        "marking": "yellow",
+        "ink_linear_rgb": [
+          0.62,
+          0.56,
+          0.042
+        ],
+        "unloaded_diameter_m": 0.67,
+        "sizes": [
+          "305/670-13",
+          "405/670-13"
+        ]
+      },
+      "wet": {
+        "compound": "Intermediate",
+        "marking": "green",
+        "ink_linear_rgb": [
+          0.035,
+          0.57,
+          0.066
+        ],
+        "unloaded_diameter_m": 0.675,
+        "sizes": [
+          "305/675-13",
+          "405/675-13"
+        ],
+        "loaded_radius": "same cambered support envelope as dry, see wheels[*].loaded_radius_m",
+        "model": "directional chevron with circumferential channels",
+        "groove_depth_m": 0.0043
+      }
+    },
+    "cockpit": {
+      "path": "Cockpit/Steering",
+      "pivot_m": [
+        2.67,
+        0.0,
+        0.697
+      ],
+      "axis": [
+        -0.9961946980917455,
+        0.0,
+        -0.08715574274765817
+      ],
+      "insert": "generic helmeted insert, opaque metallic visor"
+    },
+    "drs": {
+      "path": "Aero/Rear/Flap",
+      "hinge_m": [
+        -0.4871,
+        0.0,
+        0.876
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "range_rad": [
+        0,
+        -0.385
+      ],
+      "actuator": "Aero/Rear/Actuator"
+    },
+    "limits": {
+      "front_steer_rad": [
+        -0.42,
+        0.42
+      ],
+      "compression_m": [
+        -0.045,
+        0.045
+      ],
+      "cockpit_rad": [
+        -3.49,
+        3.49
+      ],
+      "spin_rad": "continuous, unwrapped",
+      "drs_fraction": [
+        0,
+        1
+      ]
+    },
+    "estimated": [
+      "common wheelbase, tracks, overhangs and floor slope",
+      "body-frame offset, pickup coordinates, steering axes and control limits",
+      "inflated sections, rounded loaded envelopes and intermediate tread pattern",
+      "unseen surfaces, wing slots, underfloor details and small artwork"
+    ],
+    "visual_features": [
+      "Early solid thumb nose, extended slotted front wing pylons; not the Spanish GP ducts",
+      "Papaya tub, blue engine-cover blade and blue-black wings",
+      "Front pushrods, rear pullrods, single low twin-element T-wing"
+    ],
+    "studio": "MCL33_14/studio.usda",
+    "studio_wet": "MCL33_14/studio_wet.usda",
+    "studio_gray": "MCL33_14/studio_gray.usda"
+  },
+  "VJM11_31": {
+    "number": 31,
+    "chassis": "Sahara Force India VJM11",
+    "constructor": "Force India Mercedes",
+    "usd": "VJM11_31/car.usd",
+    "default_prim": "/Car",
+    "source": "VJM11_31/source.json",
+    "source_root": "../apex",
+    "rig_api": "rig.py",
+    "historical_notes": "SOURCES.md",
+    "builder": "build.sh",
+    "path_convention": "file paths relative to cars/manifest.json; prim paths relative to the referenced /Car",
+    "units": "meters",
+    "meters_per_unit": 1,
+    "time_unit": "seconds",
+    "axes": {
+      "forward": "+X",
+      "left": "+Y",
+      "up": "+Z",
+      "handedness": "right"
+    },
+    "origin": "ground below rear axle midpoint at nominal ride height",
+    "body_offset_m": [
+      1.7,
+      0.0,
+      0.29
+    ],
+    "body_offset_direction": "asset origin to physics body frame, expressed in asset axes",
+    "wheelbase_m": 3.725,
+    "track_m": {
+      "front": 1.628,
+      "rear": 1.544
+    },
+    "floor_rake_deg": 0.687516,
+    "overhang_m": {
+      "front": 1.1864,
+      "rear": 0.7045
+    },
+    "chassis_proxy": "Proxies/Chassis",
+    "wheel_order": [
+      "FL",
+      "FR",
+      "RL",
+      "RR"
+    ],
+    "wheels": {
+      "FL": {
+        "path": "Corners/FL",
+        "center_m": [
+          3.725,
+          0.814,
+          0.32741
+        ],
+        "contact_m": [
+          3.725,
+          0.814,
+          0.0
+        ],
+        "loaded_radius_m": 0.32741,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.305,
+        "section_width_m": 0.372,
+        "rim_diameter_m": 0.3302,
+        "size": "305/670-13",
+        "camber_x_deg": 3.4,
+        "steered": true,
+        "steering_axis": {
+          "point_m": [
+            3.735,
+            0.63,
+            0.20741
+          ],
+          "unit": [
+            -0.08233970178887218,
+            -0.13009672882641843,
+            0.9880764214664698
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/FL/Upright",
+        "axle": "Corners/FL/Upright/Axle",
+        "caliper": "Corners/FL/Upright/Axle/Caliper",
+        "duct": "Corners/FL/Upright/Axle/BrakeDuct",
+        "spin": "Corners/FL/Upright/Axle/Spin",
+        "tire": "Corners/FL/Upright/Axle/Spin/Tire",
+        "rim": "Corners/FL/Upright/Axle/Spin/Rim",
+        "disc": "Corners/FL/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/FL/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/FL/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/FL/Links/UpperForward",
+            "in_m": [
+              3.895,
+              0.078,
+              0.49
+            ],
+            "out_m": [
+              3.71,
+              0.5905,
+              0.50741
+            ],
+            "length_m": 0.5451461805,
+            "apex_label": "front upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/FL/Links/UpperAft",
+            "in_m": [
+              3.305,
+              0.168,
+              0.512
+            ],
+            "out_m": [
+              3.71,
+              0.5905,
+              0.50741
+            ],
+            "length_m": 0.5852796922,
+            "apex_label": "front upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/FL/Links/LowerForward",
+            "in_m": [
+              3.893,
+              0.062,
+              0.386
+            ],
+            "out_m": [
+              3.735,
+              0.63,
+              0.20741
+            ],
+            "length_m": 0.6160214185,
+            "apex_label": "front lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/FL/Links/LowerAft",
+            "in_m": [
+              3.275,
+              0.15,
+              0.376
+            ],
+            "out_m": [
+              3.735,
+              0.63,
+              0.20741
+            ],
+            "length_m": 0.6858735948,
+            "apex_label": "front lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pushrod",
+            "path": "Corners/FL/Links/Pushrod",
+            "in_m": [
+              3.665,
+              0.09,
+              0.54
+            ],
+            "out_m": [
+              3.721,
+              0.6105,
+              0.22841
+            ],
+            "length_m": 0.6092163639,
+            "apex_label": "front pushrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "TrackRod",
+            "path": "Corners/FL/Links/TrackRod",
+            "in_m": [
+              3.975,
+              0.066,
+              0.42
+            ],
+            "out_m": [
+              3.841,
+              0.6085,
+              0.21641
+            ],
+            "length_m": 0.594736192,
+            "apex_label": "front track rod",
+            "inboard_joint": "rack"
+          }
+        ],
+        "services": [
+          {
+            "name": "BrakeLine",
+            "path": "Corners/FL/Services/BrakeLine",
+            "in_m": [
+              3.525,
+              0.12,
+              0.512
+            ],
+            "out_m": [
+              3.699,
+              0.6055,
+              0.44741
+            ],
+            "length_m": 0.5197673692
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/FL/Services/SensorLoom",
+            "in_m": [
+              3.513,
+              0.12,
+              0.512
+            ],
+            "out_m": [
+              3.689,
+              0.6055,
+              0.44741
+            ],
+            "length_m": 0.5204403118
+          }
+        ]
+      },
+      "FR": {
+        "path": "Corners/FR",
+        "center_m": [
+          3.725,
+          -0.814,
+          0.32741
+        ],
+        "contact_m": [
+          3.725,
+          -0.814,
+          0.0
+        ],
+        "loaded_radius_m": 0.32741,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.305,
+        "section_width_m": 0.372,
+        "rim_diameter_m": 0.3302,
+        "size": "305/670-13",
+        "camber_x_deg": -3.4,
+        "steered": true,
+        "steering_axis": {
+          "point_m": [
+            3.735,
+            -0.63,
+            0.20741
+          ],
+          "unit": [
+            -0.08233970178887218,
+            0.13009672882641843,
+            0.9880764214664698
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/FR/Upright",
+        "axle": "Corners/FR/Upright/Axle",
+        "caliper": "Corners/FR/Upright/Axle/Caliper",
+        "duct": "Corners/FR/Upright/Axle/BrakeDuct",
+        "spin": "Corners/FR/Upright/Axle/Spin",
+        "tire": "Corners/FR/Upright/Axle/Spin/Tire",
+        "rim": "Corners/FR/Upright/Axle/Spin/Rim",
+        "disc": "Corners/FR/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/FR/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/FR/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/FR/Links/UpperForward",
+            "in_m": [
+              3.895,
+              -0.078,
+              0.49
+            ],
+            "out_m": [
+              3.71,
+              -0.5905,
+              0.50741
+            ],
+            "length_m": 0.5451461805,
+            "apex_label": "front upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/FR/Links/UpperAft",
+            "in_m": [
+              3.305,
+              -0.168,
+              0.512
+            ],
+            "out_m": [
+              3.71,
+              -0.5905,
+              0.50741
+            ],
+            "length_m": 0.5852796922,
+            "apex_label": "front upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/FR/Links/LowerForward",
+            "in_m": [
+              3.893,
+              -0.062,
+              0.386
+            ],
+            "out_m": [
+              3.735,
+              -0.63,
+              0.20741
+            ],
+            "length_m": 0.6160214185,
+            "apex_label": "front lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/FR/Links/LowerAft",
+            "in_m": [
+              3.275,
+              -0.15,
+              0.376
+            ],
+            "out_m": [
+              3.735,
+              -0.63,
+              0.20741
+            ],
+            "length_m": 0.6858735948,
+            "apex_label": "front lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pushrod",
+            "path": "Corners/FR/Links/Pushrod",
+            "in_m": [
+              3.665,
+              -0.09,
+              0.54
+            ],
+            "out_m": [
+              3.721,
+              -0.6105,
+              0.22841
+            ],
+            "length_m": 0.6092163639,
+            "apex_label": "front pushrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "TrackRod",
+            "path": "Corners/FR/Links/TrackRod",
+            "in_m": [
+              3.975,
+              -0.066,
+              0.42
+            ],
+            "out_m": [
+              3.841,
+              -0.6085,
+              0.21641
+            ],
+            "length_m": 0.594736192,
+            "apex_label": "front track rod",
+            "inboard_joint": "rack"
+          }
+        ],
+        "services": [
+          {
+            "name": "BrakeLine",
+            "path": "Corners/FR/Services/BrakeLine",
+            "in_m": [
+              3.525,
+              -0.12,
+              0.512
+            ],
+            "out_m": [
+              3.699,
+              -0.6055,
+              0.44741
+            ],
+            "length_m": 0.5197673692
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/FR/Services/SensorLoom",
+            "in_m": [
+              3.513,
+              -0.12,
+              0.512
+            ],
+            "out_m": [
+              3.689,
+              -0.6055,
+              0.44741
+            ],
+            "length_m": 0.5204403118
+          }
+        ]
+      },
+      "RL": {
+        "path": "Corners/RL",
+        "center_m": [
+          0.0,
+          0.772,
+          0.326835
+        ],
+        "contact_m": [
+          0.0,
+          0.772,
+          0.0
+        ],
+        "loaded_radius_m": 0.326835,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.405,
+        "section_width_m": 0.456,
+        "rim_diameter_m": 0.3302,
+        "size": "405/670-13",
+        "camber_x_deg": 1.8,
+        "steered": false,
+        "steering_axis": {
+          "point_m": [
+            0.005,
+            0.5938,
+            0.204835
+          ],
+          "unit": [
+            -0.060011878959336816,
+            -0.1623850842429115,
+            0.9849008370385277
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/RL/Upright",
+        "axle": "Corners/RL/Upright/Axle",
+        "caliper": "Corners/RL/Upright/Axle/Caliper",
+        "duct": "Corners/RL/Upright/Axle/BrakeDuct",
+        "spin": "Corners/RL/Upright/Axle/Spin",
+        "tire": "Corners/RL/Upright/Axle/Spin/Tire",
+        "rim": "Corners/RL/Upright/Axle/Spin/Rim",
+        "disc": "Corners/RL/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/RL/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/RL/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/RL/Links/UpperForward",
+            "in_m": [
+              0.475,
+              0.14,
+              0.42
+            ],
+            "out_m": [
+              -0.012,
+              0.5478,
+              0.483835
+            ],
+            "length_m": 0.6383923145,
+            "apex_label": "rear upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/RL/Links/UpperAft",
+            "in_m": [
+              -0.075,
+              0.09,
+              0.46
+            ],
+            "out_m": [
+              -0.012,
+              0.5478,
+              0.483835
+            ],
+            "length_m": 0.4627288053,
+            "apex_label": "rear upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/RL/Links/LowerForward",
+            "in_m": [
+              0.575,
+              0.13,
+              0.214
+            ],
+            "out_m": [
+              0.005,
+              0.5938,
+              0.204835
+            ],
+            "length_m": 0.7349111764,
+            "apex_label": "rear lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/RL/Links/LowerAft",
+            "in_m": [
+              0.005,
+              0.07,
+              0.226
+            ],
+            "out_m": [
+              0.005,
+              0.5938,
+              0.204835
+            ],
+            "length_m": 0.5242274289,
+            "apex_label": "rear lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pullrod",
+            "path": "Corners/RL/Links/Pullrod",
+            "in_m": [
+              0.345,
+              0.13,
+              0.17
+            ],
+            "out_m": [
+              0.025,
+              0.5418,
+              0.453835
+            ],
+            "length_m": 0.5937520924,
+            "apex_label": "rear pullrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "ToeLink",
+            "path": "Corners/RL/Links/ToeLink",
+            "in_m": [
+              -0.155,
+              0.07,
+              0.3
+            ],
+            "out_m": [
+              -0.12,
+              0.5888,
+              0.291835
+            ],
+            "length_m": 0.5200433705,
+            "apex_label": "rear toe link",
+            "inboard_joint": "fixed_ball"
+          }
+        ],
+        "services": [
+          {
+            "name": "Halfshaft",
+            "path": "Corners/RL/Services/Halfshaft",
+            "in_m": [
+              0.065,
+              0.09,
+              0.32
+            ],
+            "out_m": [
+              0.0,
+              0.6038,
+              0.321835
+            ],
+            "length_m": 0.5178984526
+          },
+          {
+            "name": "BrakeLine",
+            "path": "Corners/RL/Services/BrakeLine",
+            "in_m": [
+              0.165,
+              0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              0.5588,
+              0.431835
+            ],
+            "length_m": 0.482785726
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/RL/Services/SensorLoom",
+            "in_m": [
+              0.153,
+              0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              0.5588,
+              0.431835
+            ],
+            "length_m": 0.4779393866
+          }
+        ]
+      },
+      "RR": {
+        "path": "Corners/RR",
+        "center_m": [
+          0.0,
+          -0.772,
+          0.326835
+        ],
+        "contact_m": [
+          0.0,
+          -0.772,
+          0.0
+        ],
+        "loaded_radius_m": 0.326835,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.405,
+        "section_width_m": 0.456,
+        "rim_diameter_m": 0.3302,
+        "size": "405/670-13",
+        "camber_x_deg": -1.8,
+        "steered": false,
+        "steering_axis": {
+          "point_m": [
+            0.005,
+            -0.5938,
+            0.204835
+          ],
+          "unit": [
+            -0.060011878959336816,
+            0.1623850842429115,
+            0.9849008370385277
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/RR/Upright",
+        "axle": "Corners/RR/Upright/Axle",
+        "caliper": "Corners/RR/Upright/Axle/Caliper",
+        "duct": "Corners/RR/Upright/Axle/BrakeDuct",
+        "spin": "Corners/RR/Upright/Axle/Spin",
+        "tire": "Corners/RR/Upright/Axle/Spin/Tire",
+        "rim": "Corners/RR/Upright/Axle/Spin/Rim",
+        "disc": "Corners/RR/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/RR/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/RR/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/RR/Links/UpperForward",
+            "in_m": [
+              0.475,
+              -0.14,
+              0.42
+            ],
+            "out_m": [
+              -0.012,
+              -0.5478,
+              0.483835
+            ],
+            "length_m": 0.6383923145,
+            "apex_label": "rear upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/RR/Links/UpperAft",
+            "in_m": [
+              -0.075,
+              -0.09,
+              0.46
+            ],
+            "out_m": [
+              -0.012,
+              -0.5478,
+              0.483835
+            ],
+            "length_m": 0.4627288053,
+            "apex_label": "rear upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/RR/Links/LowerForward",
+            "in_m": [
+              0.575,
+              -0.13,
+              0.214
+            ],
+            "out_m": [
+              0.005,
+              -0.5938,
+              0.204835
+            ],
+            "length_m": 0.7349111764,
+            "apex_label": "rear lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/RR/Links/LowerAft",
+            "in_m": [
+              0.005,
+              -0.07,
+              0.226
+            ],
+            "out_m": [
+              0.005,
+              -0.5938,
+              0.204835
+            ],
+            "length_m": 0.5242274289,
+            "apex_label": "rear lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pullrod",
+            "path": "Corners/RR/Links/Pullrod",
+            "in_m": [
+              0.345,
+              -0.13,
+              0.17
+            ],
+            "out_m": [
+              0.025,
+              -0.5418,
+              0.453835
+            ],
+            "length_m": 0.5937520924,
+            "apex_label": "rear pullrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "ToeLink",
+            "path": "Corners/RR/Links/ToeLink",
+            "in_m": [
+              -0.155,
+              -0.07,
+              0.3
+            ],
+            "out_m": [
+              -0.12,
+              -0.5888,
+              0.291835
+            ],
+            "length_m": 0.5200433705,
+            "apex_label": "rear toe link",
+            "inboard_joint": "fixed_ball"
+          }
+        ],
+        "services": [
+          {
+            "name": "Halfshaft",
+            "path": "Corners/RR/Services/Halfshaft",
+            "in_m": [
+              0.065,
+              -0.09,
+              0.32
+            ],
+            "out_m": [
+              0.0,
+              -0.6038,
+              0.321835
+            ],
+            "length_m": 0.5178984526
+          },
+          {
+            "name": "BrakeLine",
+            "path": "Corners/RR/Services/BrakeLine",
+            "in_m": [
+              0.165,
+              -0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              -0.5588,
+              0.431835
+            ],
+            "length_m": 0.482785726
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/RR/Services/SensorLoom",
+            "in_m": [
+              0.153,
+              -0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              -0.5588,
+              0.431835
+            ],
+            "length_m": 0.4779393866
+          }
+        ]
+      }
+    },
+    "tires": {
+      "variant_set": "tires",
+      "default": "dry",
+      "dry": {
+        "compound": "Supersoft",
+        "marking": "red",
+        "ink_linear_rgb": [
+          0.58,
+          0.0185,
+          0.0128
+        ],
+        "unloaded_diameter_m": 0.67,
+        "sizes": [
+          "305/670-13",
+          "405/670-13"
+        ]
+      },
+      "wet": {
+        "compound": "Intermediate",
+        "marking": "green",
+        "ink_linear_rgb": [
+          0.035,
+          0.57,
+          0.066
+        ],
+        "unloaded_diameter_m": 0.675,
+        "sizes": [
+          "305/675-13",
+          "405/675-13"
+        ],
+        "loaded_radius": "same cambered support envelope as dry, see wheels[*].loaded_radius_m",
+        "model": "directional chevron with circumferential channels",
+        "groove_depth_m": 0.0043
+      }
+    },
+    "cockpit": {
+      "path": "Cockpit/Steering",
+      "pivot_m": [
+        2.67,
+        0.0,
+        0.697
+      ],
+      "axis": [
+        -0.9961946980917455,
+        0.0,
+        -0.08715574274765817
+      ],
+      "insert": "generic helmeted insert, opaque metallic visor"
+    },
+    "drs": {
+      "path": "Aero/Rear/Flap",
+      "hinge_m": [
+        -0.4871,
+        0.0,
+        0.876
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "range_rad": [
+        0,
+        -0.385
+      ],
+      "actuator": "Aero/Rear/Actuator"
+    },
+    "limits": {
+      "front_steer_rad": [
+        -0.42,
+        0.42
+      ],
+      "compression_m": [
+        -0.045,
+        0.045
+      ],
+      "cockpit_rad": [
+        -3.49,
+        3.49
+      ],
+      "spin_rad": "continuous, unwrapped",
+      "drs_fraction": [
+        0,
+        1
+      ]
+    },
+    "estimated": [
+      "common wheelbase, tracks, overhangs and floor slope",
+      "body-frame offset, pickup coordinates, steering axes and control limits",
+      "inflated sections, rounded loaded envelopes and intermediate tread pattern",
+      "unseen surfaces, wing slots, underfloor details and small artwork"
+    ],
+    "visual_features": [
+      "Twin nose channels with recessed throats and white rolled lips",
+      "Pink BWT bodywork, inboard mirror arms plus two fins per mirror and pod vanes",
+      "Pre-update wing family represented by the common slotted multi-element stack"
+    ],
+    "studio": "VJM11_31/studio.usda",
+    "studio_wet": "VJM11_31/studio_wet.usda",
+    "studio_gray": "VJM11_31/studio_gray.usda"
+  },
+  "RS18_27": {
+    "number": 27,
+    "chassis": "Renault R.S.18",
+    "constructor": "Renault",
+    "usd": "RS18_27/car.usd",
+    "default_prim": "/Car",
+    "source": "RS18_27/source.json",
+    "source_root": "../apex",
+    "rig_api": "rig.py",
+    "historical_notes": "SOURCES.md",
+    "builder": "build.sh",
+    "path_convention": "file paths relative to cars/manifest.json; prim paths relative to the referenced /Car",
+    "units": "meters",
+    "meters_per_unit": 1,
+    "time_unit": "seconds",
+    "axes": {
+      "forward": "+X",
+      "left": "+Y",
+      "up": "+Z",
+      "handedness": "right"
+    },
+    "origin": "ground below rear axle midpoint at nominal ride height",
+    "body_offset_m": [
+      1.7,
+      0.0,
+      0.29
+    ],
+    "body_offset_direction": "asset origin to physics body frame, expressed in asset axes",
+    "wheelbase_m": 3.725,
+    "track_m": {
+      "front": 1.628,
+      "rear": 1.544
+    },
+    "floor_rake_deg": 0.687516,
+    "overhang_m": {
+      "front": 1.1864,
+      "rear": 0.7045
+    },
+    "chassis_proxy": "Proxies/Chassis",
+    "wheel_order": [
+      "FL",
+      "FR",
+      "RL",
+      "RR"
+    ],
+    "wheels": {
+      "FL": {
+        "path": "Corners/FL",
+        "center_m": [
+          3.725,
+          0.814,
+          0.32741
+        ],
+        "contact_m": [
+          3.725,
+          0.814,
+          0.0
+        ],
+        "loaded_radius_m": 0.32741,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.305,
+        "section_width_m": 0.372,
+        "rim_diameter_m": 0.3302,
+        "size": "305/670-13",
+        "camber_x_deg": 3.4,
+        "steered": true,
+        "steering_axis": {
+          "point_m": [
+            3.735,
+            0.63,
+            0.20741
+          ],
+          "unit": [
+            -0.08233970178887218,
+            -0.13009672882641843,
+            0.9880764214664698
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/FL/Upright",
+        "axle": "Corners/FL/Upright/Axle",
+        "caliper": "Corners/FL/Upright/Axle/Caliper",
+        "duct": "Corners/FL/Upright/Axle/BrakeDuct",
+        "spin": "Corners/FL/Upright/Axle/Spin",
+        "tire": "Corners/FL/Upright/Axle/Spin/Tire",
+        "rim": "Corners/FL/Upright/Axle/Spin/Rim",
+        "disc": "Corners/FL/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/FL/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/FL/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/FL/Links/UpperForward",
+            "in_m": [
+              3.895,
+              0.078,
+              0.49
+            ],
+            "out_m": [
+              3.71,
+              0.5905,
+              0.50741
+            ],
+            "length_m": 0.5451461805,
+            "apex_label": "front upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/FL/Links/UpperAft",
+            "in_m": [
+              3.305,
+              0.168,
+              0.512
+            ],
+            "out_m": [
+              3.71,
+              0.5905,
+              0.50741
+            ],
+            "length_m": 0.5852796922,
+            "apex_label": "front upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/FL/Links/LowerForward",
+            "in_m": [
+              3.893,
+              0.062,
+              0.386
+            ],
+            "out_m": [
+              3.735,
+              0.63,
+              0.20741
+            ],
+            "length_m": 0.6160214185,
+            "apex_label": "front lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/FL/Links/LowerAft",
+            "in_m": [
+              3.275,
+              0.15,
+              0.376
+            ],
+            "out_m": [
+              3.735,
+              0.63,
+              0.20741
+            ],
+            "length_m": 0.6858735948,
+            "apex_label": "front lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pushrod",
+            "path": "Corners/FL/Links/Pushrod",
+            "in_m": [
+              3.665,
+              0.09,
+              0.54
+            ],
+            "out_m": [
+              3.721,
+              0.6105,
+              0.22841
+            ],
+            "length_m": 0.6092163639,
+            "apex_label": "front pushrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "TrackRod",
+            "path": "Corners/FL/Links/TrackRod",
+            "in_m": [
+              3.975,
+              0.066,
+              0.42
+            ],
+            "out_m": [
+              3.841,
+              0.6085,
+              0.21641
+            ],
+            "length_m": 0.594736192,
+            "apex_label": "front track rod",
+            "inboard_joint": "rack"
+          }
+        ],
+        "services": [
+          {
+            "name": "BrakeLine",
+            "path": "Corners/FL/Services/BrakeLine",
+            "in_m": [
+              3.525,
+              0.12,
+              0.512
+            ],
+            "out_m": [
+              3.699,
+              0.6055,
+              0.44741
+            ],
+            "length_m": 0.5197673692
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/FL/Services/SensorLoom",
+            "in_m": [
+              3.513,
+              0.12,
+              0.512
+            ],
+            "out_m": [
+              3.689,
+              0.6055,
+              0.44741
+            ],
+            "length_m": 0.5204403118
+          }
+        ]
+      },
+      "FR": {
+        "path": "Corners/FR",
+        "center_m": [
+          3.725,
+          -0.814,
+          0.32741
+        ],
+        "contact_m": [
+          3.725,
+          -0.814,
+          0.0
+        ],
+        "loaded_radius_m": 0.32741,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.305,
+        "section_width_m": 0.372,
+        "rim_diameter_m": 0.3302,
+        "size": "305/670-13",
+        "camber_x_deg": -3.4,
+        "steered": true,
+        "steering_axis": {
+          "point_m": [
+            3.735,
+            -0.63,
+            0.20741
+          ],
+          "unit": [
+            -0.08233970178887218,
+            0.13009672882641843,
+            0.9880764214664698
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/FR/Upright",
+        "axle": "Corners/FR/Upright/Axle",
+        "caliper": "Corners/FR/Upright/Axle/Caliper",
+        "duct": "Corners/FR/Upright/Axle/BrakeDuct",
+        "spin": "Corners/FR/Upright/Axle/Spin",
+        "tire": "Corners/FR/Upright/Axle/Spin/Tire",
+        "rim": "Corners/FR/Upright/Axle/Spin/Rim",
+        "disc": "Corners/FR/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/FR/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/FR/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/FR/Links/UpperForward",
+            "in_m": [
+              3.895,
+              -0.078,
+              0.49
+            ],
+            "out_m": [
+              3.71,
+              -0.5905,
+              0.50741
+            ],
+            "length_m": 0.5451461805,
+            "apex_label": "front upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/FR/Links/UpperAft",
+            "in_m": [
+              3.305,
+              -0.168,
+              0.512
+            ],
+            "out_m": [
+              3.71,
+              -0.5905,
+              0.50741
+            ],
+            "length_m": 0.5852796922,
+            "apex_label": "front upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/FR/Links/LowerForward",
+            "in_m": [
+              3.893,
+              -0.062,
+              0.386
+            ],
+            "out_m": [
+              3.735,
+              -0.63,
+              0.20741
+            ],
+            "length_m": 0.6160214185,
+            "apex_label": "front lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/FR/Links/LowerAft",
+            "in_m": [
+              3.275,
+              -0.15,
+              0.376
+            ],
+            "out_m": [
+              3.735,
+              -0.63,
+              0.20741
+            ],
+            "length_m": 0.6858735948,
+            "apex_label": "front lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pushrod",
+            "path": "Corners/FR/Links/Pushrod",
+            "in_m": [
+              3.665,
+              -0.09,
+              0.54
+            ],
+            "out_m": [
+              3.721,
+              -0.6105,
+              0.22841
+            ],
+            "length_m": 0.6092163639,
+            "apex_label": "front pushrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "TrackRod",
+            "path": "Corners/FR/Links/TrackRod",
+            "in_m": [
+              3.975,
+              -0.066,
+              0.42
+            ],
+            "out_m": [
+              3.841,
+              -0.6085,
+              0.21641
+            ],
+            "length_m": 0.594736192,
+            "apex_label": "front track rod",
+            "inboard_joint": "rack"
+          }
+        ],
+        "services": [
+          {
+            "name": "BrakeLine",
+            "path": "Corners/FR/Services/BrakeLine",
+            "in_m": [
+              3.525,
+              -0.12,
+              0.512
+            ],
+            "out_m": [
+              3.699,
+              -0.6055,
+              0.44741
+            ],
+            "length_m": 0.5197673692
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/FR/Services/SensorLoom",
+            "in_m": [
+              3.513,
+              -0.12,
+              0.512
+            ],
+            "out_m": [
+              3.689,
+              -0.6055,
+              0.44741
+            ],
+            "length_m": 0.5204403118
+          }
+        ]
+      },
+      "RL": {
+        "path": "Corners/RL",
+        "center_m": [
+          0.0,
+          0.772,
+          0.326835
+        ],
+        "contact_m": [
+          0.0,
+          0.772,
+          0.0
+        ],
+        "loaded_radius_m": 0.326835,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.405,
+        "section_width_m": 0.456,
+        "rim_diameter_m": 0.3302,
+        "size": "405/670-13",
+        "camber_x_deg": 1.8,
+        "steered": false,
+        "steering_axis": {
+          "point_m": [
+            0.005,
+            0.5938,
+            0.204835
+          ],
+          "unit": [
+            -0.060011878959336816,
+            -0.1623850842429115,
+            0.9849008370385277
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/RL/Upright",
+        "axle": "Corners/RL/Upright/Axle",
+        "caliper": "Corners/RL/Upright/Axle/Caliper",
+        "duct": "Corners/RL/Upright/Axle/BrakeDuct",
+        "spin": "Corners/RL/Upright/Axle/Spin",
+        "tire": "Corners/RL/Upright/Axle/Spin/Tire",
+        "rim": "Corners/RL/Upright/Axle/Spin/Rim",
+        "disc": "Corners/RL/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/RL/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/RL/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/RL/Links/UpperForward",
+            "in_m": [
+              0.475,
+              0.14,
+              0.42
+            ],
+            "out_m": [
+              -0.012,
+              0.5478,
+              0.483835
+            ],
+            "length_m": 0.6383923145,
+            "apex_label": "rear upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/RL/Links/UpperAft",
+            "in_m": [
+              -0.075,
+              0.09,
+              0.46
+            ],
+            "out_m": [
+              -0.012,
+              0.5478,
+              0.483835
+            ],
+            "length_m": 0.4627288053,
+            "apex_label": "rear upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/RL/Links/LowerForward",
+            "in_m": [
+              0.575,
+              0.13,
+              0.214
+            ],
+            "out_m": [
+              0.005,
+              0.5938,
+              0.204835
+            ],
+            "length_m": 0.7349111764,
+            "apex_label": "rear lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/RL/Links/LowerAft",
+            "in_m": [
+              0.005,
+              0.07,
+              0.226
+            ],
+            "out_m": [
+              0.005,
+              0.5938,
+              0.204835
+            ],
+            "length_m": 0.5242274289,
+            "apex_label": "rear lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pullrod",
+            "path": "Corners/RL/Links/Pullrod",
+            "in_m": [
+              0.345,
+              0.13,
+              0.17
+            ],
+            "out_m": [
+              0.025,
+              0.5418,
+              0.453835
+            ],
+            "length_m": 0.5937520924,
+            "apex_label": "rear pullrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "ToeLink",
+            "path": "Corners/RL/Links/ToeLink",
+            "in_m": [
+              -0.155,
+              0.07,
+              0.3
+            ],
+            "out_m": [
+              -0.12,
+              0.5888,
+              0.291835
+            ],
+            "length_m": 0.5200433705,
+            "apex_label": "rear toe link",
+            "inboard_joint": "fixed_ball"
+          }
+        ],
+        "services": [
+          {
+            "name": "Halfshaft",
+            "path": "Corners/RL/Services/Halfshaft",
+            "in_m": [
+              0.065,
+              0.09,
+              0.32
+            ],
+            "out_m": [
+              0.0,
+              0.6038,
+              0.321835
+            ],
+            "length_m": 0.5178984526
+          },
+          {
+            "name": "BrakeLine",
+            "path": "Corners/RL/Services/BrakeLine",
+            "in_m": [
+              0.165,
+              0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              0.5588,
+              0.431835
+            ],
+            "length_m": 0.482785726
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/RL/Services/SensorLoom",
+            "in_m": [
+              0.153,
+              0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              0.5588,
+              0.431835
+            ],
+            "length_m": 0.4779393866
+          }
+        ]
+      },
+      "RR": {
+        "path": "Corners/RR",
+        "center_m": [
+          0.0,
+          -0.772,
+          0.326835
+        ],
+        "contact_m": [
+          0.0,
+          -0.772,
+          0.0
+        ],
+        "loaded_radius_m": 0.326835,
+        "unloaded_diameter_m": 0.67,
+        "tread_width_m": 0.405,
+        "section_width_m": 0.456,
+        "rim_diameter_m": 0.3302,
+        "size": "405/670-13",
+        "camber_x_deg": -1.8,
+        "steered": false,
+        "steering_axis": {
+          "point_m": [
+            0.005,
+            -0.5938,
+            0.204835
+          ],
+          "unit": [
+            -0.060011878959336816,
+            0.1623850842429115,
+            0.9849008370385277
+          ]
+        },
+        "spin_axis_local": [
+          0,
+          1,
+          0
+        ],
+        "upright": "Corners/RR/Upright",
+        "axle": "Corners/RR/Upright/Axle",
+        "caliper": "Corners/RR/Upright/Axle/Caliper",
+        "duct": "Corners/RR/Upright/Axle/BrakeDuct",
+        "spin": "Corners/RR/Upright/Axle/Spin",
+        "tire": "Corners/RR/Upright/Axle/Spin/Tire",
+        "rim": "Corners/RR/Upright/Axle/Spin/Rim",
+        "disc": "Corners/RR/Upright/Axle/Spin/BrakeDisc",
+        "hub": "Corners/RR/Upright/Axle/Spin/Hub",
+        "wheel_query": "Corners/RR/Upright/Axle/WheelQuery",
+        "links": [
+          {
+            "name": "UpperForward",
+            "path": "Corners/RR/Links/UpperForward",
+            "in_m": [
+              0.475,
+              -0.14,
+              0.42
+            ],
+            "out_m": [
+              -0.012,
+              -0.5478,
+              0.483835
+            ],
+            "length_m": 0.6383923145,
+            "apex_label": "rear upper wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "UpperAft",
+            "path": "Corners/RR/Links/UpperAft",
+            "in_m": [
+              -0.075,
+              -0.09,
+              0.46
+            ],
+            "out_m": [
+              -0.012,
+              -0.5478,
+              0.483835
+            ],
+            "length_m": 0.4627288053,
+            "apex_label": "rear upper wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerForward",
+            "path": "Corners/RR/Links/LowerForward",
+            "in_m": [
+              0.575,
+              -0.13,
+              0.214
+            ],
+            "out_m": [
+              0.005,
+              -0.5938,
+              0.204835
+            ],
+            "length_m": 0.7349111764,
+            "apex_label": "rear lower wishbone fwd",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "LowerAft",
+            "path": "Corners/RR/Links/LowerAft",
+            "in_m": [
+              0.005,
+              -0.07,
+              0.226
+            ],
+            "out_m": [
+              0.005,
+              -0.5938,
+              0.204835
+            ],
+            "length_m": 0.5242274289,
+            "apex_label": "rear lower wishbone aft",
+            "inboard_joint": "fixed_ball"
+          },
+          {
+            "name": "Pullrod",
+            "path": "Corners/RR/Links/Pullrod",
+            "in_m": [
+              0.345,
+              -0.13,
+              0.17
+            ],
+            "out_m": [
+              0.025,
+              -0.5418,
+              0.453835
+            ],
+            "length_m": 0.5937520924,
+            "apex_label": "rear pullrod",
+            "inboard_joint": "rocker"
+          },
+          {
+            "name": "ToeLink",
+            "path": "Corners/RR/Links/ToeLink",
+            "in_m": [
+              -0.155,
+              -0.07,
+              0.3
+            ],
+            "out_m": [
+              -0.12,
+              -0.5888,
+              0.291835
+            ],
+            "length_m": 0.5200433705,
+            "apex_label": "rear toe link",
+            "inboard_joint": "fixed_ball"
+          }
+        ],
+        "services": [
+          {
+            "name": "Halfshaft",
+            "path": "Corners/RR/Services/Halfshaft",
+            "in_m": [
+              0.065,
+              -0.09,
+              0.32
+            ],
+            "out_m": [
+              0.0,
+              -0.6038,
+              0.321835
+            ],
+            "length_m": 0.5178984526
+          },
+          {
+            "name": "BrakeLine",
+            "path": "Corners/RR/Services/BrakeLine",
+            "in_m": [
+              0.165,
+              -0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              -0.5588,
+              0.431835
+            ],
+            "length_m": 0.482785726
+          },
+          {
+            "name": "SensorLoom",
+            "path": "Corners/RR/Services/SensorLoom",
+            "in_m": [
+              0.153,
+              -0.12,
+              0.455
+            ],
+            "out_m": [
+              -0.035,
+              -0.5588,
+              0.431835
+            ],
+            "length_m": 0.4779393866
+          }
+        ]
+      }
+    },
+    "tires": {
+      "variant_set": "tires",
+      "default": "dry",
+      "dry": {
+        "compound": "Supersoft",
+        "marking": "red",
+        "ink_linear_rgb": [
+          0.58,
+          0.0185,
+          0.0128
+        ],
+        "unloaded_diameter_m": 0.67,
+        "sizes": [
+          "305/670-13",
+          "405/670-13"
+        ]
+      },
+      "wet": {
+        "compound": "Intermediate",
+        "marking": "green",
+        "ink_linear_rgb": [
+          0.035,
+          0.57,
+          0.066
+        ],
+        "unloaded_diameter_m": 0.675,
+        "sizes": [
+          "305/675-13",
+          "405/675-13"
+        ],
+        "loaded_radius": "same cambered support envelope as dry, see wheels[*].loaded_radius_m",
+        "model": "directional chevron with circumferential channels",
+        "groove_depth_m": 0.0043
+      }
+    },
+    "cockpit": {
+      "path": "Cockpit/Steering",
+      "pivot_m": [
+        2.67,
+        0.0,
+        0.697
+      ],
+      "axis": [
+        -0.9961946980917455,
+        0.0,
+        -0.08715574274765817
+      ],
+      "insert": "generic helmeted insert, opaque metallic visor"
+    },
+    "drs": {
+      "path": "Aero/Rear/Flap",
+      "hinge_m": [
+        -0.4871,
+        0.0,
+        0.876
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "range_rad": [
+        0,
+        -0.385
+      ],
+      "actuator": "Aero/Rear/Actuator"
+    },
+    "limits": {
+      "front_steer_rad": [
+        -0.42,
+        0.42
+      ],
+      "compression_m": [
+        -0.045,
+        0.045
+      ],
+      "cockpit_rad": [
+        -3.49,
+        3.49
+      ],
+      "spin_rad": "continuous, unwrapped",
+      "drs_fraction": [
+        0,
+        1
+      ]
+    },
+    "estimated": [
+      "common wheelbase, tracks, overhangs and floor slope",
+      "body-frame offset, pickup coordinates, steering axes and control limits",
+      "inflated sections, rounded loaded envelopes and intermediate tread pattern",
+      "unseen surfaces, wing slots, underfloor details and small artwork"
+    ],
+    "visual_features": [
+      "Yellow and black body, rounded shoulders, narrow waist",
+      "Split intake throat with two internal dividers",
+      "Rising main exhaust and two lower wastegate outlets"
+    ],
+    "studio": "RS18_27/studio.usda",
+    "studio_wet": "RS18_27/studio_wet.usda",
+    "studio_gray": "RS18_27/studio_gray.usda"
+  }
+}

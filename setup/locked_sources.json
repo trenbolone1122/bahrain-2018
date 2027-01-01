@@ -1,0 +1,114 @@
+{
+  "scene.h": {
+    "path": "apex/scene.h",
+    "sha256": "c8e9775d8ace38fd915c10b9cf7d8e441fc9ff118d304053f1fafbd2a0d40202"
+  },
+  "scene.cpp": {
+    "path": "apex/scene.cpp",
+    "sha256": "eea09f8523503a4b123aecb7895dc15a5ad2b541f4fa7c5e333c172e7836f4c3"
+  },
+  "wheel_mount.h": {
+    "path": "apex/wheel_mount.h",
+    "sha256": "90fc8b763b6cd380663417884f71cb923752a39ab4a03c4e65c22d411b34db72"
+  },
+  "driver_head.h": {
+    "path": "apex/driver_head.h",
+    "sha256": "3a27dc9e31e5e3732e3c4c9763e85a113f8f6421977decb4e7b4554083b312d0"
+  },
+  "pilot.cpp": {
+    "path": "apex/pilot.cpp",
+    "sha256": "2c51909f6af225267e306894482ef764f4427d509753955b1094a60b400945e6"
+  },
+  "pilot_rig.h": {
+    "path": "apex/pilot_rig.h",
+    "sha256": "8e092aada4f516658e1984311fe3785a4e073fdf7c3e4520bcefab8f7a1a5d6d"
+  },
+  "wrist_lab/pilot_sleeve.h": {
+    "path": "apex/wrist_lab/pilot_sleeve.h",
+    "sha256": "667225624e41057943c5b46f44ac103d5214afad5e8d076416e6b30b1e244438"
+  },
+  "glove_cuff.h": {
+    "path": "apex/glove_cuff.h",
+    "sha256": "b6f941874d92c6849f9ba8171d3e4ba004a39d122a3212203b1c4154b05b3b3a"
+  },
+  "cockpit.cpp": {
+    "path": "apex/cockpit.cpp",
+    "sha256": "e63a0c2fe3106b3fca06e1c8c7e6599cb2fdd3e5cd4df5350d30aa32619c8be0"
+  },
+  "cockpit_parts.h": {
+    "path": "apex/cockpit_parts.h",
+    "sha256": "fc4a4dbd4c0f38a2da564bce310dc69b3f3589e536dae4899bf436806d1932cd"
+  },
+  "livery_art.h": {
+    "path": "apex/livery_art.h",
+    "sha256": "b0e121e4b2169360188b7df5d2d659856e709c8047c39048db7aad5c1df07ae8"
+  },
+  "bh_camera.h": {
+    "path": "apex/bh_camera.h",
+    "sha256": "58fde024ae3a9a0134a7e6a9cec988c6b34a982cc169cd633d0514c0ab6165a5"
+  },
+  "optix_api.h": {
+    "path": "apex/optix_api.h",
+    "sha256": "cd6c7707d5e34c3e49e8241366dc204203b8d5ec9a940b1ae72736b4798c0f65"
+  },
+  "bh_motion.h": {
+    "path": "apex/bh_motion.h",
+    "sha256": "14fd2ac3119b3130f875cf7c0449d3b4851dc76e874289a40214dd273a786fc2"
+  },
+  "bh_motion.cpp": {
+    "path": "apex/bh_motion.cpp",
+    "sha256": "14e132696b351a8ef41d1a1e77c96797a339760052526339ca006c48bbc2b393"
+  },
+  "bh_track.h": {
+    "path": "apex/bh_track.h",
+    "sha256": "f1b21fd49f82734cedf1a77a7e2314eec1589c5b7ff2ead7679cadbf52405b27"
+  },
+  "bh_optics.h": {
+    "path": "apex/bh_optics.h",
+    "sha256": "577e5b3f0c86d54168cd534bb9011717e3a25e2a1f006d3cfd25961b2b6f3458"
+  },
+  "bh_response.h": {
+    "path": "apex/bh_response.h",
+    "sha256": "b69f224fef0478c6f76ba4120edbecfac4e2fdf3537f45af36ed15958200d087"
+  },
+  "shading.cuh": {
+    "path": "apex/shading.cuh",
+    "sha256": "5ce5b272f80789099848ae63727f0604e5cc56dbacebd9725d5715e430aa7b69"
+  },
+  "river_ripple.cuh": {
+    "path": "apex/river_ripple.cuh",
+    "sha256": "11a9c48defc3b72ee15786b5f522be72436b7eabe8008f0022ca8b8b3348de40"
+  },
+  "bh_onboard.h": {
+    "path": "apex/bh_onboard.h",
+    "sha256": "3308b266b80433ec3fdde07046437655e53ebdf9d6d55b2aa23bc39f05d88a6f"
+  },
+  "optix_device.cu": {
+    "path": "apex/optix_device.cu",
+    "sha256": "6bad3c09df1cb1b115678144497cdaedfe484ff5293d216bc309df6f71abc5e0"
+  },
+  "bh_director.cpp": {
+    "path": "apex/bh_director.cpp",
+    "sha256": "357b1765fb09608700318e7c336976a30aaaf064ce82f36ad4e3ca2ee2d345c4"
+  },
+  "bh_camera.cpp": {
+    "path": "apex/bh_camera.cpp",
+    "sha256": "3d229cc7dc85c0ae138032e2858f4475db2c90f40574d6b2efe24e06584fa7b5"
+  },
+  "bh_light.cpp": {
+    "path": "apex/bh_light.cpp",
+    "sha256": "d589e4565d6c107c7496d61dad04d767d242d652599be2ffa5dfbc1ed0424d07"
+  },
+  "bh_sparks.h": {
+    "path": "apex/bh_sparks.h",
+    "sha256": "74f1e56f6d7164d50419ac496a2fba37ad257b09a2686d699af345a04859778d"
+  },
+  "bh_sparks.cpp": {
+    "path": "production/locked/bh_sparks.cpp",
+    "sha256": "f82c1211510db7341a8f963e9c05f39c1f15434b73ad6b4d77485f75f99cfb0a"
+  },
+  "bh_smoke.cpp": {
+    "path": "apex/bh_smoke.cpp",
+    "sha256": "9d83e8157ac09d884febf0b5ec77d8c7e0f40fb8c26ae581537fd263d2f69074"
+  }
+}

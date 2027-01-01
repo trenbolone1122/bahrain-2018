@@ -1,0 +1,7 @@
+{
+  "surface_sha256": "31ad8c3e219486a1a3c9d5422a8bfcae3b73cbcc952cd313166e684087157b33",
+  "triangles": 53544,
+  "median_error_m": 0.0004250208536782374,
+  "p90_error_m": 0.0019408861796062827,
+  "height_sha256": "177fa914ce205147070cf90a319398ef283aee92dfaab5a72dc59ebf5d32cfb2"
+}

@@ -1,0 +1,355 @@
+{
+  "ok": true,
+  "usd": [
+    0,
+    25,
+    11
+  ],
+  "car_count": 4,
+  "scope": "OpenUSD. Geometric test poses only, not a Newton solve or renderer check.",
+  "animation": "rig_test.usdc",
+  "checks": {
+    "W09_44": {
+      "motion": {
+        "samples": 51,
+        "structural_rod_samples": 1224,
+        "max_stationary_brake_error": 0,
+        "max_spin_group_error": 0,
+        "spin_vs_axle_change": 2.822845869908224,
+        "peak_jounce_m": 0.018000000000000016,
+        "peak_heading_rad": 0.20459547932780067,
+        "max_outboard_gap_m": 1.905277696907038e-11,
+        "max_length_error_m": 4.6340709047854034e-11,
+        "max_anchor_drift_m": 3.608224830031759e-16,
+        "max_rod_scale_error": 2.220446049250313e-16,
+        "max_flex_tip_error_m": 3.87345598214806e-12,
+        "max_actuator_gap_m": 5.551115123125783e-17,
+        "max_hinge_drift_m": 0,
+        "flap_open_rad": 0.385,
+        "column_rotation": 1.0816328723351796
+      },
+      "bounds_m": [
+        [
+          -0.708493709564209,
+          -1.0174893437526218,
+          -0.004872260718400412
+        ],
+        [
+          4.911399841308594,
+          1.0174893437526218,
+          1.1200000047683716
+        ]
+      ],
+      "dry": {
+        "meshes": 476,
+        "triangles": 5043027,
+        "bound_materials": 222,
+        "textures": [
+          "./textures/bh_cover_v1.png",
+          "./textures/bh_monocoque_v1.png",
+          "./textures/body_airbox_v3.png",
+          "./textures/pilot_gloves.png",
+          "./textures/twill_2x2_linear.png",
+          "./textures/twill_2x2_normal.png"
+        ],
+        "sidewall_rgb": [
+          0.62,
+          0.56,
+          0.042
+        ],
+        "max_ink_error": 5.361188453236111e-09,
+        "apex_clearance_mm": {
+          "FL": 0.24671,
+          "FR": 0.24671,
+          "RL": 0.00985,
+          "RR": 0.00985
+        },
+        "central_groove_mm": null,
+        "visor_opacity": 1.0
+      },
+      "wet": {
+        "meshes": 452,
+        "triangles": 4997963,
+        "bound_materials": 202,
+        "textures": [
+          "./textures/bh_cover_v1.png",
+          "./textures/bh_monocoque_v1.png",
+          "./textures/body_airbox_v3.png",
+          "./textures/pilot_gloves.png",
+          "./textures/twill_2x2_linear.png",
+          "./textures/twill_2x2_normal.png"
+        ],
+        "sidewall_rgb": [
+          0.035,
+          0.57,
+          0.066
+        ],
+        "max_ink_error": 7.163042540016442e-09,
+        "apex_clearance_mm": {
+          "FL": 0.05075,
+          "FR": 0.05075,
+          "RL": 0.00722,
+          "RR": 0.00722
+        },
+        "central_groove_mm": {
+          "FL": 4.3142,
+          "FR": 4.3142,
+          "RL": 4.3052,
+          "RR": 4.3052
+        },
+        "visor_opacity": 1.0
+      }
+    },
+    "MCL33_14": {
+      "motion": {
+        "samples": 51,
+        "structural_rod_samples": 1224,
+        "max_stationary_brake_error": 0,
+        "max_spin_group_error": 0,
+        "spin_vs_axle_change": 2.822845869908224,
+        "peak_jounce_m": 0.018000000000000016,
+        "peak_heading_rad": 0.20459547932780067,
+        "max_outboard_gap_m": 1.905257559842789e-11,
+        "max_length_error_m": 4.6340709047854034e-11,
+        "max_anchor_drift_m": 1.1102230246251565e-16,
+        "max_rod_scale_error": 2.220446049250313e-16,
+        "max_flex_tip_error_m": 3.873252636869751e-12,
+        "max_actuator_gap_m": 5.551115123125783e-17,
+        "max_hinge_drift_m": 0,
+        "flap_open_rad": 0.385,
+        "column_rotation": 1.0816328723351796
+      },
+      "bounds_m": [
+        [
+          -0.708493709564209,
+          -1.0174893437526227,
+          -0.004872260718400412
+        ],
+        [
+          4.911399841308594,
+          1.0174893437526218,
+          1.1200000047683716
+        ]
+      ],
+      "dry": {
+        "meshes": 455,
+        "triangles": 5952945,
+        "bound_materials": 195,
+        "textures": [
+          "./textures/twill_2x2_linear.png",
+          "./textures/twill_2x2_normal.png"
+        ],
+        "sidewall_rgb": [
+          0.62,
+          0.56,
+          0.042
+        ],
+        "max_ink_error": 5.361188453236111e-09,
+        "apex_clearance_mm": {
+          "FL": 0.24671,
+          "FR": 0.24671,
+          "RL": 0.00985,
+          "RR": 0.00985
+        },
+        "central_groove_mm": null,
+        "visor_opacity": 1.0
+      },
+      "wet": {
+        "meshes": 431,
+        "triangles": 5907881,
+        "bound_materials": 175,
+        "textures": [
+          "./textures/twill_2x2_linear.png",
+          "./textures/twill_2x2_normal.png"
+        ],
+        "sidewall_rgb": [
+          0.035,
+          0.57,
+          0.066
+        ],
+        "max_ink_error": 7.163042540016442e-09,
+        "apex_clearance_mm": {
+          "FL": 0.05075,
+          "FR": 0.05075,
+          "RL": 0.00722,
+          "RR": 0.00722
+        },
+        "central_groove_mm": {
+          "FL": 4.3142,
+          "FR": 4.3142,
+          "RL": 4.3052,
+          "RR": 4.3052
+        },
+        "visor_opacity": 1.0
+      }
+    },
+    "VJM11_31": {
+      "motion": {
+        "samples": 51,
+        "structural_rod_samples": 1224,
+        "max_stationary_brake_error": 0,
+        "max_spin_group_error": 0,
+        "spin_vs_axle_change": 2.822845869908224,
+        "peak_jounce_m": 0.018000000000000016,
+        "peak_heading_rad": 0.20459547932780067,
+        "max_outboard_gap_m": 1.905257559842789e-11,
+        "max_length_error_m": 4.6340709047854034e-11,
+        "max_anchor_drift_m": 1.1102230246251565e-16,
+        "max_rod_scale_error": 2.220446049250313e-16,
+        "max_flex_tip_error_m": 3.873354304478836e-12,
+        "max_actuator_gap_m": 5.551115123125783e-17,
+        "max_hinge_drift_m": 0,
+        "flap_open_rad": 0.385,
+        "column_rotation": 1.0816328723351796
+      },
+      "bounds_m": [
+        [
+          -0.708493709564209,
+          -1.0174893437526218,
+          -0.004872260718400412
+        ],
+        [
+          4.911399841308594,
+          1.0174893437526227,
+          1.1200000047683716
+        ]
+      ],
+      "dry": {
+        "meshes": 454,
+        "triangles": 5716916,
+        "bound_materials": 192,
+        "textures": [
+          "./textures/twill_2x2_linear.png",
+          "./textures/twill_2x2_normal.png"
+        ],
+        "sidewall_rgb": [
+          0.58,
+          0.0185,
+          0.0128
+        ],
+        "max_ink_error": 1.6694135290202657e-08,
+        "apex_clearance_mm": {
+          "FL": 0.24671,
+          "FR": 0.24671,
+          "RL": 0.00985,
+          "RR": 0.00985
+        },
+        "central_groove_mm": null,
+        "visor_opacity": 1.0
+      },
+      "wet": {
+        "meshes": 430,
+        "triangles": 5671852,
+        "bound_materials": 172,
+        "textures": [
+          "./textures/twill_2x2_linear.png",
+          "./textures/twill_2x2_normal.png"
+        ],
+        "sidewall_rgb": [
+          0.035,
+          0.57,
+          0.066
+        ],
+        "max_ink_error": 7.163042540016442e-09,
+        "apex_clearance_mm": {
+          "FL": 0.05075,
+          "FR": 0.05075,
+          "RL": 0.00722,
+          "RR": 0.00722
+        },
+        "central_groove_mm": {
+          "FL": 4.3142,
+          "FR": 4.3142,
+          "RL": 4.3052,
+          "RR": 4.3052
+        },
+        "visor_opacity": 1.0
+      }
+    },
+    "RS18_27": {
+      "motion": {
+        "samples": 51,
+        "structural_rod_samples": 1224,
+        "max_stationary_brake_error": 0,
+        "max_spin_group_error": 0,
+        "spin_vs_axle_change": 2.822845869908224,
+        "peak_jounce_m": 0.018000000000000016,
+        "peak_heading_rad": 0.20459547932780067,
+        "max_outboard_gap_m": 1.9052558700404396e-11,
+        "max_length_error_m": 4.6340709047854034e-11,
+        "max_anchor_drift_m": 3.608224830031759e-16,
+        "max_rod_scale_error": 2.220446049250313e-16,
+        "max_flex_tip_error_m": 3.87345598214806e-12,
+        "max_actuator_gap_m": 5.551115123125783e-17,
+        "max_hinge_drift_m": 0,
+        "flap_open_rad": 0.385,
+        "column_rotation": 1.0816328723351796
+      },
+      "bounds_m": [
+        [
+          -0.708493709564209,
+          -1.0174893437526218,
+          -0.004872260718400412
+        ],
+        [
+          4.911399841308594,
+          1.0174893437526218,
+          1.1200000047683716
+        ]
+      ],
+      "dry": {
+        "meshes": 437,
+        "triangles": 6101782,
+        "bound_materials": 190,
+        "textures": [
+          "./textures/twill_2x2_linear.png",
+          "./textures/twill_2x2_normal.png"
+        ],
+        "sidewall_rgb": [
+          0.58,
+          0.0185,
+          0.0128
+        ],
+        "max_ink_error": 1.6694135290202657e-08,
+        "apex_clearance_mm": {
+          "FL": 0.24671,
+          "FR": 0.24671,
+          "RL": 0.00985,
+          "RR": 0.00985
+        },
+        "central_groove_mm": null,
+        "visor_opacity": 1.0
+      },
+      "wet": {
+        "meshes": 413,
+        "triangles": 6056718,
+        "bound_materials": 170,
+        "textures": [
+          "./textures/twill_2x2_linear.png",
+          "./textures/twill_2x2_normal.png"
+        ],
+        "sidewall_rgb": [
+          0.035,
+          0.57,
+          0.066
+        ],
+        "max_ink_error": 7.163042540016442e-09,
+        "apex_clearance_mm": {
+          "FL": 0.05075,
+          "FR": 0.05075,
+          "RL": 0.00722,
+          "RR": 0.00722
+        },
+        "central_groove_mm": {
+          "FL": 4.3142,
+          "FR": 4.3142,
+          "RL": 4.3052,
+          "RR": 4.3052
+        },
+        "visor_opacity": 1.0
+      }
+    }
+  },
+  "rod_samples": 4896,
+  "seconds": 1.765
+}

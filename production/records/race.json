@@ -1,0 +1,217 @@
+{
+  "python": "3.12.3",
+  "system": "Linux",
+  "arch": "x86_64",
+  "libc": [
+    "glibc",
+    "2.39"
+  ],
+  "cpu_only": true,
+  "versions": {
+    "ovphysx": "0.8.1.45833638316",
+    "ovstage": "0.4.0.1794520352",
+    "physx-usd-schemas": "25.11.3.46979832480",
+    "warp-lang": "1.19.0",
+    "numpy": "2.2.6",
+    "packaging": "23.2"
+  },
+  "car": [
+    44,
+    14,
+    31,
+    27
+  ],
+  "samples": 2719,
+  "time_s": [
+    -4.0,
+    18.65
+  ],
+  "xy_error_m": {
+    "max": 0.01878089312379718,
+    "t": 6.683333333333334,
+    "car": 27,
+    "p95": 0.005372092548539987
+  },
+  "xy_rms_m": 0.0033779113692496547,
+  "xy_error_by_car_max_m": [
+    0.013437832646713346,
+    0.01442703901452173,
+    0.01388603738200402,
+    0.01878089312379718
+  ],
+  "speed_error_mps": {
+    "max": 0.37236045144244656,
+    "t": 6.616666666666667,
+    "car": 27,
+    "p95": 0.08356279185348967
+  },
+  "speed_range_mps": [
+    15.279703976551207,
+    92.79746156312208
+  ],
+  "events": [
+    {
+      "other": 14,
+      "forward": true,
+      "time_s": 2.3978592957374003,
+      "target_s": 2.3978962,
+      "error_frames_50hz": -0.0018452131299806496
+    },
+    {
+      "other": 31,
+      "forward": true,
+      "time_s": 6.613276528903404,
+      "target_s": 6.6154596,
+      "error_frames_50hz": -0.1091535548298328
+    },
+    {
+      "other": 27,
+      "forward": true,
+      "time_s": 9.370114693027007,
+      "target_s": 9.3702799,
+      "error_frames_50hz": -0.00826034864962466
+    }
+  ],
+  "closest": {
+    "pair": [
+      27,
+      31
+    ],
+    "time_s": 8.466666666666667,
+    "separation_lower_bound_m": 0.1617911044277509
+  },
+  "contact_fraction": 1.0,
+  "wheel_samples": 43504,
+  "first_shot_wheel_speed_rad_s": [
+    [
+      210.94589233398438,
+      210.8612518310547,
+      216.82955932617188,
+      216.588623046875
+    ],
+    [
+      202.93191528320312,
+      202.84788513183594,
+      208.12094116210938,
+      207.91824340820312
+    ],
+    [
+      197.67312622070312,
+      197.61663818359375,
+      203.14877319335938,
+      202.99652099609375
+    ],
+    [
+      195.84474182128906,
+      195.7484588623047,
+      201.28927612304688,
+      201.04039001464844
+    ]
+  ],
+  "peak_slip": {
+    "max": 0.10734839737415314,
+    "t": 6.758333333333333,
+    "car": 31,
+    "p95": 0.0682126134634018
+  },
+  "max_slip_angle_rad": 0.11441323906183243,
+  "slip_p95": 0.048789408057928085,
+  "free_samples": 132,
+  "free_slip_p95": 0.0009784288704395294,
+  "roll_range_deg": [
+    -1.735363245010376,
+    0.8041301965713501
+  ],
+  "pitch_range_deg": [
+    -1.9003264904022217,
+    1.7513494491577148
+  ],
+  "yaw_range_deg": [
+    -137.5046844482422,
+    9.911388397216797
+  ],
+  "brake_transfer_mm": [
+    13.589577527741602,
+    8.717309127697852,
+    13.165576902623751,
+    13.453875755993732
+  ],
+  "compression_range_mm": [
+    -8.501114310747651,
+    33.82975970296684
+  ],
+  "wheel_speed_range_rad_s": [
+    43.69445037841797,
+    291.3638000488281
+  ],
+  "normal_load_range_n": [
+    185.3129425048828,
+    8765.591796875
+  ],
+  "actual_mu_range": [
+    2.5980892181396484,
+    2.5999999046325684
+  ],
+  "steer_range_rad": [
+    -0.2767631709575653,
+    0.10204190015792847
+  ],
+  "control_peaks": {
+    "throttle": 0.679375946521759,
+    "brake": 0.7467112038352273,
+    "brake_rear": 0.8751139090401786,
+    "steer": 0.5765899419784546
+  },
+  "refinement": {
+    "clock_s": [
+      5.95,
+      8.8
+    ],
+    "samples": 343,
+    "hz": [
+      120,
+      240
+    ],
+    "front_xy_max_m": 0.0032724484831487682,
+    "front_xy_p95_m": 0.002485502009881918,
+    "velocity_max_mps": 0.10114625841379166,
+    "compression_max_mm": 0.254608690738678,
+    "fine_contact_fraction": 1.0
+  },
+  "mapped_pedal_and_actual_steer_max_error": 7.947285951548366e-08,
+  "torque_proof": "mapped f32 writes; tire moment + damping + angular impulse",
+  "torque_balance_rms_nm": 12.117208430207423,
+  "torque_balance_p95_nm": 19.598444189457133,
+  "torque_balance_max_nm": 181.02398635897794,
+  "status": "PASS",
+  "checks": {
+    "readback": true,
+    "contacts": true,
+    "launch": true,
+    "pass_order": true,
+    "pass_timing": true,
+    "separation": true,
+    "track": true,
+    "rolling": true,
+    "braking_transfer": true,
+    "finer_step": true,
+    "torque_response": true
+  },
+  "hz": 120,
+  "pre_roll_s": 0.6,
+  "origin_m": [
+    710.0,
+    -10.0,
+    3.0
+  ],
+  "station_reference_max_m": 0.004019901154606487,
+  "kinematic_intervals": [],
+  "external_guidance": "none; COM aerodynamic forces only",
+  "mass_kg": 815.0,
+  "drive": "lsd",
+  "grip": 2.6,
+  "downforce_per_mass_v2": 0.00355,
+  "drag_per_mass_v2": 0.0008,
+  "cache_bytes": 5503578,
+  "cache_sha256": "b042619bc462776bc6583934c7edb4cd128731f8b7f0f931b94bed2a543475ab"
+}

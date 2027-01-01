@@ -1,0 +1,7 @@
+# Isolated OVRTX process only. Linux x86-64, glibc >= 2.35; Python 3.12.
+# Obtain permission for NVIDIA's terms BEFORE installing or using either library.
+# Source: https://pypi.nvidia.com/ovrtx/ (the PyPI ovrtx sdist is a wheel stub)
+ovrtx @ https://pypi.nvidia.com/ovrtx/ovrtx-0.7.0.1794596436-py3-none-manylinux_2_35_x86_64.whl#sha256=1e36c2e6d892650cdc46edb58ebfd668addb5b7fd3b0b15fe9f32b1b9b12c0ee
+ovstage==0.4.0.1794520352
+numpy==2.2.6
+pillow==11.3.0

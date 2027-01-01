@@ -1,0 +1,13 @@
+{
+  "entry": 14,
+  "chassis": "McLaren MCL33",
+  "constructor": "McLaren Renault",
+  "dry": "Soft",
+  "visual_features": [
+    "Early solid thumb nose, extended slotted front wing pylons; not the Spanish GP ducts",
+    "Papaya tub, blue engine-cover blade and blue-black wings",
+    "Front pushrods, rear pullrods, single low twin-element T-wing"
+  ],
+  "builder": "rivalCore + rivalWheels, Bahrain early nose and support set",
+  "script": "../model.cpp"
+}

@@ -1,0 +1,1972 @@
+{
+  "bhvgleam17-0": {
+    "receipt": {
+      "ok": true,
+      "name": "bhvgleam17-0",
+      "state": "complete"
+    },
+    "original_sha256": "4cba7d6e8990811c370034c0b6476bcb549755962eab8dd239231b872d160549",
+    "samples": [
+      {
+        "frame": 800,
+        "counts": [
+          22200,
+          212353,
+          23729
+        ],
+        "motion": {
+          "primary": "078c3f1bf4c327200b1225d6135e6a4cef109e4a2597f158a6fbd891be9fd2d8",
+          "traffic": "e1cc74c97b369dad0307da7f99ef4c6f401664cc3b92ca22f3beae37038972db"
+        }
+      },
+      {
+        "frame": 801,
+        "counts": [
+          22271,
+          212419,
+          23332
+        ],
+        "motion": {
+          "primary": "39454cf1f3fbcdfb8d63970a0eacbf01f25b981ae28188d91d34d211e36317e4",
+          "traffic": "6eb1d4d44b75e84f1b1233e31798febc93df737a0ebe610964303324a9464b59"
+        }
+      },
+      {
+        "frame": 802,
+        "counts": [
+          22305,
+          212623,
+          22944
+        ],
+        "motion": {
+          "primary": "c535ef6ec4da207ed29338570e2abbb90b59f63867912f10bf7686d121ee743d",
+          "traffic": "eeb7769b3135140f29db8c5122c8c2c130cd3486f36607b0d40efd4ebbe51f00"
+        }
+      },
+      {
+        "frame": 803,
+        "counts": [
+          22340,
+          212506,
+          22529
+        ],
+        "motion": {
+          "primary": "3ceb4aeefdf12281bf1e6ee5468932ac17385d5804781fc1f14a38690746a86a",
+          "traffic": "6604a327759f369decbbd6b818dd36df0ca7098bd7c80969fac894cd6cc50b20"
+        }
+      },
+      {
+        "frame": 804,
+        "counts": [
+          22253,
+          212322,
+          22166
+        ],
+        "motion": {
+          "primary": "fd77da42e1c8ff17236846433e16bb5d48aa8417a09c5a5622e479aa36faf947",
+          "traffic": "bbe8466d4dcc37da4fe8c77408cdf9d12f3c5fd77717fdcad99d9216adb6f9b0"
+        }
+      },
+      {
+        "frame": 805,
+        "counts": [
+          22249,
+          212057,
+          21804
+        ],
+        "motion": {
+          "primary": "af65fd77b5099caa58a828aa47e936c4fa3afd5211e2db7f42a96fa958e6fad0",
+          "traffic": "85876e34743018b4d53dcec8ab0ca6dfc8b58098f70e1851e954ca10439e9e4a"
+        }
+      },
+      {
+        "frame": 806,
+        "counts": [
+          22190,
+          211841,
+          21449
+        ],
+        "motion": {
+          "primary": "063d539f90816decf8f71399c94aecbcd6ab98acf9d8e48aaec15ec88c64ed42",
+          "traffic": "526a6521ef687e3e777f7400b8f758717aba008213382d2a7cbd02d8d603d1eb"
+        }
+      },
+      {
+        "frame": 807,
+        "counts": [
+          22165,
+          211715,
+          21076
+        ],
+        "motion": {
+          "primary": "82421be588fb427b1459799eb4d22f71d517ac58ad2132b281ef2817215d7e4a",
+          "traffic": "3c0416f6a99dc4ec24ddef9d097296d215b0de8ed9ee90df719245386a5ea19d"
+        }
+      },
+      {
+        "frame": 808,
+        "counts": [
+          22154,
+          211683,
+          20767
+        ],
+        "motion": {
+          "primary": "d992912ba59b4d04543b5be5eafd59a1c99f01591a59291ab146c37158938022",
+          "traffic": "fa41e58e9041d4f2897d25d040248bf038db3b5da4ade31b2bd0b64a7fe737f8"
+        }
+      },
+      {
+        "frame": 809,
+        "counts": [
+          22119,
+          211689,
+          20490
+        ],
+        "motion": {
+          "primary": "8056f6f7e34066e9799cd779b51c8d26e04bd827c5cb17cce0342e27395e2c14",
+          "traffic": "bc987f5e7afe3af2f5cdb78a777215a4c315b26c7fe68b24cc86deeaab1d4a55"
+        }
+      },
+      {
+        "frame": 810,
+        "counts": [
+          22029,
+          211595,
+          20249
+        ],
+        "motion": {
+          "primary": "264aa471c2608e4db820fcd6debca7da5fe0a5e18ad02b39469b22d3f04f2951",
+          "traffic": "64c32018d1455bebd569a77078c421a9367a07c91bf3ddd72ce8861453ddb719"
+        }
+      },
+      {
+        "frame": 811,
+        "counts": [
+          21959,
+          211232,
+          20026
+        ],
+        "motion": {
+          "primary": "8608e213ffce6e2975bc6d017e9ce12a5aa2adcc2e56e0de8eaa1651e55e23df",
+          "traffic": "05225cb415d2248812af0de9cab2249f065fb92c61f3de19ff02bb138e7cd51a"
+        }
+      },
+      {
+        "frame": 812,
+        "counts": [
+          21916,
+          211186,
+          19914
+        ],
+        "motion": {
+          "primary": "264c9baaaa0ba92104d0ad050129087996660995048bb9e6192f1ec8845b371e",
+          "traffic": "7258048581a8eecca6cce4bcd86d6f9d8547d0f9ab67dc31d6a3a6f7d9c7f968"
+        }
+      },
+      {
+        "frame": 813,
+        "counts": [
+          21859,
+          210910,
+          19845
+        ],
+        "motion": {
+          "primary": "73632ac959e4ba3f7096f20227e1f960c7b726e92d215c3ec4c8a631371d0002",
+          "traffic": "b5d56289858340cb87871afdab0cc188aa34e268426a2d4cfe7ee8a1fe8846d1"
+        }
+      },
+      {
+        "frame": 814,
+        "counts": [
+          21771,
+          210383,
+          19797
+        ],
+        "motion": {
+          "primary": "6b31affeb320fa65b4eeb38711d31f33d44a43155a9eb28f7b22498ed4b61c8a",
+          "traffic": "a2c04139ceadac4891b232f3d7b1db82d034e27ac306fb32ebc8f0078094bffb"
+        }
+      },
+      {
+        "frame": 815,
+        "counts": [
+          21654,
+          209638,
+          19766
+        ],
+        "motion": {
+          "primary": "a26b3636a42aa429bbe152532ba21c91ef5404a07c88e598097aff3ccc54b082",
+          "traffic": "9764dc27938b0bf748b7ae214b7412695ed95bf81c629ee9d3206519dfbad935"
+        }
+      },
+      {
+        "frame": 816,
+        "counts": [
+          21620,
+          208869,
+          19667
+        ],
+        "motion": {
+          "primary": "340b0e11204d00b64cc8fe242833d4ac36fee357ef2d8f8b6738067fca668658",
+          "traffic": "18f7116353add601f625f920efe68234cd4aaea97d1644979e3ee91bb8abfb41"
+        }
+      },
+      {
+        "frame": 817,
+        "counts": [
+          21538,
+          207760,
+          19577
+        ],
+        "motion": {
+          "primary": "94ae447f5bb7b884a78d438c318341ef852b5b03639235f89e1013568aee1983",
+          "traffic": "7bca735b182fa5be1276ec762387cdcd5cbfbaab17348b173a71dbc6fb798e5f"
+        }
+      },
+      {
+        "frame": 818,
+        "counts": [
+          21493,
+          206440,
+          19479
+        ],
+        "motion": {
+          "primary": "637c75f0b80e534490f8c7e2e7a55e08d4a1eeaa8adf3b1c6ad66c280bd8318e",
+          "traffic": "b3b5c04de659e39b795ee69af28441cbdecaebebbd3269517f1f232041f4419e"
+        }
+      },
+      {
+        "frame": 819,
+        "counts": [
+          21374,
+          205562,
+          19404
+        ],
+        "motion": {
+          "primary": "6e382d5b1113b8a14b31d767b7389c6066592d99e2297a5709defc049c5b139d",
+          "traffic": "e8677b54a0cac10614427646cb2587e6930fba33daac3bfbf4f1e0df1c5d6abd"
+        }
+      },
+      {
+        "frame": 820,
+        "counts": [
+          21295,
+          204021,
+          19333
+        ],
+        "motion": {
+          "primary": "5a27aff1445640d5da60ab6b007cfcc638798eb4c56baf12bd366505c5c1197a",
+          "traffic": "f78ae243e0d4c59892ca6688edb8f2beef73b3b0bf64f858c37bb451bc9f0b9a"
+        }
+      },
+      {
+        "frame": 821,
+        "counts": [
+          21228,
+          202349,
+          19310
+        ],
+        "motion": {
+          "primary": "dae526e7b03552d859fe0bb79b95dab120e3dadeafff20d1f9ae05ce3708e3a2",
+          "traffic": "ccee4f1f836e431de59b078a30c233bae431ec45272c01ad0bc4b0497fe8a1d6"
+        }
+      },
+      {
+        "frame": 822,
+        "counts": [
+          21139,
+          201000,
+          19282
+        ],
+        "motion": {
+          "primary": "ff95759dad48955998ff7b2fd8452fd778766d3354b4075e09d47a204ce040da",
+          "traffic": "261b7c916cf9e5f16da1af3c3cb887f8e13ce7bf589bbc251b76da0e52162e32"
+        }
+      },
+      {
+        "frame": 823,
+        "counts": [
+          21119,
+          199764,
+          19265
+        ],
+        "motion": {
+          "primary": "f8c5296e3aab6fb8b0cf2ae3c09bdadbc5ddc69dc7d7ade342eb8c0c7724544e",
+          "traffic": "f6f95c53ee3e8b7e4814f389a41948e5590dd059adc1aa348b1d798dcb620af1"
+        }
+      },
+      {
+        "frame": 824,
+        "counts": [
+          21105,
+          198323,
+          19247
+        ],
+        "motion": {
+          "primary": "4436b3a1d47286ee3ca1da2d4947a3172466d255343f5f395302a1dc5b5630d8",
+          "traffic": "7248449d195178a02b3863622dad98f3c31d3ce2cd9c9509501921b01b33e3cc"
+        }
+      },
+      {
+        "frame": 825,
+        "counts": [
+          20960,
+          197388,
+          19471
+        ],
+        "motion": {
+          "primary": "2f5490ed06176b2f9541e3d470769140359ed6f2f8e4a115e53990e4b714aaa1",
+          "traffic": "798ba3f62e8c0fa4a56db7a5efbad769a2042c888bb422bb987a2a681a16c493"
+        }
+      },
+      {
+        "frame": 826,
+        "counts": [
+          20922,
+          196037,
+          19827
+        ],
+        "motion": {
+          "primary": "552b48ee583bdd55ba189bb0985c654fc6205eca1379e938310a85936461067e",
+          "traffic": "dd493cbb5d74383aac29c8c3fbd8ab52db06805f3748143ccea3da85fe99124d"
+        }
+      },
+      {
+        "frame": 827,
+        "counts": [
+          20829,
+          195089,
+          20228
+        ],
+        "motion": {
+          "primary": "d692b416a2e3fd87a5d3c431038064a4a344992b592ba548d7f011eb11bb5874",
+          "traffic": "99cac26bed1e5a3411ae985671a10c9095e0b2cdbc0127ec1189d2665eab98aa"
+        }
+      },
+      {
+        "frame": 828,
+        "counts": [
+          20714,
+          194097,
+          20667
+        ],
+        "motion": {
+          "primary": "06f4367f2395a32db2e041ea99d81261babfde342bbdbbb6e9ad0c7d3d747bc2",
+          "traffic": "ca8c2384c3e54f30f165a08dd794670da97d3aeb621ae815dcd4da2bb8c026a1"
+        }
+      },
+      {
+        "frame": 829,
+        "counts": [
+          20659,
+          193386,
+          21180
+        ],
+        "motion": {
+          "primary": "277719d1ba372693add030de40f02753ea70b3b66c081d9bc8fc0ea689b1d0fe",
+          "traffic": "8d52961f2986ebbf5b4d4b68fa596a1247f55fb93a7a46e83c311369b8b13a16"
+        }
+      },
+      {
+        "frame": 830,
+        "counts": [
+          20586,
+          192637,
+          21720
+        ],
+        "motion": {
+          "primary": "c960426bc23491101af2cf0ba8318e79d76c6720248da4f130c19e621597371b",
+          "traffic": "001491b51194b25c4fa6bc3250c971651b020b000f3436ce4e391617cbff30a2"
+        }
+      },
+      {
+        "frame": 831,
+        "counts": [
+          20569,
+          192235,
+          22265
+        ],
+        "motion": {
+          "primary": "71f95c228a9e4cddeb8c38e69ce5fd20402524e6747362fd45dc5cbc22d3de30",
+          "traffic": "842920455b353715aca030566310535cc13504e67bd1882aef479900125b053f"
+        }
+      }
+    ]
+  },
+  "bhvgleam17-1": {
+    "receipt": {
+      "ok": true,
+      "name": "bhvgleam17-1",
+      "state": "complete"
+    },
+    "original_sha256": "af0b08c3a39a1f8957498a99516848b20c4e20e38b9dcfc0d77781fbf2923e46",
+    "samples": [
+      {
+        "frame": 832,
+        "counts": [
+          20494,
+          191763,
+          22796
+        ],
+        "motion": {
+          "primary": "8ba51835256521c0f0d91a8e7d9fc713913cc2173c507cd21c6c46ddc0e8bfff",
+          "traffic": "7553c2b6994de048b1d181e8817bce56a09dc27dafb5469d7d36a3e3f2f44e4e"
+        }
+      },
+      {
+        "frame": 833,
+        "counts": [
+          20579,
+          191347,
+          23340
+        ],
+        "motion": {
+          "primary": "f57443e42cc025ae2e5be209196f6d354b129a881ce12227d664b92f6f13e7a0",
+          "traffic": "7aad1ee4989638c840a3e5b31597100d174337f3b22ed09e2c74009963fafbd8"
+        }
+      },
+      {
+        "frame": 834,
+        "counts": [
+          20585,
+          191207,
+          23938
+        ],
+        "motion": {
+          "primary": "17af4b098abedbf7b1b35101f361ed028e6be5dd8ad322a240d458aa563e6623",
+          "traffic": "fad9ffc9ada2838f061845126db4e173594f724e6e9f859abb6dd6f07eb0957b"
+        }
+      },
+      {
+        "frame": 835,
+        "counts": [
+          20550,
+          190731,
+          24546
+        ],
+        "motion": {
+          "primary": "704e87ff6f65d9200c3d73ffce9f2a83e357162500365d766a96217f65c30ad6",
+          "traffic": "3a64dd7ecc7487b68da081017d8b77690642c7aecafbcdbc8436c69135183b7d"
+        }
+      },
+      {
+        "frame": 836,
+        "counts": [
+          20470,
+          190240,
+          25234
+        ],
+        "motion": {
+          "primary": "6fd844b09201aa3f3c6261c943e1f221f56d33fdb214d1d8a0cfee4369cd9fc7",
+          "traffic": "e0170152b787efd1444fed92789dd97b1a0706bea7d742eebbf4596d0dda707e"
+        }
+      },
+      {
+        "frame": 837,
+        "counts": [
+          20385,
+          189818,
+          25896
+        ],
+        "motion": {
+          "primary": "765abcd289bfefcc05b690cc7c233b8a525c3e6d427886169daf7b39d888f79c",
+          "traffic": "1ea027646a0ae24ad743d8a30ecee144507f08619f1ef545d5c903959a0002e4"
+        }
+      },
+      {
+        "frame": 838,
+        "counts": [
+          20345,
+          188919,
+          26577
+        ],
+        "motion": {
+          "primary": "27db038ce455ca803f3b569a327042b67fe657db6f3a246e57a455c71ec1d2e0",
+          "traffic": "272c5e5070b09430616e6ce5a0ec56f7bd218f56e59ca7aaadba3fe4a239d66c"
+        }
+      },
+      {
+        "frame": 839,
+        "counts": [
+          20280,
+          188286,
+          27269
+        ],
+        "motion": {
+          "primary": "3836c069953d728f0b1923cc8e9640dec1b62e7b2c7dbf5c0bd0dc1696d2f98a",
+          "traffic": "8283c1144a8a08143c36c46840c7f5c1524214217a35925717e79671059f31f7"
+        }
+      },
+      {
+        "frame": 840,
+        "counts": [
+          20327,
+          187579,
+          27941
+        ],
+        "motion": {
+          "primary": "fafbe4967a361b085e2080b922508a6d0f50f4ea5f63794029c84bbf32b0b7a1",
+          "traffic": "c22b95f2eb516610b19c99c1c78bdc38fba5f93d6569834f1fc8aecb67150846"
+        }
+      },
+      {
+        "frame": 841,
+        "counts": [
+          20386,
+          186953,
+          28657
+        ],
+        "motion": {
+          "primary": "5d82e135aa7f197de06f0b45ac50eda060ea61fe2e6caf19d2186108774e5321",
+          "traffic": "92f96db09bc76d4f803e749cc66e05ea7dacc077466bd69832d69ca7819cb8a3"
+        }
+      },
+      {
+        "frame": 842,
+        "counts": [
+          20361,
+          186882,
+          29257
+        ],
+        "motion": {
+          "primary": "44dcdc7070f89417e372f1ba92010708f10b09d588d49b69f7e9113fffff1761",
+          "traffic": "2516ed06453ab05bcad4985b5f34e3f05844133e3322b6ba1c6fc26b0f920a4e"
+        }
+      },
+      {
+        "frame": 843,
+        "counts": [
+          20338,
+          186743,
+          29972
+        ],
+        "motion": {
+          "primary": "74f615e348433482aabe3fd4d709438f08cd8d7183d8e167e7531b24260c0cec",
+          "traffic": "8da04d5f2b9aaf4f49fb044f751f504d6b6a6c8fa913aa1600b9eae0c1a149ff"
+        }
+      },
+      {
+        "frame": 844,
+        "counts": [
+          20415,
+          187057,
+          30630
+        ],
+        "motion": {
+          "primary": "000815c94da8683052b34dff6b5716a66896e431e65b3f5231712b38838c26c2",
+          "traffic": "381d2a617faf410a386b9744bf186e60b144800115dbaf87f271e604a7762d49"
+        }
+      },
+      {
+        "frame": 845,
+        "counts": [
+          20534,
+          186610,
+          31306
+        ],
+        "motion": {
+          "primary": "955a6945875f2d2e3ffc83aa00f53e79270394c36e981f5641ac69f291fbe379",
+          "traffic": "3ad52f660940aaba1a0a03846f9a5cb040e5b91b8d58252053d09199e968be9b"
+        }
+      },
+      {
+        "frame": 846,
+        "counts": [
+          20470,
+          186905,
+          32119
+        ],
+        "motion": {
+          "primary": "42f17eec5edb364d308b6d59ab8975d1b0935f6625046810e04845e7abc5e8b2",
+          "traffic": "1468f81004ab79d5868311233cb7655ca6b241b30bc0f8f92d0f811efd7fd6bd"
+        }
+      },
+      {
+        "frame": 847,
+        "counts": [
+          20458,
+          187238,
+          32869
+        ],
+        "motion": {
+          "primary": "3f675b222568ab6d419d36d6c95174aec0a0d50960eae66ded7e869446b80da0",
+          "traffic": "8b29d4a1f0a8d200b201cd14d1dec3db4ed251b65d0a3278af463626d85f73f7"
+        }
+      },
+      {
+        "frame": 848,
+        "counts": [
+          20410,
+          187662,
+          33647
+        ],
+        "motion": {
+          "primary": "7f6dc3bbeda4fce61abeb8498beec36ad6416b664a8e161506cb74ead7387db5",
+          "traffic": "f3266d0e35c5396e2d17c81442cf9623f8feb6587a0722c1d06fabd1bf4db7b9"
+        }
+      },
+      {
+        "frame": 849,
+        "counts": [
+          20457,
+          187686,
+          34388
+        ],
+        "motion": {
+          "primary": "c629103ebabadb2a41127ac47e6233a0d81859ded4c47caa28029ccc417008d2",
+          "traffic": "c71ad8ea79f5f78eb0c504edcb222c8a5dbbb072853bbd8ab15c256d7efc26a6"
+        }
+      },
+      {
+        "frame": 850,
+        "counts": [
+          20492,
+          187698,
+          35082
+        ],
+        "motion": {
+          "primary": "519b1e38ab827d08bf7290ff748124d220b358d6660e8a3aa12af2f4c4b66c62",
+          "traffic": "28ed2665b8a8da4845e071d28dc39374dd377e26922c748f978bf832e57c2e54"
+        }
+      },
+      {
+        "frame": 851,
+        "counts": [
+          20525,
+          187799,
+          35780
+        ],
+        "motion": {
+          "primary": "415d35ccf5fc5a5b296c0e81cf0d35eefe20918d494da2a86565c49b282ed8a8",
+          "traffic": "14c63f84aeca6a12ebb126c6d7aee77a01c89447c42b4c886adde2d1102c424c"
+        }
+      },
+      {
+        "frame": 852,
+        "counts": [
+          20527,
+          187281,
+          36655
+        ],
+        "motion": {
+          "primary": "eef2be85af586196624b518d87d4d99a6c116e58ffe67b23e2d10963d26230f9",
+          "traffic": "8321bf59a36b1ba26266a66eabd2ca35b477c2a9e7bbb441619c5c2b3cf33b61"
+        }
+      },
+      {
+        "frame": 853,
+        "counts": [
+          20579,
+          186808,
+          37515
+        ],
+        "motion": {
+          "primary": "bb6bd09e79f3900709f7fc8b2be8c9b7c68bcd19b3b5733d1fa323a6134484e3",
+          "traffic": "e7e5f1fc866df9d01a283afd728d324f40eb2559634c0188207b4493f2bfcdc5"
+        }
+      },
+      {
+        "frame": 854,
+        "counts": [
+          20554,
+          186833,
+          38466
+        ],
+        "motion": {
+          "primary": "5d632571c263464e13e7194e2ee8c7e2a26d1c08be50ef6359d8cd2bc2379dc7",
+          "traffic": "4918cde40c908e2e5da32bf57a23204db393f5b923c965fef9b7757527d7ff21"
+        }
+      },
+      {
+        "frame": 855,
+        "counts": [
+          20516,
+          186675,
+          39325
+        ],
+        "motion": {
+          "primary": "8ce6ec60c4691bf458ff9c7e1be87249c3f8b89130e30b8fe68f337147e1c9cb",
+          "traffic": "77d985aa9f653104ad37fa49222340121dabdb6243b4301c74dd8ed748664347"
+        }
+      },
+      {
+        "frame": 856,
+        "counts": [
+          20468,
+          186758,
+          40338
+        ],
+        "motion": {
+          "primary": "560c511d367478f25223b58cfcafaf1fb095bda3f4e1ac82d861b61dc0433e01",
+          "traffic": "c9dac79c9c88b2fada5adfa091586071fe367dbce851610ea1db43cba224169d"
+        }
+      },
+      {
+        "frame": 857,
+        "counts": [
+          20423,
+          187089,
+          41281
+        ],
+        "motion": {
+          "primary": "6cbc5a9fa37ab5687154888e9b64bfd99aff7370391f654faccc0c49e7d5ab33",
+          "traffic": "c4bb3e693c100328c4e69d7ada30010ff94c836e882ea5e3ececbba5d9d8a3cb"
+        }
+      },
+      {
+        "frame": 858,
+        "counts": [
+          20393,
+          186629,
+          42304
+        ],
+        "motion": {
+          "primary": "e9c89ce7ffd0627e3cc78cf06e29f97c4a114089b5a52ed0dbff88f5cea76a6d",
+          "traffic": "5b7ab4cb233bf2756f2566889552bcfa03f8fbf20cbc341b4f0d2bfc534c9eb6"
+        }
+      },
+      {
+        "frame": 859,
+        "counts": [
+          20312,
+          185842,
+          43381
+        ],
+        "motion": {
+          "primary": "0b91c26246a178e991729ad66244d605d95ab145532168c0e739524424414c78",
+          "traffic": "0c89ed79a67cf39184403b1de504a4e0e6cb9db2c46d808a383ddf1be1eecc71"
+        }
+      },
+      {
+        "frame": 860,
+        "counts": [
+          20225,
+          185017,
+          44447
+        ],
+        "motion": {
+          "primary": "b5fe4fb152ba85930e869b5a0460c02a2bdc55e7f410ca827c5ff168312faa9e",
+          "traffic": "c4cd9ff4e7656c98a5752a6e076490407cca3bea5b140ce9700ad7537f2d22a6"
+        }
+      },
+      {
+        "frame": 861,
+        "counts": [
+          20093,
+          184594,
+          45561
+        ],
+        "motion": {
+          "primary": "2654ec42b3068003689d9c728bef6524f00ea5dbebd939e7f2eb9020e08e1eb3",
+          "traffic": "cc619d46f2356f7a3bdc64a6884b4b0d072ba8d12168f880f7490b01a6ef60b5"
+        }
+      },
+      {
+        "frame": 862,
+        "counts": [
+          19988,
+          184030,
+          46735
+        ],
+        "motion": {
+          "primary": "9a581649a0ea74f108f6af4ca5ab74c52f0db632daaf553c9f0946ca35ec85d7",
+          "traffic": "d151c64ed6668996b34ab4ab6dbdf423fc6ac33e696204410adf70216926b7a4"
+        }
+      },
+      {
+        "frame": 863,
+        "counts": [
+          19853,
+          183352,
+          48060
+        ],
+        "motion": {
+          "primary": "b96f9d58103a2d7564f48e0ccd7c12a6ab1707d0ea4f2f3cda366627369f91bb",
+          "traffic": "64be64d20ab7ddb1b67227f78aa2147e171ab370f9491754ecec446777158179"
+        }
+      }
+    ]
+  },
+  "bhvgleam17-2": {
+    "receipt": {
+      "ok": true,
+      "name": "bhvgleam17-2",
+      "state": "complete"
+    },
+    "original_sha256": "1a2e0db6408bc7e27edc745bd58b55ff6b6429f393f99bddd66699749783dd66",
+    "samples": [
+      {
+        "frame": 864,
+        "counts": [
+          19762,
+          182803,
+          49149
+        ],
+        "motion": {
+          "primary": "11f10a743c298b8b597d91a2669cfe21e199bfd392cdc4db8f63732df54aa8b2",
+          "traffic": "b85d53811376aa21b737554b2933850289914f8a8df0479022d55e264603227b"
+        }
+      },
+      {
+        "frame": 865,
+        "counts": [
+          19687,
+          181793,
+          50242
+        ],
+        "motion": {
+          "primary": "2cc270b60dee752abe753bbb16ea300f94ac6006f16de6b5eec0aca6b0e38d9d",
+          "traffic": "52ef4f5490235d2011e1e93e88eada6ed1a81ffefaee63f982013a8ca317937d"
+        }
+      },
+      {
+        "frame": 866,
+        "counts": [
+          19560,
+          181151,
+          51446
+        ],
+        "motion": {
+          "primary": "09197b869d9c98e71e786960f9bcbb5fd55dbf169427395f884b7394dce7e286",
+          "traffic": "c6104cc7b93481bcf393d2fefb1d14f3deb5ba16b2ab3f8aec7ec157ffa188f3"
+        }
+      },
+      {
+        "frame": 867,
+        "counts": [
+          19568,
+          180346,
+          52618
+        ],
+        "motion": {
+          "primary": "0c1943726a163f279e048b8099405b449a90284dcd7cb416178123ceb54d51de",
+          "traffic": "5892a39b6e8443fdc54aa75500c73645c704064232c58b89d29bcfaeb758b9f5"
+        }
+      },
+      {
+        "frame": 868,
+        "counts": [
+          19621,
+          179321,
+          54169
+        ],
+        "motion": {
+          "primary": "b8531c5d7f111135dcb8476b747b6824ceb2983c1661ba4012d7c38910c5f0af",
+          "traffic": "10040cae9664e0a7914a9756a897f4b66de6713df68cafa0df61ab7274625713"
+        }
+      },
+      {
+        "frame": 869,
+        "counts": [
+          19516,
+          178753,
+          55667
+        ],
+        "motion": {
+          "primary": "bf191c63eb62be0cf3d2ab7c5c9c6894f1d679bbce021621cda0a39eb0206ed3",
+          "traffic": "220cd77bcc949cb4590fed322b8a8201896e742c063eb0b55a940935740389c2"
+        }
+      },
+      {
+        "frame": 870,
+        "counts": [
+          19451,
+          178436,
+          57278
+        ],
+        "motion": {
+          "primary": "d6f15cdd38b61acc8b083f531b502de972ca72ac4874ee2178eb768c70d272dc",
+          "traffic": "2ee97bd27b4889d08802bcddd92de1b4d07eb2aba585ab30c131a2b1b3b7e319"
+        }
+      },
+      {
+        "frame": 871,
+        "counts": [
+          19422,
+          177868,
+          58798
+        ],
+        "motion": {
+          "primary": "daf9a33e6e759cf0dcd9eb670e5ce90f6b6306f1bf2538ac8335b46a786f546a",
+          "traffic": "b2c8a2b1083716c3febdb68235c61b8ddc976c99bb2c15409fd47bb7c171c8c2"
+        }
+      },
+      {
+        "frame": 872,
+        "counts": [
+          19434,
+          176439,
+          60286
+        ],
+        "motion": {
+          "primary": "fef73dbb5a71663b8075d8d42b8601deaff09b8388d1fe52057d01f7b5636034",
+          "traffic": "11bea2ef2ee8d191c8bb8a191296a6b627d99617abe6675896589f066cd4ba0a"
+        }
+      },
+      {
+        "frame": 873,
+        "counts": [
+          19380,
+          175342,
+          61930
+        ],
+        "motion": {
+          "primary": "b64c15c6cfe4e23287b33adb2314bbef76a7d202eca5616b24c50e8de6e42870",
+          "traffic": "08076dd6e38489b47b133d6cd5187837bb66fb679c7d0537d48a5ab95a3046a9"
+        }
+      },
+      {
+        "frame": 874,
+        "counts": [
+          19335,
+          174140,
+          63667
+        ],
+        "motion": {
+          "primary": "da70b32508ace2b53c3cd2fda9167fe24deddee73121531a44fd8e272b6d9880",
+          "traffic": "4735492d358e421cee1397cb21b28156d4fa9ed16cf66c9a0da1020b2fdd611f"
+        }
+      },
+      {
+        "frame": 875,
+        "counts": [
+          19303,
+          172757,
+          65475
+        ],
+        "motion": {
+          "primary": "c5e76b831d4613c7b22377bf49c722823c9b043073a3a9cdcb7a107b088d9383",
+          "traffic": "77b0186aba6a0d5b99d1b26b7f5dcddbdc4c9fa9abe2ed639def7b117c0d1971"
+        }
+      },
+      {
+        "frame": 876,
+        "counts": [
+          19315,
+          171181,
+          67325
+        ],
+        "motion": {
+          "primary": "65f5ef866c5bb8697d035f498c4f45b929b75e989dc7b012973dc26b37a88d73",
+          "traffic": "12238d1f798c155d0b912c388ce369528c9fd81b380b55d53846e8af988c412d"
+        }
+      },
+      {
+        "frame": 877,
+        "counts": [
+          19310,
+          169818,
+          68547
+        ],
+        "motion": {
+          "primary": "8a00358433a2eb636b30c635bb32e26b1b842c4ba7d9129e4ee86df79256e002",
+          "traffic": "38609dc795062c48870bf60cdd2cae2d9a3c44af3cd04fe589916883595c5377"
+        }
+      },
+      {
+        "frame": 878,
+        "counts": [
+          19240,
+          168276,
+          69399
+        ],
+        "motion": {
+          "primary": "d4f51175254d5e687d8468f8f84bd9563f1db84a45b0ab9fa097c05e9a0007b1",
+          "traffic": "9ce322d074236583ba757bf9bc625969adf4829d30533050ad39c4f1c2232150"
+        }
+      },
+      {
+        "frame": 879,
+        "counts": [
+          19113,
+          167099,
+          70398
+        ],
+        "motion": {
+          "primary": "64dbf64c4561c01a413640dc3c8863c9935e9e962a4086c881409cdd6ce03a1d",
+          "traffic": "7b5812e6e6fd804be5db0bf29421ab02afa0b09af42d62b43165b08e44991a72"
+        }
+      },
+      {
+        "frame": 880,
+        "counts": [
+          18946,
+          165958,
+          71456
+        ],
+        "motion": {
+          "primary": "6a3ae4526f734d33666ee658ebe95b83b0fea70e5e1e682a4950b20de5b60ffe",
+          "traffic": "18975777126e4edb80b0e4e430b075e56d2277dd3718e978806aa845297d2e9b"
+        }
+      },
+      {
+        "frame": 881,
+        "counts": [
+          18861,
+          164750,
+          72567
+        ],
+        "motion": {
+          "primary": "febf1f1cf5cb989bfe88fddf94296011277d092ac3e2489722efa8dac7114e11",
+          "traffic": "b313a0954aa6074758d533243217a7c45dc2cee1d4ba1443da3d20365bc5a137"
+        }
+      },
+      {
+        "frame": 882,
+        "counts": [
+          18784,
+          163697,
+          73487
+        ],
+        "motion": {
+          "primary": "2c11dfbb8e236fcb0b750ac810590365007ad2cb1456937c2b693b2cc199786e",
+          "traffic": "8e7d99dfa46264b53c439cc5ebc94a0d9b67fcc9ccdbea57d8598c574746d59e"
+        }
+      },
+      {
+        "frame": 883,
+        "counts": [
+          18683,
+          162610,
+          74233
+        ],
+        "motion": {
+          "primary": "f106fd864b5da5a755e7bc049da9dd6d08f8ee5e624cd18976adaa41b90822b1",
+          "traffic": "e5d9b659015b9a13b7178115b64d280a97b83ca15424ee4ee59730894e167e54"
+        }
+      },
+      {
+        "frame": 884,
+        "counts": [
+          18648,
+          161505,
+          75516
+        ],
+        "motion": {
+          "primary": "1a9a0cbff14354e9ee6d6fbf287b0f9dedf3ec1ddbd1e573d7b1db87d136334e",
+          "traffic": "9a2f5ea295ceb169fe9b7d4fd7cefd3812341a2f2e9d4be14933368a07c3da58"
+        }
+      },
+      {
+        "frame": 885,
+        "counts": [
+          18633,
+          160785,
+          76824
+        ],
+        "motion": {
+          "primary": "0eb48f8bad6196de7411c971f774067c7942516e3c8feea8f1f60d299a33168c",
+          "traffic": "f0eced7aedbe88cbc5c46ea60490bcd58151fdc5abb60e704c1f1094c35bd3a0"
+        }
+      },
+      {
+        "frame": 886,
+        "counts": [
+          18542,
+          160102,
+          78175
+        ],
+        "motion": {
+          "primary": "2b5ae4ef04a2426e61f265feb8b2881a1176d0f53144eaf4fcf54d284fd958c2",
+          "traffic": "e40746fa58935fd5d0c104e38d103f53b415bdbc2854809645b911a5e27a93d7"
+        }
+      },
+      {
+        "frame": 887,
+        "counts": [
+          18561,
+          159211,
+          79678
+        ],
+        "motion": {
+          "primary": "de7d19f48f033e43de51b3b97303d37d1ec3e9df0f4ec393355317bdcb09d44c",
+          "traffic": "f17724eb79e3ea641346c4eec7d76e6dfb2ce77c736b2448656136633fa48e86"
+        }
+      },
+      {
+        "frame": 888,
+        "counts": [
+          18511,
+          158751,
+          81195
+        ],
+        "motion": {
+          "primary": "ed8cb9435a2fe8c114dd5f6b6274049862b28f855ab845d1a67e8f3dea85fb5d",
+          "traffic": "6fb2654cf56dddf52526db9230e6e61aa3ab1ece7ca6df1e09d81dee9f0d8b66"
+        }
+      },
+      {
+        "frame": 889,
+        "counts": [
+          18497,
+          158500,
+          82589
+        ],
+        "motion": {
+          "primary": "b21e742376ba94dd0d80ad40ad38c379b65d1e3c0a0de16b631b9f2a7855cd68",
+          "traffic": "4c272e3356c5a0dbc3bf1ea28c96e24383668ef60b013d4354b1d82079fcc792"
+        }
+      },
+      {
+        "frame": 890,
+        "counts": [
+          18429,
+          158054,
+          83884
+        ],
+        "motion": {
+          "primary": "46ec8290ca28befe8a6cb365fbff4e15817a753a2fd7e0435877013aeaade52b",
+          "traffic": "b90bb76479e3ce49e0ad14737b73da85df675bf8b47ad0810796115361df0256"
+        }
+      },
+      {
+        "frame": 891,
+        "counts": [
+          18432,
+          157613,
+          84655
+        ],
+        "motion": {
+          "primary": "a11aa0ee67aea2b6b5af1652fcd7cfb8d1c60862b070bfae03e09ff22b0b99a4",
+          "traffic": "6f539679eef1c47ed8c73df5bbc962d8d1a4a2975b261b51c2655cd57a81c68b"
+        }
+      },
+      {
+        "frame": 892,
+        "counts": [
+          18452,
+          157054,
+          85061
+        ],
+        "motion": {
+          "primary": "4e6755081d2550221b5e6db0ce57e7e046b1f3d1226988ced2c67762b7a5c098",
+          "traffic": "92405035b68a2db0efa2cae92b529f7100d574c63c53748666514a7948f90e85"
+        }
+      },
+      {
+        "frame": 893,
+        "counts": [
+          18566,
+          156742,
+          85082
+        ],
+        "motion": {
+          "primary": "1b31375f66f0f389ce7a7c6958954be6c547e83a3e7f42f2959486ffc4a521a2",
+          "traffic": "9c9833fb4cca820cd5e36700d8c108d13402a42962a80525e490425ef7536940"
+        }
+      },
+      {
+        "frame": 894,
+        "counts": [
+          18635,
+          156526,
+          85329
+        ],
+        "motion": {
+          "primary": "9204c330e31fe152475387d0a453852100c078f04e89d97405536ebf2f250927",
+          "traffic": "780dcc7d960fd5fa6ab1ec0461aed316fcd7695f14ccd30095d2895ba6359e4e"
+        }
+      },
+      {
+        "frame": 895,
+        "counts": [
+          18806,
+          156653,
+          85505
+        ],
+        "motion": {
+          "primary": "e7fece7ea5c7026887f2b7eb0412d130770e23cce3d956eafb6fe71906c6b2ba",
+          "traffic": "264d4a1b6bac72e27f0ac1e1be8e38f7d99490249d1dbfa647af8bbbdd0f1806"
+        }
+      }
+    ]
+  },
+  "bhvgleam17-3": {
+    "receipt": {
+      "ok": true,
+      "name": "bhvgleam17-3",
+      "state": "complete"
+    },
+    "original_sha256": "0efc3f93d81e67d460cf3421012e86868fd6e1cba63c6f4e0184b74096bb2184",
+    "samples": [
+      {
+        "frame": 896,
+        "counts": [
+          18900,
+          156775,
+          85484
+        ],
+        "motion": {
+          "primary": "fb27807f5861ffc6613173b76f4c4846ef42711094986b1a8985a6c03e051302",
+          "traffic": "9abfa458babc411dc8fef8e72fefe12a063c2acc4dd0f20e9b47f4776d6cb94a"
+        }
+      },
+      {
+        "frame": 897,
+        "counts": [
+          18979,
+          157073,
+          85587
+        ],
+        "motion": {
+          "primary": "e91a7739e86be78c1cd1a129e1138d4ff63a8539f588f571f2069dad52ab742d",
+          "traffic": "a8a5452e7dc19211628d7dca575a886bd953a2343d170e34e8f1e1b772cd661a"
+        }
+      },
+      {
+        "frame": 898,
+        "counts": [
+          18962,
+          157193,
+          85874
+        ],
+        "motion": {
+          "primary": "860efc0c8c9c486a1abbd5bd265054985bd6ce133cb54190bc39c1e34fea6489",
+          "traffic": "7b5e36d9339e42e1e416b8a8ab8ac6777744ec932e9279dabfb4a7a181a3ce2f"
+        }
+      },
+      {
+        "frame": 899,
+        "counts": [
+          19020,
+          156979,
+          86105
+        ],
+        "motion": {
+          "primary": "ec318620416fb507fb44cbe3e13dd1dfcdf10c7080e24b99b0d2215b8f36f132",
+          "traffic": "b1a6f9b9e371dbfd254c8afd2b97c774fa8d3e74233b39eb65b46ef004ea56bc"
+        }
+      },
+      {
+        "frame": 900,
+        "counts": [
+          19094,
+          157025,
+          86576
+        ],
+        "motion": {
+          "primary": "f12beb044fbfcf81079441a09efb030e67adc3c0f0b4c0277aecc35f5e809e13",
+          "traffic": "3673b89881dfdf48cf03703ce9b74087cbed0320bf70cb73a18a514139988a05"
+        }
+      },
+      {
+        "frame": 901,
+        "counts": [
+          19170,
+          157190,
+          86957
+        ],
+        "motion": {
+          "primary": "83f39d7332db90d0017063c87bb763ce9643706ae2ab04876a8fc258c1049d7f",
+          "traffic": "2e9e303d63f7bf14e4acd09d7e8c09af83123e300566ea5caef090b5a8493424"
+        }
+      },
+      {
+        "frame": 902,
+        "counts": [
+          19201,
+          157337,
+          87182
+        ],
+        "motion": {
+          "primary": "e169f4b6cf2de1978b005f1aab559ac388894c5154fe4d6c4ae20bc47d57f500",
+          "traffic": "d58ac479268a1e0e389032135655fba8e4cc3091ee9462bd57f08d0b4259b47b"
+        }
+      },
+      {
+        "frame": 903,
+        "counts": [
+          19282,
+          157152,
+          87009
+        ],
+        "motion": {
+          "primary": "d1059135f1c27bfcda5011b76b3d1718ca1ca938090f5afc2f096d679eccdd59",
+          "traffic": "cc9c820e44d1e259599545e9086fb0b0c9e15d970a560bb1bdb7d1077d60fbc0"
+        }
+      },
+      {
+        "frame": 904,
+        "counts": [
+          19218,
+          157279,
+          86656
+        ],
+        "motion": {
+          "primary": "5c80c0a117c1633a93c85879b08e9e9d676b15cc5a438f33591600f152d56948",
+          "traffic": "f4eb137c68d8a43a8f85eff6fb7599bdbe67c6f97721f187f3a9306184271de0"
+        }
+      },
+      {
+        "frame": 905,
+        "counts": [
+          19148,
+          157282,
+          85940
+        ],
+        "motion": {
+          "primary": "389d90a425bc695c55fbfb374c058504b164fdaf614b30d79aee265934221056",
+          "traffic": "892deb24d4c49b855a4b660bde7a088ac237e90b748e8782914dc909c10c6c00"
+        }
+      },
+      {
+        "frame": 906,
+        "counts": [
+          19086,
+          157737,
+          85226
+        ],
+        "motion": {
+          "primary": "0ed75973979c160f215d627701cba3495a67e082da4b181cd119546b376e85fd",
+          "traffic": "eed847e7662dc6368990d69a259f99b2706309b05c6b6b18211a5972225e684d"
+        }
+      },
+      {
+        "frame": 907,
+        "counts": [
+          19082,
+          158116,
+          84377
+        ],
+        "motion": {
+          "primary": "a8a21abbcb7990731a38b960107bb71dafa5638eb3793b2e2be452a9f3b258da",
+          "traffic": "e9dd888293e154c2cf78a847aa0c0e5afe47b8f74da068b47243c9152b0d82a4"
+        }
+      },
+      {
+        "frame": 908,
+        "counts": [
+          19141,
+          159002,
+          83195
+        ],
+        "motion": {
+          "primary": "7c6ca7eb070b50111f0b73f812f742bb7e2b419799682a7b38c2a5a799622385",
+          "traffic": "401682c1abcf93548d7030b5d1d4fc5bbc8b33c1150cc552db44f8b32934ccd9"
+        }
+      },
+      {
+        "frame": 909,
+        "counts": [
+          19263,
+          159371,
+          81744
+        ],
+        "motion": {
+          "primary": "1ffa187e8a627f562c0e55384fbc3a8c8bec6ff02a77cb16034715aaf4337e2f",
+          "traffic": "c1b4906a947b683aa0e6f2ed415667f855a1351749b4ef0555f9178409d4b643"
+        }
+      },
+      {
+        "frame": 910,
+        "counts": [
+          19286,
+          160161,
+          80230
+        ],
+        "motion": {
+          "primary": "2c82355084b9b96fa2e9853ff023e1dad3a7dbb06b6286e059760b4167338286",
+          "traffic": "152cf9a5f12136ae9eac33f75b742fea82b9eece54d48ddd632f1e0d12370032"
+        }
+      },
+      {
+        "frame": 911,
+        "counts": [
+          19346,
+          160623,
+          78857
+        ],
+        "motion": {
+          "primary": "41720d630a7c235d16a662cce07fc5d4a892dbeadf7c18eb2ba623d21bdd4cf5",
+          "traffic": "97a850115fd426afd1d4302d1243f8af0b63556b95fbf3bfb431fdbc8f952110"
+        }
+      },
+      {
+        "frame": 912,
+        "counts": [
+          19372,
+          161260,
+          77506
+        ],
+        "motion": {
+          "primary": "d54c39aa34f4afc0d06c5a2224990cec32589f5870501ab27b6cd73b22384310",
+          "traffic": "97012ae62d10ba7f8f5647e2fe4176d211f5f91cde14861bdbdd5993f77b6cc0"
+        }
+      },
+      {
+        "frame": 913,
+        "counts": [
+          19391,
+          162153,
+          76052
+        ],
+        "motion": {
+          "primary": "3fa595f0a0b4ec554dee05fa7494c585cd494575968b236c4ee80deea61290c2",
+          "traffic": "77c2a2b57c9204d0f2cce91176e62d8e4d0666ff79d9742c6053fd1b58c4bf01"
+        }
+      },
+      {
+        "frame": 914,
+        "counts": [
+          19555,
+          162865,
+          74703
+        ],
+        "motion": {
+          "primary": "207073d82d291b0d5ba7db5b081a4be30cb90dcc0f2db394cd0c03c1bd984056",
+          "traffic": "5b014d5e3b72a6733e581032cece88862d47c6d127915b62c855f713e974f641"
+        }
+      },
+      {
+        "frame": 915,
+        "counts": [
+          19597,
+          163980,
+          73146
+        ],
+        "motion": {
+          "primary": "9b835393c9e9752459369b718f86dd5098f6175a18ad5fe602940d47bb3998a3",
+          "traffic": "35046cd9395bc447f40c7f830295760441e226d6b3e3d5d49943e7444e6b9d99"
+        }
+      },
+      {
+        "frame": 916,
+        "counts": [
+          19711,
+          164786,
+          71808
+        ],
+        "motion": {
+          "primary": "79ff0d6fcb0d42049ac31fd91f790fc869f7dbb33febe827b271ec5e1b328b51",
+          "traffic": "ac58a36c1056ca39c845e66d1368c6888d0372f151822f03122964c7e111ac80"
+        }
+      },
+      {
+        "frame": 917,
+        "counts": [
+          19848,
+          165894,
+          70323
+        ],
+        "motion": {
+          "primary": "c6b54809ae69397942b2fd52f3d93d8c58d8dc8450518957c73f4b57d7f14a11",
+          "traffic": "7aac5206c5536c90bd496c222fa92e515d7c0cbb9305bbfc50de821526a8378e"
+        }
+      },
+      {
+        "frame": 918,
+        "counts": [
+          19926,
+          166517,
+          68771
+        ],
+        "motion": {
+          "primary": "657b621f24bfbecddca5369aeb1f4d1ac6f2db2d19057748445e1e98d8f8a782",
+          "traffic": "30f79756e427d440a8ec3aeafd7cacacd8d350c0ea97b9f004100dfc3cecafef"
+        }
+      },
+      {
+        "frame": 919,
+        "counts": [
+          20077,
+          166669,
+          67253
+        ],
+        "motion": {
+          "primary": "6790bfca980b4dd35bcdc49db5c6a9e88ec729f123f1a818f05ed5d0527d4773",
+          "traffic": "f22c792f0c4efe9ff2f63afa81885f9ba5d0dba84384f5c02fc474e136f6063d"
+        }
+      },
+      {
+        "frame": 920,
+        "counts": [
+          20150,
+          167319,
+          65844
+        ],
+        "motion": {
+          "primary": "1ad8fd4b811bfcf7ee62e0b1e6c5d27b5ccb34e89284152fe21ecfa8cc676eb1",
+          "traffic": "eab1a5763bfe4cd1c7ff93037d6da6bb6c3924f42e1028483e07507f73b9b2f1"
+        }
+      },
+      {
+        "frame": 921,
+        "counts": [
+          20242,
+          167998,
+          64365
+        ],
+        "motion": {
+          "primary": "c56864f471e75d58e8a5268a92203f2c2a2de0c3de49c2cab01744dec053c980",
+          "traffic": "687211808a05860875d01ca1a1d643af902eef156e06d6cd285890da34736334"
+        }
+      },
+      {
+        "frame": 922,
+        "counts": [
+          20418,
+          168738,
+          62986
+        ],
+        "motion": {
+          "primary": "e359da02a1834ddd776736c93bc3ac9b5e67786ab106e4daeb39737ea8deed66",
+          "traffic": "1c3fd2a7805e009d7df20c07b87ac10a17f9ef96530fc7eee757309d912c520d"
+        }
+      },
+      {
+        "frame": 923,
+        "counts": [
+          20571,
+          169712,
+          61807
+        ],
+        "motion": {
+          "primary": "efefcb75d10b568d2aa90283ee6bb51c106a3fd86d232e483375c81ad63cd9e5",
+          "traffic": "14632e89fa79b5ec459b675e821babb0bc749b04b3bb79231845d3579b4ffb37"
+        }
+      },
+      {
+        "frame": 924,
+        "counts": [
+          20717,
+          170848,
+          60706
+        ],
+        "motion": {
+          "primary": "d878485b9474315ea59709f81a172499010f591b8aa9447f3af7abd9836803cd",
+          "traffic": "b91f2c37a05857c71f7eb3567cedf13caefd231b4a9436eb5bd713e0997c686a"
+        }
+      },
+      {
+        "frame": 925,
+        "counts": [
+          20766,
+          171953,
+          59574
+        ],
+        "motion": {
+          "primary": "d909155fbacc2cd4d878ed94f7e38d3f4c4c7136fbf81b4fb497758b9cce4187",
+          "traffic": "0d13268fda006c867967990abfd4bc7f8574bc642e7e4931b2f53e9169e99468"
+        }
+      },
+      {
+        "frame": 926,
+        "counts": [
+          20849,
+          173426,
+          58322
+        ],
+        "motion": {
+          "primary": "4f1813889b866da7e4c0ec092d963a2eb0111764d4c5102ef4218d3e890fcf8a",
+          "traffic": "a0a24b48bd4a11544c4f29b0732ace3d5d8effc1dc6ce48595f43e3ca4220fef"
+        }
+      },
+      {
+        "frame": 927,
+        "counts": [
+          20863,
+          175317,
+          56986
+        ],
+        "motion": {
+          "primary": "6addd031ae9cc45f3d687aa0d18dbc8851b32ee4948d73c3dba31a0b9bfede03",
+          "traffic": "07d2607e95f44505a497c19340f7d15e09491ba1195f425d9deac801456b538d"
+        }
+      }
+    ]
+  },
+  "bhvgleam17-4": {
+    "receipt": {
+      "ok": true,
+      "name": "bhvgleam17-4",
+      "state": "complete"
+    },
+    "original_sha256": "ce7aad2984d7f1aa70d1814a4f36cfcc043c16e3b0c4d813a4a8b788ecba5024",
+    "samples": [
+      {
+        "frame": 928,
+        "counts": [
+          20893,
+          176893,
+          55490
+        ],
+        "motion": {
+          "primary": "001f83a2e502e64465fce62d473d72f8619d5257885bf1937554038cddc7c436",
+          "traffic": "ef03ff7cf1f0ec077859174b677969b6784fca81e9f570ed6e89370e286d6505"
+        }
+      },
+      {
+        "frame": 929,
+        "counts": [
+          20917,
+          177873,
+          54268
+        ],
+        "motion": {
+          "primary": "87e3ae1aa7bf325aa1e77aa1a06997ca7edba64ecc1082fec55f01dd42227202",
+          "traffic": "c6edfd1998046dd930eb5713a2dbd5a6f0ca1098ce4a4dc7eedbcce05d6af47a"
+        }
+      },
+      {
+        "frame": 930,
+        "counts": [
+          20930,
+          178659,
+          53105
+        ],
+        "motion": {
+          "primary": "558181e97936af0e06b0ceb7a0b6bc187930eabcc75b639ea492451159b5738b",
+          "traffic": "174fbc9cf96c9e94703ac18e9dac58d7f0d8b1658dabd4bd7f41a0e849eb9aa4"
+        }
+      },
+      {
+        "frame": 931,
+        "counts": [
+          20857,
+          179379,
+          51977
+        ],
+        "motion": {
+          "primary": "81c9b3dbaf80c6b3ffd8ec314b72760d195575076453cfc359844c184623c99b",
+          "traffic": "196c9ae749b89c6d3d9da65842886aef98ecab2d4c4893e37fbe18efe5e987ff"
+        }
+      },
+      {
+        "frame": 932,
+        "counts": [
+          20724,
+          179966,
+          50785
+        ],
+        "motion": {
+          "primary": "7c34e477b50da804f2982ef9a6a166c5609c21ca06e988da3299bab8661a3eea",
+          "traffic": "5a898511b158ea615361f1c27dce4220b3a1fd21c2b95b0daaeae334737970f9"
+        }
+      },
+      {
+        "frame": 933,
+        "counts": [
+          20643,
+          180379,
+          49658
+        ],
+        "motion": {
+          "primary": "9ef51b9a072d5c9f8d131dce9017e861505986d5e95912c46d8aded66825afc7",
+          "traffic": "f206ca7394f3121b69bbe8e41fb7e5c21abef75895494bbf93d653d8a0b94c3f"
+        }
+      },
+      {
+        "frame": 934,
+        "counts": [
+          20545,
+          180435,
+          48496
+        ],
+        "motion": {
+          "primary": "06e9e160a04a101329ed159506f6f8cb715e2c3b658ccc0fd8deb7300eb98417",
+          "traffic": "aa8baa976a5e44c3e4aa7eb10283bac11fb5658646d984337c3992523b8a09f0"
+        }
+      },
+      {
+        "frame": 935,
+        "counts": [
+          20368,
+          180342,
+          47429
+        ],
+        "motion": {
+          "primary": "b1a8c303c397e8dcea6f892b183935a52b387c1f5888e2ac11039cc7eafa9cd8",
+          "traffic": "1fb7d518fb055ff8e4352c790af75ac8ea7f5dfc6611c225ab81a9d4880cf90a"
+        }
+      },
+      {
+        "frame": 936,
+        "counts": [
+          20268,
+          180575,
+          46311
+        ],
+        "motion": {
+          "primary": "495109010cd1176c2ab1825e40fa18b73130f7b63edaccbae25ac5444c7a75b5",
+          "traffic": "748a97d48e71dec6ea77c277929b651d872b23445825565ba7b95930c91ffd69"
+        }
+      },
+      {
+        "frame": 937,
+        "counts": [
+          20270,
+          180701,
+          45120
+        ],
+        "motion": {
+          "primary": "5e520e2c92183c8be1b1ec240c06babe36d8d7a887a4efae8edef5904f1c82a9",
+          "traffic": "d6b854254e315275b1ee8cbbaacc560988422a8a3bd1fc2f931c8cd24f2b1837"
+        }
+      },
+      {
+        "frame": 938,
+        "counts": [
+          20199,
+          180848,
+          44074
+        ],
+        "motion": {
+          "primary": "ce669b0f1210ad3b57bf435d8e2087c0c6c02fe08f02c111d24ebb2ed294cbaf",
+          "traffic": "b767eeecc5e8bacd14e882f5da1a669600c5cc2a9747e11de42d5325c1f97683"
+        }
+      },
+      {
+        "frame": 939,
+        "counts": [
+          20118,
+          181283,
+          42996
+        ],
+        "motion": {
+          "primary": "85e14cb1bfdd956ca98706174e847b215ea891282adefeae1a789f05fecaf6d4",
+          "traffic": "1179d9609e71979db6510a97f7d8b677e7947e94575e0f0503d1b713cec03155"
+        }
+      },
+      {
+        "frame": 940,
+        "counts": [
+          20002,
+          181624,
+          41935
+        ],
+        "motion": {
+          "primary": "276035288cab6a59b337e01c513ec2b4b2aabe4bd9813d2e5cc086c205850f9e",
+          "traffic": "2e48fba625b734ceb6cf052678919d586d72dd66038071c23aaee61831372b5a"
+        }
+      },
+      {
+        "frame": 941,
+        "counts": [
+          19930,
+          181966,
+          40806
+        ],
+        "motion": {
+          "primary": "97fcd6121c0c278af32fd8f0f3bd95ebd90e5495ec0f229e039f795f87efbdc4",
+          "traffic": "8282779520aa55633517ac62b643096cfd1cb5acc76ce405569223e4ed29ac65"
+        }
+      },
+      {
+        "frame": 942,
+        "counts": [
+          19873,
+          182113,
+          39874
+        ],
+        "motion": {
+          "primary": "f28058e2e8d5249123a98d21987a73881999e0e31c27b5aa20330aad9c3a09fc",
+          "traffic": "cef0216773f3f3bb9695ef8a5eded17477ac3b15af68c6625545c623caa62beb"
+        }
+      },
+      {
+        "frame": 943,
+        "counts": [
+          19811,
+          182010,
+          38919
+        ],
+        "motion": {
+          "primary": "12f304e519a0994e7b48bb5e5b78606cc24c8177209df7efb501da0979578c76",
+          "traffic": "4499c69d8b10b3ff3e411f5c708ebf154baa09d12878327ce0987b3266a3b220"
+        }
+      },
+      {
+        "frame": 944,
+        "counts": [
+          19774,
+          182108,
+          37895
+        ],
+        "motion": {
+          "primary": "b2e7d8312568b64f1a349792d2de6ccf4c7ef53caac516348950135ca2d267f4",
+          "traffic": "7f4dc7791634b482e70d136738efd6632d3b22f5cc8fea939f5e1dbf2dac82bd"
+        }
+      },
+      {
+        "frame": 945,
+        "counts": [
+          19873,
+          182035,
+          36921
+        ],
+        "motion": {
+          "primary": "b156552fc69c43847b740aa618e480638f1e71b5c502bb1ce75087f20c5dbd45",
+          "traffic": "0d7ec0c3e1ad0b66a9e0bbd505920bec684646d9bef81053fe3cfb1f5a2e2a6c"
+        }
+      },
+      {
+        "frame": 946,
+        "counts": [
+          19923,
+          182400,
+          36020
+        ],
+        "motion": {
+          "primary": "a5ac26063ae0ca918ad244fac7022653eb3a58adba5b797b2bb82ddd6287cc7b",
+          "traffic": "e448fd360ce70fb45c8b4cea426c14854ac40ead7ce187fe96d12e2e5f9a1cd9"
+        }
+      },
+      {
+        "frame": 947,
+        "counts": [
+          19939,
+          182496,
+          35174
+        ],
+        "motion": {
+          "primary": "3504659bcdccb88d2f9f6d75a243e1393dc29fcfb6d8b2de93e9d19be1d2ddaa",
+          "traffic": "344cb412d21041cd1d8a4453e7501135ce49c0125b3373042e09249d3f5be2b3"
+        }
+      },
+      {
+        "frame": 948,
+        "counts": [
+          20044,
+          182502,
+          34202
+        ],
+        "motion": {
+          "primary": "fe65fa9e44f8c79faffeba1788660806b42fc25f177e0b0f3742740fbf1c76aa",
+          "traffic": "74592769f053cb0ee1ad18c7e3c95b976a02b8689bb334d6ddd68561287585c1"
+        }
+      },
+      {
+        "frame": 949,
+        "counts": [
+          20024,
+          182102,
+          33328
+        ],
+        "motion": {
+          "primary": "803ffd657c779f47087a064ae0517d8fc62d5254bc9cb6b7f328d337bd81263a",
+          "traffic": "4a0e93e5761550025a3d3a9f41c66c5d7b0d3de15ace39cac2d4dc1b33fa3fa8"
+        }
+      },
+      {
+        "frame": 950,
+        "counts": [
+          19901,
+          181841,
+          32399
+        ],
+        "motion": {
+          "primary": "13f58c92d268cd340032d6fd8b8ea5f53a9823095b9d28c00b7a66a3cc80338b",
+          "traffic": "62b62c3aeca034f40a454f57b2fe56f2966ef20a05a2a96ef5936a1441597ff9"
+        }
+      },
+      {
+        "frame": 951,
+        "counts": [
+          19924,
+          181004,
+          31370
+        ],
+        "motion": {
+          "primary": "1dbbf1542f2a8f2b7941529279a1f174167c10941db2587863a0235ed84041ca",
+          "traffic": "177385013440469a1d6ede830a8eccf26eebb54063ea5778b1204c8fe502e1e5"
+        }
+      },
+      {
+        "frame": 952,
+        "counts": [
+          19870,
+          180586,
+          30444
+        ],
+        "motion": {
+          "primary": "8514d4f4f7ca2a8a4d0917427396c6e06ba578bb6f8481fb3f2f5e28b2259678",
+          "traffic": "aefa47e5f995b465906f7a684ad7fe8683ece34ea165b152694f1a31be8653f6"
+        }
+      },
+      {
+        "frame": 953,
+        "counts": [
+          19790,
+          179321,
+          29448
+        ],
+        "motion": {
+          "primary": "13dccbac5e35dc32200e87c3e44c98d39e3d6301232467ef45be0747acb242e8",
+          "traffic": "d8be6a6c572e20cc8c908835d5bf59a9f824c4eb7ac4a5ce67e2d694b1adb965"
+        }
+      },
+      {
+        "frame": 954,
+        "counts": [
+          19573,
+          178118,
+          28632
+        ],
+        "motion": {
+          "primary": "d8671e9c65026a9ed03568320a45f2fc3eef83b7e73be0e292730345f8e3076d",
+          "traffic": "9e38a4afed74e291280c534f6c63bcf1463c37ddb61415be8d01cd930d42432c"
+        }
+      },
+      {
+        "frame": 955,
+        "counts": [
+          19334,
+          177464,
+          27764
+        ],
+        "motion": {
+          "primary": "e606ee3bb0c7c73648abca2d1aaedb106391cf7c73c92a8a78357714921f097f",
+          "traffic": "797275beef69c61494a857dac94255dba56e8a9514050547848c4ffed41c7b6b"
+        }
+      },
+      {
+        "frame": 956,
+        "counts": [
+          19095,
+          176499,
+          26921
+        ],
+        "motion": {
+          "primary": "c52af45f8a6beb586b8d29b18dbf0eade324b4e20c5f512d7855840ec4273827",
+          "traffic": "48cef74afa1c03454ecd1e9eae3c52f96eb6d6c63f7a5e5841230400a950575f"
+        }
+      },
+      {
+        "frame": 957,
+        "counts": [
+          18971,
+          175691,
+          26032
+        ],
+        "motion": {
+          "primary": "872aec93846a86f3fd7a914e472850321748170e27761fec6bc067dfdd107019",
+          "traffic": "e1496dc9f0ca2205d61a3dd3903e3eaf6cec39685e63103fde844cae5c65171b"
+        }
+      },
+      {
+        "frame": 958,
+        "counts": [
+          18791,
+          175212,
+          25139
+        ],
+        "motion": {
+          "primary": "3d2e68e4eacda06cc2f5fd23d09204d3e89ae0c3b5044e28cf8297148c65ffdb",
+          "traffic": "ca6b60de06f58c42ce59fbc34bcb8c5e3ebf8c4c9a12bcbeb4351a8d11b1a21e"
+        }
+      },
+      {
+        "frame": 959,
+        "counts": [
+          18613,
+          174995,
+          24320
+        ],
+        "motion": {
+          "primary": "2bb173f02e6abaf751f2547952fcba1a689ac826be6d8903f50a4f6d242eae5b",
+          "traffic": "0d522f5a0ef910cd7ac5f053450e67307c22cf01f835303c9ed47d2dcb6212a0"
+        }
+      }
+    ]
+  }
+}

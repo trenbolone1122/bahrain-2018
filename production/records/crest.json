@@ -1,0 +1,103 @@
+{
+  "aggregate_centres": 92638,
+  "tile_m": 5.24,
+  "dimension": 4096,
+  "tiles": {
+    "Binder.png": "d2abaf179c317c9b0c271fad53369682a6ae5cec2b3424ceea7cd764d9e55294",
+    "BinderN.png": "2be30293f68e9fcf6bfe549199a085c3c375aec87664a9c39296d39bbdc16c40",
+    "Enamel.png": "59d515799c492a4db554d83b5fed8c89914416eb2b57ef0fa3291861c62e0191",
+    "Gravel.png": "5fa33d8470ccd1d5ffd36b3e4561ff620d9e7af0ba51caa52536441ee796c67e",
+    "GravelN.png": "8d7684cafc7d120584608058a35cf9920756eee56b4456a2c1e1e4da1cd48265"
+  },
+  "mesh": {
+    "Paving": {
+      "kind": "asphalt",
+      "triangles": 184800,
+      "batches": 41
+    },
+    "Joint1": {
+      "kind": "asphalt",
+      "triangles": 4200,
+      "batches": 36
+    },
+    "Joint2": {
+      "kind": "asphalt",
+      "triangles": 4200,
+      "batches": 37
+    },
+    "LinePlusD": {
+      "kind": "paint",
+      "triangles": 5600,
+      "batches": 22
+    },
+    "SandPlusD": {
+      "kind": "sand",
+      "triangles": 84000,
+      "batches": 29
+    },
+    "LineMinusD": {
+      "kind": "paint",
+      "triangles": 5600,
+      "batches": 20
+    },
+    "SandMinusD": {
+      "kind": "sand",
+      "triangles": 84000,
+      "batches": 26
+    }
+  },
+  "base_sha256": "516f855a7a9816d55bbedd24b57fe7f6fbc5f2a5b01bfa977d0202d5dbd8f27b",
+  "sha256": "6329bea494c16a2832392a674b9da1a09cf0c9e5c724a702c0f2070976c9fb39",
+  "triangles": 372400,
+  "stations": [
+    1010.0,
+    1360.0
+  ],
+  "source_frames": [
+    960,
+    1060
+  ],
+  "new_lights": 1,
+  "physics": {
+    "physics": "b042619bc462776bc6583934c7edb4cd128731f8b7f0f931b94bed2a543475ab",
+    "links": "40b6f5cbe3a5fce2f73a3f20a4ba87da9a0d4cfce5e13cf193adab8896269c9c",
+    "manifest": "4d589d51bb39fea166f872084bc0cb7e59d41cf3af6e1f2fd969fd1bd39abe7e",
+    "cameras": "27bae6e5479f0def1013922a6658cdf32fd970bba718d4ef346cc23b13cea432"
+  },
+  "geometry_stage": "ogstraightvaluesmastercrest01",
+  "geometry_sha256": "cb81d3ddaff4568658bc2f3ef5c7f8e9855362e0b02f14de03ccb656ef465757",
+  "diffuse_fill": {
+    "enabled": true,
+    "path": "/World/Bounce/Climb",
+    "intensity": 7.65,
+    "specular": 0.0,
+    "centre_m": [
+      671.85,
+      -423.5,
+      62.0
+    ],
+    "size_m": [
+      118.0,
+      436.0
+    ],
+    "yaw_deg": -8.56,
+    "horizontal_unoccluded_E_over_pi_by_y": {
+      "-60": 0.084273,
+      "-210": 2.873739,
+      "-305": 5.443946,
+      "-436": 5.724258,
+      "-535": 5.712441,
+      "-583": 5.388739
+    },
+    "ghostFactor": 0.0,
+    "receivers": [
+      "/World/Track/Climb"
+    ]
+  },
+  "lighting_options": {
+    "kind": "crest",
+    "power": 7.65,
+    "lane": 0,
+    "lanes": 1
+  }
+}

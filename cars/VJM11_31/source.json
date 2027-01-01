@@ -1,0 +1,13 @@
+{
+  "entry": 31,
+  "chassis": "Sahara Force India VJM11",
+  "constructor": "Force India Mercedes",
+  "dry": "Supersoft",
+  "visual_features": [
+    "Twin nose channels with recessed throats and white rolled lips",
+    "Pink BWT bodywork, inboard mirror arms plus two fins per mirror and pod vanes",
+    "Pre-update wing family represented by the common slotted multi-element stack"
+  ],
+  "builder": "rivalCore + rivalWheels, entry 31",
+  "script": "../model.cpp"
+}

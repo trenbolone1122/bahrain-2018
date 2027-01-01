@@ -1,0 +1,13 @@
+{
+  "entry": 27,
+  "chassis": "Renault R.S.18",
+  "constructor": "Renault",
+  "dry": "Supersoft",
+  "visual_features": [
+    "Yellow and black body, rounded shoulders, narrow waist",
+    "Split intake throat with two internal dividers",
+    "Rising main exhaust and two lower wastegate outlets"
+  ],
+  "builder": "rivalCore + rivalWheels, entry 27",
+  "script": "../model.cpp"
+}

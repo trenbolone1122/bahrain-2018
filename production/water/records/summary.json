@@ -1,0 +1,366 @@
+{
+  "film": {
+    "hz": 120,
+    "cars": [
+      44,
+      14,
+      31,
+      27,
+      10,
+      20,
+      28,
+      55,
+      9,
+      18,
+      8,
+      2,
+      35,
+      11
+    ],
+    "corners": [
+      "FL",
+      "FR",
+      "RL",
+      "RR"
+    ],
+    "samples": 2719,
+    "start_s": -4.0,
+    "end_s": 18.65,
+    "sha256": "ebb9607059fe8d1bef5c36a7edfbcd93773893edc1b3a25f793d767401be6ab7",
+    "available_l": 4807.950657629874,
+    "swept_l": 2293.4919155706884,
+    "ridge_l": 653.6259415111854,
+    "airborne_l": 1639.865974203989
+  },
+  "base_launch": {
+    "primary": {
+      "emitted": 2450000,
+      "seed": 20180408,
+      "warp_version": "1.19.0",
+      "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "integrated_hz": 240,
+      "ground_hits": 34683,
+      "sampled_particles": 55724223,
+      "order": [
+        44,
+        14,
+        31,
+        27
+      ],
+      "triangle_count": 53544,
+      "frames": 1094,
+      "represented_l": 608.627356865909,
+      "missed_intervals": 0,
+      "fan_l": 198.10908838825708,
+      "mist_l": 410.5182684776519
+    },
+    "traffic": {
+      "emitted": 3000000,
+      "seed": 20188327,
+      "warp_version": "1.19.0",
+      "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "integrated_hz": 240,
+      "ground_hits": 48661,
+      "sampled_particles": 69922947,
+      "order": [
+        10,
+        20,
+        28,
+        55,
+        9,
+        18,
+        8,
+        2,
+        35,
+        11
+      ],
+      "triangle_count": 53544,
+      "frames": 1094,
+      "represented_l": 1031.2386173756531,
+      "missed_intervals": 0,
+      "fan_l": 343.3771223646472,
+      "mist_l": 687.8614950110059
+    }
+  },
+  "cache": {
+    "side": {
+      "device": {
+        "device": "cuda:0",
+        "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "is_cuda": true,
+        "warp_version": "1.19.0",
+        "triangle_count": 53544
+      },
+      "first": 708,
+      "last": 1060,
+      "hz": 240,
+      "groups": [
+        {
+          "group": "primary",
+          "launch_source": "nybhprimary01",
+          "raw_sha256": "ea82fc404fb520928ca3e523e4d17a42d00cfc27295e7d92239b94bc707005e2",
+          "parent_packets": 434166,
+          "samples": 1200063,
+          "represented_l": 90.86151487037569,
+          "max_packet_error_l": 0.0,
+          "impact_count_including_preroll": 27125,
+          "active_samples": 26314676,
+          "probe": 2048,
+          "repeat_bitwise": true
+        },
+        {
+          "group": "traffic",
+          "launch_source": "nybhtraffic01",
+          "raw_sha256": "b6de98165fd31292ff695a5f740b209a4c220466410f2dfef0bd8375724258eb",
+          "parent_packets": 774115,
+          "samples": 2205070,
+          "represented_l": 246.88576608953008,
+          "max_packet_error_l": 0.0,
+          "impact_count_including_preroll": 54028,
+          "active_samples": 49736717,
+          "probe": 2048,
+          "repeat_bitwise": true
+        }
+      ],
+      "world_sha256": "afc7a565b86daed4a7eeb7b3bc1f2fef8d3ce33a88810d9c4463abef13e8bc3e",
+      "solver_sha256": "ba6eb51d971de86f246ce2b03dcd9c3fc50d9335148868fc8517e78ae6e43b83",
+      "export_sha256": "ddd0372f805dd263ae91c63ac407b7cf4e56b1e3e1f1d177eaf9f955862599cf",
+      "shower_sha256": "c37d67c753701f3903720879b13ef3a6b3f9f3e66ca28f64fdb24c4b3cef6567"
+    },
+    "onboard": {
+      "device": {
+        "device": "cuda:0",
+        "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "is_cuda": true,
+        "warp_version": "1.19.0",
+        "triangle_count": 53544
+      },
+      "first": 0,
+      "last": 219,
+      "hz": 240,
+      "groups": [
+        {
+          "group": "primary",
+          "launch_source": "nybhprimary01",
+          "raw_sha256": "ea82fc404fb520928ca3e523e4d17a42d00cfc27295e7d92239b94bc707005e2",
+          "parent_packets": 867310,
+          "samples": 2741158,
+          "represented_l": 233.9028265906818,
+          "max_packet_error_l": 0.0,
+          "impact_count_including_preroll": 9860,
+          "active_samples": 65880666,
+          "probe": 2048,
+          "repeat_bitwise": true
+        },
+        {
+          "group": "traffic",
+          "launch_source": "nybhtraffic01",
+          "raw_sha256": "b6de98165fd31292ff695a5f740b209a4c220466410f2dfef0bd8375724258eb",
+          "parent_packets": 891833,
+          "samples": 2743694,
+          "represented_l": 314.0530715357527,
+          "max_packet_error_l": 0.0,
+          "impact_count_including_preroll": 13084,
+          "active_samples": 64785030,
+          "probe": 2048,
+          "repeat_bitwise": true
+        }
+      ],
+      "world_sha256": "f6419c3d8e12ae6f012ca4a62d19dfbbaa7f5a0553ceba449a50f9b48061b802",
+      "solver_sha256": "ba6eb51d971de86f246ce2b03dcd9c3fc50d9335148868fc8517e78ae6e43b83",
+      "export_sha256": "ddd0372f805dd263ae91c63ac407b7cf4e56b1e3e1f1d177eaf9f955862599cf",
+      "shower_sha256": "c37d67c753701f3903720879b13ef3a6b3f9f3e66ca28f64fdb24c4b3cef6567"
+    }
+  },
+  "views": {
+    "side": {
+      "tyre_fan": {
+        "min": 18429,
+        "mean": 19603.615384615383,
+        "median": 19564.0,
+        "peak": 20930,
+        "observations": 2038776
+      },
+      "tyre_mist": {
+        "min": 156526,
+        "mean": 171370.14423076922,
+        "median": 173783.0,
+        "peak": 187089,
+        "observations": 17822495
+      },
+      "tyre_total": {
+        "min": 175161,
+        "mean": 190973.75961538462,
+        "median": 193541.5,
+        "peak": 207512,
+        "observations": 19861271
+      },
+      "rain": {
+        "min": 24320,
+        "mean": 60174.42307692308,
+        "median": 60496.0,
+        "peak": 87182,
+        "observations": 6258140
+      },
+      "combined": {
+        "min": 217928,
+        "mean": 251148.1826923077,
+        "median": 253294.5,
+        "peak": 263720,
+        "observations": 26119411
+      },
+      "clip_frames": [
+        56,
+        159
+      ],
+      "frames": 104,
+      "race_s": [
+        13.88,
+        15.94
+      ],
+      "peak_combined_frame": 102,
+      "unique_rain_seeds": 333498,
+      "unique_spray": 1026091,
+      "unique_parents": 368132,
+      "represented_active_sample_l": 95.73070685300081,
+      "groups": {
+        "primary": {
+          "parents": 162154,
+          "fan": 64563,
+          "mist": 97591,
+          "trajectories": 454490,
+          "fan_trajectories": 64563,
+          "mist_trajectories": 389927,
+          "parent_l": 34.73531527929299,
+          "represented_active_sample_l": 34.71453682971514
+        },
+        "traffic": {
+          "parents": 205978,
+          "fan": 83795,
+          "mist": 122183,
+          "trajectories": 571601,
+          "fan_trajectories": 83795,
+          "mist_trajectories": 487806,
+          "parent_l": 61.08154435832694,
+          "represented_active_sample_l": 61.01617002328567
+        }
+      }
+    },
+    "onboard": {
+      "tyre_fan": {
+        "min": 32412,
+        "mean": 38159.6625,
+        "median": 38605.5,
+        "peak": 41184,
+        "observations": 6105546
+      },
+      "tyre_mist": {
+        "min": 497604,
+        "mean": 565745.4625,
+        "median": 572117.0,
+        "peak": 607969,
+        "observations": 90519274
+      },
+      "tyre_total": {
+        "min": 530183,
+        "mean": 603905.125,
+        "median": 610353.0,
+        "peak": 648854,
+        "observations": 96624820
+      },
+      "rain": {
+        "min": 87192,
+        "mean": 92550.49375,
+        "median": 92611.0,
+        "peak": 99311,
+        "observations": 14808079
+      },
+      "combined": {
+        "min": 619086,
+        "mean": 696455.61875,
+        "median": 702586.5,
+        "peak": 737597,
+        "observations": 111432899
+      },
+      "clip_frames": [
+        160,
+        319
+      ],
+      "frames": 160,
+      "race_s": [
+        2.4,
+        5.58
+      ],
+      "peak_combined_frame": 201,
+      "unique_rain_seeds": 1184178,
+      "unique_spray": 4187183,
+      "unique_parents": 1336372,
+      "represented_active_sample_l": 417.1918128947291,
+      "groups": {
+        "primary": {
+          "parents": 658535,
+          "fan": 180270,
+          "mist": 478265,
+          "trajectories": 2092281,
+          "fan_trajectories": 180270,
+          "mist_trajectories": 1912011,
+          "parent_l": 178.0023611942015,
+          "represented_active_sample_l": 177.92931650988612
+        },
+        "traffic": {
+          "parents": 677837,
+          "fan": 205042,
+          "mist": 472795,
+          "trajectories": 2094902,
+          "fan_trajectories": 205042,
+          "mist_trajectories": 1889860,
+          "parent_l": 239.380253932919,
+          "represented_active_sample_l": 239.26249638484296
+        }
+      }
+    }
+  },
+  "cut": {
+    "wet_centres": 264,
+    "unique_spray": 5213274,
+    "unique_parents": 1704504,
+    "unique_rain_seeds": 1517676,
+    "tyre_fan": {
+      "min": 18429,
+      "mean": 30849.704545454544,
+      "median": 36081.0,
+      "peak": 41184,
+      "observations": 8144322
+    },
+    "tyre_mist": {
+      "min": 156526,
+      "mean": 410385.48863636365,
+      "median": 535623.0,
+      "peak": 607969,
+      "observations": 108341769
+    },
+    "tyre_total": {
+      "min": 175161,
+      "mean": 441235.1931818182,
+      "median": 572054.0,
+      "peak": 648854,
+      "observations": 116486091
+    },
+    "rain": {
+      "min": 24320,
+      "mean": 79796.28409090909,
+      "median": 89182.5,
+      "peak": 99311,
+      "observations": 21066219
+    },
+    "combined": {
+      "min": 217928,
+      "mean": 521031.4772727273,
+      "median": 664233.5,
+      "peak": 737597,
+      "observations": 137552310
+    },
+    "peak_combined_frame": 201,
+    "peak_tyre_frame": 200
+  }
+}

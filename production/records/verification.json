@@ -1,0 +1,36 @@
+{
+  "verified": true,
+  "streams": [
+    {
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "50/1",
+      "duration": "30.000000",
+      "nb_frames": "1500"
+    },
+    {
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "r_frame_rate": "0/0",
+      "duration": "30.000000",
+      "nb_frames": "1408"
+    }
+  ],
+  "reused": 92,
+  "new": 1408,
+  "sha256": "b0ad382a49082d246591aa42a0d2cadc1347246bbbe471ed76b51527234cc3d3",
+  "unique_camera_images": 1500,
+  "frames": 1500,
+  "terrain_replacements": 341,
+  "unchanged_camera_images": 1159,
+  "terrain_workers": 15,
+  "terrain_sources": {
+    "verge": "ogstraightvaluesmasterverge02",
+    "crest": "ogstraightvaluesmastercrest02"
+  },
+  "lamp_pass_frames": 1120,
+  "lamp_response_frames": 861,
+  "checked_corrected_opening": 180,
+  "checked_original_base": 92
+}

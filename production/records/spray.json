@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "checks": {
+    "wet_and_loaded": true,
+    "both_populations": true,
+    "some_collisions": true,
+    "finite": true,
+    "bounded_lifetime": true,
+    "visible_from_opening": true,
+    "pre_roll": true,
+    "all_wheels": true
+  },
+  "seed": 20180408,
+  "integrated_hz": 240,
+  "requested_parcels_per_litre": 288.0,
+  "mask": "water.py",
+  "candidates": 5566464,
+  "results": {
+    "unloaded": 0,
+    "dry": 0,
+    "missed_road": 0,
+    "detached": 0,
+    "slow": 0,
+    "rate_rejection": 4871666,
+    "fan": 375664,
+    "mist": 319134
+  },
+  "emitted": 694798,
+  "emitted_per_wheel": [
+    [
+      43634,
+      43645,
+      57294,
+      58186
+    ],
+    [
+      30999,
+      32089,
+      41436,
+      42422
+    ],
+    [
+      38805,
+      39879,
+      51087,
+      52618
+    ],
+    [
+      34329,
+      35702,
+      45977,
+      46696
+    ]
+  ],
+  "order": [
+    44,
+    14,
+    31,
+    27
+  ],
+  "emission_violations": 0,
+  "ground_hits": 49631,
+  "retired_by_lifetime": 645167,
+  "physical_diameter_m": {
+    "count": 694798,
+    "min": 0.00022000026365276426,
+    "max": 0.0029999788384884596,
+    "median": 0.0012891469523310661,
+    "p95_abs": 0.0028289700858294964
+  },
+  "parcel_width_m": {
+    "count": 13892879,
+    "min": 0.0,
+    "max": 0.24010975658893585,
+    "median": 0.10755933821201324,
+    "p95_abs": 0.22774165868759155
+  },
+  "emitted_depth_mm": {
+    "count": 694798,
+    "min": 0.07521913200616837,
+    "max": 1.25,
+    "median": 0.33975306153297424,
+    "p95_abs": 0.6143043041229248
+  },
+  "first_live_frame": 0,
+  "last_live_frame": 1093,
+  "visible": {
+    "count": 1094,
+    "min": 3433.0,
+    "max": 24071.0,
+    "median": 12282.5,
+    "p95_abs": 20562.1
+  },
+  "frames": 1094,
+  "fps": 50,
+  "sampled_at": {
+    "0": 14824,
+    "100": 13513,
+    "120": 16118,
+    "305": 19404,
+    "306": 18645,
+    "1093": 12805
+  },
+  "preroll_s": 0.6499999999999999,
+  "skip_after_frames": [
+    305
+  ],
+  "sampled_particles": 13892879,
+  "device": "cuda:0",
+  "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "is_cuda": true,
+  "warp_version": "1.19.0",
+  "triangle_count": 53544,
+  "cache": "race.npz",
+  "contact_status": "PASS"
+}

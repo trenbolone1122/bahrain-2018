@@ -1,0 +1,21 @@
+{
+  "dry": "bhqbalance01",
+  "base": "0bd1c3c92d53b02b83cba7c27cf2304758d57543da480166449a92f13c64f3e8",
+  "root": "4a963e510d8ee96a02687191c927dd67d5f1e16e427834dc0925dc2516538288",
+  "view": "live",
+  "frames": 1061,
+  "size": [
+    1920,
+    1080
+  ],
+  "camera": "/World/ShotCam",
+  "clock_sha256": "d06ffb6fb8aae6e8dd099f95dbf9de6d0907d8e985eaef7817e8fa25eeeba043",
+  "camera_sha256": "aa358434f91789327c0e549a8cea11e11d1d00be4bc124709b14e5d4c0ffd588",
+  "pose_sha256": "e4feaa262274cb961af5b236822ea0c094ba6304ae7672fc7c18d3076d300761",
+  "same_camera_and_car_samples": 8488,
+  "groove_samples": 0,
+  "film": "cb1af5d51f5d4ac08fc11af0d8f4a4358d03f0a6949c4725069bec9bc1c345db",
+  "wheels": 16,
+  "halo": true,
+  "verified": true
+}

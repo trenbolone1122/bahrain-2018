@@ -1,0 +1,309 @@
+[
+  {
+    "name": "racepart01-00",
+    "range": [
+      0,
+      48
+    ],
+    "bases": [
+      "masterlive01a"
+    ],
+    "lamps": [
+      "lampopening01"
+    ]
+  },
+  {
+    "name": "racepart01-01",
+    "range": [
+      48,
+      112
+    ],
+    "bases": [
+      "masterlive01a"
+    ],
+    "lamps": [
+      "lampopening01"
+    ]
+  },
+  {
+    "name": "racepart01-02",
+    "range": [
+      112,
+      180
+    ],
+    "bases": [
+      "masterlive01a"
+    ],
+    "lamps": [
+      "lampopening01"
+    ]
+  },
+  {
+    "name": "racepart04-03",
+    "range": [
+      180,
+      266
+    ],
+    "bases": [
+      "masterlive01a"
+    ],
+    "lamps": [
+      "lamprushlive02"
+    ]
+  },
+  {
+    "name": "masterfinish06-part-04",
+    "range": [
+      266,
+      306
+    ],
+    "bases": [
+      "masterlive01a"
+    ],
+    "lamps": [
+      "lamprushlive02"
+    ]
+  },
+  {
+    "name": "racepart01-05",
+    "range": [
+      306,
+      368
+    ],
+    "bases": [
+      "masterlive01a"
+    ],
+    "lamps": [
+      "lamprushlive00"
+    ]
+  },
+  {
+    "name": "racepart01-06",
+    "range": [
+      368,
+      448
+    ],
+    "bases": [
+      "masterlivefast01-0",
+      "valueslive06-0",
+      "valueslive06-1",
+      "valueslive06-2",
+      "valueslive06-3"
+    ],
+    "lamps": [
+      "lamprushlive00"
+    ]
+  },
+  {
+    "name": "racepart01-07",
+    "range": [
+      448,
+      492
+    ],
+    "bases": [
+      "masterlivefast01-0"
+    ],
+    "lamps": [
+      "lamprushlive00"
+    ]
+  },
+  {
+    "name": "racepart01-08",
+    "range": [
+      492,
+      565
+    ],
+    "bases": [
+      "masterlivefast01-0"
+    ],
+    "lamps": []
+  },
+  {
+    "name": "racepart01-09",
+    "range": [
+      565,
+      640
+    ],
+    "bases": [
+      "masterlive01c",
+      "valueslive04-2",
+      "valueslive04-3"
+    ],
+    "lamps": []
+  },
+  {
+    "name": "racepart01-10",
+    "range": [
+      640,
+      720
+    ],
+    "bases": [
+      "masterlive01c"
+    ],
+    "lamps": []
+  },
+  {
+    "name": "terrainpart0202-11",
+    "range": [
+      720,
+      767
+    ],
+    "bases": [
+      "masterverge02a-0",
+      "masterverge02a-1"
+    ],
+    "lamps": [
+      "lamprushlive01"
+    ]
+  },
+  {
+    "name": "terrainpart0202-12",
+    "range": [
+      767,
+      850
+    ],
+    "bases": [
+      "masterverge02a-1",
+      "masterverge02a-2",
+      "masterverge02a-3",
+      "masterverge02b-0",
+      "masterverge02b-1"
+    ],
+    "lamps": [
+      "lamprushlive01"
+    ]
+  },
+  {
+    "name": "terrainpart0202-13",
+    "range": [
+      850,
+      914
+    ],
+    "bases": [
+      "masterverge02b-1",
+      "masterverge02b-2",
+      "masterverge02c-0",
+      "masterverge02c-1"
+    ],
+    "lamps": [
+      "lamprushlive01"
+    ]
+  },
+  {
+    "name": "terrainpart0202-14",
+    "range": [
+      914,
+      990
+    ],
+    "bases": [
+      "mastercrest02ra-0",
+      "mastercrest02ra-1",
+      "masterverge02c-1",
+      "masterverge02c-2"
+    ],
+    "lamps": [
+      "lamprushlive01"
+    ]
+  },
+  {
+    "name": "terrainpart0202-15",
+    "range": [
+      990,
+      1061
+    ],
+    "bases": [
+      "mastercrest02ra-1",
+      "mastercrest02ra-2",
+      "mastercrest02rb-0",
+      "mastercrest02rb-1"
+    ],
+    "lamps": [
+      "lamprushlive01"
+    ]
+  },
+  {
+    "name": "racepart01-16",
+    "range": [
+      1061,
+      1125
+    ],
+    "bases": [
+      "masterride01-0"
+    ],
+    "lamps": [
+      "lamprushride00"
+    ]
+  },
+  {
+    "name": "racepart01-17",
+    "range": [
+      1125,
+      1208
+    ],
+    "bases": [
+      "bhpairridea01",
+      "bhpairrideb01",
+      "masterride01-0"
+    ],
+    "lamps": [
+      "lamprushride00"
+    ]
+  },
+  {
+    "name": "racepart02-18",
+    "range": [
+      1208,
+      1296
+    ],
+    "bases": [
+      "masterride01-0",
+      "masterridefast01-0",
+      "masterridefast01-1"
+    ],
+    "lamps": [
+      "lamprushride01"
+    ]
+  },
+  {
+    "name": "racepart03-19",
+    "range": [
+      1296,
+      1354
+    ],
+    "bases": [
+      "masterride01-1"
+    ],
+    "lamps": [
+      "lamponsplit00",
+      "lamponsplit01",
+      "lamponsplit02",
+      "lamprushride01"
+    ]
+  },
+  {
+    "name": "racepart01-20",
+    "range": [
+      1354,
+      1425
+    ],
+    "bases": [
+      "masterride01-1"
+    ],
+    "lamps": [
+      "lamprushride02"
+    ]
+  },
+  {
+    "name": "racepart01-21",
+    "range": [
+      1425,
+      1500
+    ],
+    "bases": [
+      "masterride01-1"
+    ],
+    "lamps": [
+      "lamprushride02"
+    ]
+  }
+]

@@ -1,0 +1,502 @@
+{
+  "samples": 2719,
+  "first_s": -4.0,
+  "last_s": 18.65,
+  "hz": 120.00000000000682,
+  "wheels": 16,
+  "dimensions_m": {
+    "loaded_radius": [
+      [
+        0.32741,
+        0.32741,
+        0.326835,
+        0.326835
+      ],
+      [
+        0.32741,
+        0.32741,
+        0.326835,
+        0.326835
+      ],
+      [
+        0.32741,
+        0.32741,
+        0.326835,
+        0.326835
+      ],
+      [
+        0.32741,
+        0.32741,
+        0.326835,
+        0.326835
+      ]
+    ],
+    "tread_width": [
+      [
+        0.305,
+        0.305,
+        0.405,
+        0.405
+      ],
+      [
+        0.305,
+        0.305,
+        0.405,
+        0.405
+      ],
+      [
+        0.305,
+        0.305,
+        0.405,
+        0.405
+      ],
+      [
+        0.305,
+        0.305,
+        0.405,
+        0.405
+      ]
+    ]
+  },
+  "thresholds": {
+    "minimum_load_N": 1.0,
+    "float_m": 0.018,
+    "penetration_m": 0.024,
+    "free_rolling_mps": 8.0,
+    "slip_fraction": 0.08,
+    "contiguous_s": 0.075
+  },
+  "ray_count": 130512,
+  "ray_hits": 130512,
+  "ray_hits_by_surface": {
+    "asphalt": 130512,
+    "kerb": 0,
+    "apron": 0
+  },
+  "loaded_samples": 43504,
+  "unloaded_samples": 0,
+  "loaded_without_road": 0,
+  "loaded_gap_m": {
+    "count": 43504,
+    "min": -0.0025995969772338867,
+    "max": 0.00010803341865539551,
+    "median": -0.00019633769989013672,
+    "p95_abs": 0.0014133109943941236
+  },
+  "centre_gap_m": {
+    "count": 43504,
+    "min": -0.0003409385681152344,
+    "max": 0.00021657347679138184,
+    "median": -5.953013896942139e-05,
+    "p95_abs": 0.00010972761083394289
+  },
+  "free_rolling_slip_fraction": {
+    "count": 18182,
+    "min": -0.010316734328409584,
+    "max": 0.00354682734866923,
+    "median": -0.0004431831284123274,
+    "p95_abs": 0.0015464284061758576
+  },
+  "free_rolling_speed_error_mps": {
+    "count": 18182,
+    "min": -0.2181030283587262,
+    "max": 0.3249728887867036,
+    "median": -0.027842667979690816,
+    "p95_abs": 0.04776435545646862
+  },
+  "per_wheel": {
+    "44/FL": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.001686781644821167,
+        "max": 1.0848045349121094e-05,
+        "median": -0.00021153688430786133,
+        "p95_abs": 0.0012617611791938543
+      },
+      "free_slip_fraction": {
+        "count": 2276,
+        "min": -0.006195248284397156,
+        "max": 0.0004028096779328418,
+        "median": -0.0004596766525297722,
+        "p95_abs": 0.0013481236523661142
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "44/FR": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.001715242862701416,
+        "max": 9.232759475708008e-05,
+        "median": -0.0002041161060333252,
+        "p95_abs": 0.0013216374209150672
+      },
+      "free_slip_fraction": {
+        "count": 2276,
+        "min": -0.010316734328409584,
+        "max": 0.0005275141222373081,
+        "median": -0.000462783538658397,
+        "p95_abs": 0.0011886077990581631
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "44/RL": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.0023633837699890137,
+        "max": 4.9740076065063477e-05,
+        "median": -0.000247955322265625,
+        "p95_abs": 0.0016870454419404268
+      },
+      "free_slip_fraction": {
+        "count": 11,
+        "min": -0.004490271542395458,
+        "max": 0.003413618803249009,
+        "median": -0.0006350344957022474,
+        "p95_abs": 0.00411120918486721
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "44/RR": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.0024717748165130615,
+        "max": 6.0111284255981445e-05,
+        "median": -0.00026428699493408203,
+        "p95_abs": 0.001755441422574222
+      },
+      "free_slip_fraction": {
+        "count": 11,
+        "min": -0.005643704472631954,
+        "max": 0.00354682734866923,
+        "median": -0.00051861237076123,
+        "p95_abs": 0.005110465777543299
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "14/FL": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.0019429922103881836,
+        "max": 9.21785831451416e-05,
+        "median": -0.00017198920249938965,
+        "p95_abs": 0.0012434122618287802
+      },
+      "free_slip_fraction": {
+        "count": 2222,
+        "min": -0.005325576026350441,
+        "max": 0.0005258784220300893,
+        "median": -0.00043201157100842354,
+        "p95_abs": 0.0018241371304733463
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "14/FR": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.0017526447772979736,
+        "max": 6.753206253051758e-05,
+        "median": -0.00017315149307250977,
+        "p95_abs": 0.0012488081119954586
+      },
+      "free_slip_fraction": {
+        "count": 2222,
+        "min": -0.005486429920704864,
+        "max": 0.0005223014345704918,
+        "median": -0.00042957117413447324,
+        "p95_abs": 0.0015723288820801598
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "14/RL": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.0025995969772338867,
+        "max": 6.99460506439209e-05,
+        "median": -0.0001939833164215088,
+        "p95_abs": 0.0017033633776009083
+      },
+      "free_slip_fraction": {
+        "count": 47,
+        "min": -0.0033845954945598876,
+        "max": 0.0032208121707638414,
+        "median": 0.0002154636389112939,
+        "p95_abs": 0.0029052331617889656
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "14/RR": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.0025267302989959717,
+        "max": 3.838539123535156e-05,
+        "median": -0.00019407272338867188,
+        "p95_abs": 0.001724837813526392
+      },
+      "free_slip_fraction": {
+        "count": 47,
+        "min": -0.0039141719445549665,
+        "max": 0.0023716902624599818,
+        "median": 0.0002127960738157313,
+        "p95_abs": 0.0028551546241494578
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "31/FL": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.0017361044883728027,
+        "max": 1.0728836059570312e-06,
+        "median": -0.00019165873527526855,
+        "p95_abs": 0.0010470767738297582
+      },
+      "free_slip_fraction": {
+        "count": 2201,
+        "min": -0.005210839900823192,
+        "max": 0.0004989390305876779,
+        "median": -0.0004313152447518364,
+        "p95_abs": 0.0019428917308115627
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "31/FR": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.0017084479331970215,
+        "max": 9.265542030334473e-05,
+        "median": -0.0001951158046722412,
+        "p95_abs": 0.001057755551300943
+      },
+      "free_slip_fraction": {
+        "count": 2201,
+        "min": -0.005341882608314166,
+        "max": 0.000508001222923938,
+        "median": -0.0004375336060716671,
+        "p95_abs": 0.0016177573860764107
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "31/RL": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.0022668838500976562,
+        "max": 7.50124454498291e-05,
+        "median": -0.00023660063743591309,
+        "p95_abs": 0.0014617989072576165
+      },
+      "free_slip_fraction": {
+        "count": 49,
+        "min": -0.003583002993012456,
+        "max": 0.0028031855793997445,
+        "median": 0.0011334508606731482,
+        "p95_abs": 0.0027655547230624722
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "31/RR": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.0022516846656799316,
+        "max": 5.02467155456543e-05,
+        "median": -0.00024241209030151367,
+        "p95_abs": 0.0015080420998856425
+      },
+      "free_slip_fraction": {
+        "count": 49,
+        "min": -0.004142722224145656,
+        "max": 0.002812211480752735,
+        "median": 0.0013284987379462041,
+        "p95_abs": 0.00299021839129188
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "27/FL": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.00153312087059021,
+        "max": 8.20159912109375e-05,
+        "median": -0.0001824498176574707,
+        "p95_abs": 0.0011531852651387453
+      },
+      "free_slip_fraction": {
+        "count": 2257,
+        "min": -0.006229399257181866,
+        "max": 0.0005270215713529356,
+        "median": -0.0004387155501580689,
+        "p95_abs": 0.0012658491853831978
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "27/FR": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.0015901625156402588,
+        "max": 0.00010225176811218262,
+        "median": -0.00018331408500671387,
+        "p95_abs": 0.0011741149937734008
+      },
+      "free_slip_fraction": {
+        "count": 2257,
+        "min": -0.007798297074787744,
+        "max": 0.0005306513917951821,
+        "median": -0.0004551521614630526,
+        "p95_abs": 0.0013836347224524647
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "27/RL": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.002361983060836792,
+        "max": 0.00010803341865539551,
+        "median": -0.00019916892051696777,
+        "p95_abs": 0.0017264960333704948
+      },
+      "free_slip_fraction": {
+        "count": 28,
+        "min": -0.004475678233550216,
+        "max": 0.003466613861015004,
+        "median": -0.0008640743613718906,
+        "p95_abs": 0.0041736237207266975
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    },
+    "27/RR": {
+      "loaded_ticks": 2719,
+      "unloaded_ticks": 0,
+      "loaded_gap_m": {
+        "count": 2719,
+        "min": -0.002384871244430542,
+        "max": 8.362531661987305e-05,
+        "median": -0.00020056962966918945,
+        "p95_abs": 0.0017528109019622207
+      },
+      "free_slip_fraction": {
+        "count": 28,
+        "min": -0.005648944343630871,
+        "max": 0.00248418937552828,
+        "median": -0.000812831285854238,
+        "p95_abs": 0.005226647875504628
+      },
+      "flagged_ticks": {
+        "missed_road": 0,
+        "floating_m": 0,
+        "penetration_m": 0,
+        "slip_fraction": 0
+      }
+    }
+  },
+  "persistent": [],
+  "status": "PASS",
+  "device": "cuda:0",
+  "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "is_cuda": true,
+  "warp_version": "1.19.0",
+  "triangle_count": 53544,
+  "cache": "race.npz",
+  "road": "road.npz"
+}

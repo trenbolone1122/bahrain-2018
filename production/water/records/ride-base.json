@@ -1,0 +1,21 @@
+{
+  "dry": "bhqdetail02",
+  "base": "921d8b4f3d21ada2ed4e92e25fc36460d4889b1f0f9e732ef440410e1eabca35",
+  "root": "82a511000f25c6701cad81ca3bd1f78bc0873b5fb30346ca400c0c04a2a3e202",
+  "view": "ride",
+  "frames": 439,
+  "size": [
+    2688,
+    1512
+  ],
+  "camera": "/World/Cars/W09_44/ReplayCam",
+  "clock_sha256": "f4409058c551278a0085b67bd1b4071dd1f3c794dc2c30d1025ffc56d9cfbccb",
+  "camera_sha256": "c5cf43f85ccdad3f5397c6e457a5c989c409db47ee488a6178f9d7f1f0f080af",
+  "pose_sha256": "6ce22f48b9c5b7653b9b94648e7b551d4be77cc77f086825fbf82f68252171ea",
+  "same_camera_and_car_samples": 3512,
+  "groove_samples": 22021,
+  "film": "cb1af5d51f5d4ac08fc11af0d8f4a4358d03f0a6949c4725069bec9bc1c345db",
+  "wheels": 16,
+  "halo": true,
+  "verified": true
+}

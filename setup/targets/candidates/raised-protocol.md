@@ -1,0 +1,11 @@
+# Fixed-mount S4 camera experiment
+
+The baseline is the reviewed `zoom` lens with the now stationary Edition candidate (761.10, 51.46, 4.62), −23.21°, 24.74 × 1.88 m. Preserve every source row outside S4, both clocks, cuts, the four-car solve, shutter, ad phase, all scene geometry and the amount of motion blur. Only one fixed camera station, pan, tilt, roll and focal calibration may change. No screen-space shifts or moving the station during the shot.
+
+Use only `training.csv`, optional extra paint and sign readings on the same training frames, the previously measured Edition fitting rows and smoothness priors for fitting. The existing `reserved.csv` and `../withheld.csv` were already reviewed on the previous candidates. Do not fit these or the yellow T2 stress-test rows from `boards.csv`. Compare with the original and zoom cameras on those observations and on the original clock. Do not optimize against the continuous LED-title scan.
+
+Reserve frames **732, 767, 782, 803, 823, 841, 852, 863, 876, 887, 901, 914, 927, 938, 951** for a fresh check of car and paint accuracy after fixing the new camera controls. Measure source axle-contact midpoints in front views, visible outer hubs later, and paint boundaries where clear. These features on these frames are untouched by this refinement, not independent of the historical race calibration. The LED title alone was scanned earlier on every usable frame.
+
+Use centre-frame projections at 1,920 × 1,080 against the unchanged physfit02 cache, with Euclidean error per point, nearest-curve distance on paint and corresponding same-frame gap-vector errors. Test shutter poses in USD as well as scene-anchor errors. A fitted projected point may be invisible, and this check cannot evaluate shading, optical blur, compositing, depth ordering or a corrected render.
+
+Frozen before the new car/paint readings: `raised.py` SHA-256 `fb589d961dec09c9bb7378d6fa1ef09d772273e67789397a85f83e01c6ba2d2a`; generated CSV SHA-256 `54695540b0fcc2645a5efc65ea16be1f662934dd6c7ae4475b45ac74f6c4d184`. Additional in-fit manual title readings on 741,760,779,800,820,838,850,855 and in-fit paint crossings are in `fit_raised.py`. Station, knots and constraints are fixed. The source remains unmodified.

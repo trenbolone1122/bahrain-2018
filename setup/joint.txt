@@ -1,0 +1,4 @@
+-r roots.txt
+newton==1.9.0
+warp-lang==1.19.0
+scipy==1.15.3

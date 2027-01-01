@@ -1,0 +1,58 @@
+{
+  "mode": "cpu",
+  "rows": 67584,
+  "groups": [
+    {
+      "view": "side",
+      "group": "primary",
+      "unique": 13125,
+      "observations": 13312,
+      "absent": 0,
+      "max_m": 0.0004914969904348254,
+      "p99_m": 1.52587890625e-05,
+      "max_m_s": 0.0014672400429844856,
+      "p99_m_s": 1.6341527953045443e-05
+    },
+    {
+      "view": "onboard",
+      "group": "primary",
+      "unique": 20377,
+      "observations": 20480,
+      "absent": 0,
+      "max_m": 9.200270142173395e-05,
+      "p99_m": 3.052223473787308e-05,
+      "max_m_s": 0.0001733124372549355,
+      "p99_m_s": 1.986695860978216e-05
+    },
+    {
+      "view": "side",
+      "group": "traffic",
+      "unique": 13131,
+      "observations": 13312,
+      "absent": 0,
+      "max_m": 0.00015904360043350607,
+      "p99_m": 9.359702744404785e-06,
+      "max_m_s": 0.0007542628445662558,
+      "p99_m_s": 2.446738835715223e-05
+    },
+    {
+      "view": "onboard",
+      "group": "traffic",
+      "unique": 20389,
+      "observations": 20480,
+      "absent": 0,
+      "max_m": 9.195542224915698e-05,
+      "p99_m": 1.526065170764923e-05,
+      "max_m_s": 0.00010805386409629136,
+      "p99_m_s": 1.8431323042022996e-05
+    }
+  ],
+  "kernel_sha256": "1cc9a9b1e5dadf7de6d9f38f4a9912fd0b89f026f532cdee557a4ac97ca84e16",
+  "device": {
+    "device": "cpu",
+    "device_name": "x86_64",
+    "is_cuda": false,
+    "warp_version": "1.19.0",
+    "triangle_count": 53544
+  }
+}

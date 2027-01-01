@@ -1,0 +1,5 @@
+# Verified Newton + Warp package pins for /env/joint (RTX PRO 6000 Blackwell, CUDA 13, Ubuntu 24.04, Python 3.12)
+# Active remote /env/joint runtime verified with newton==1.9.0 and warp-lang==1.19.0.
+newton==1.9.0
+warp-lang>=1.19.0,<1.21
+numpy>=1.26,<3

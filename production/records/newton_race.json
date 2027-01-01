@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "out_npz": "/work/jobs/linksrace01/race_links.npz",
+  "out_npz_bytes": 28803290,
+  "total_wall_sec": 634.36,
+  "audit": {
+    "passed": true,
+    "frames": 2719,
+    "cars": [
+      44,
+      14,
+      31,
+      27
+    ],
+    "asset_ids": [
+      "W09_44",
+      "MCL33_14",
+      "VJM11_31",
+      "RS18_27"
+    ],
+    "corners_solved": [
+      "FL",
+      "FR",
+      "RL",
+      "RR"
+    ],
+    "max_length_error_m": 9.491652849558108e-05,
+    "max_length_error_mm": 0.09491652849558108,
+    "max_world_length_error_m": 9.491652851933985e-05,
+    "max_world_length_error_mm": 0.09491652851933985,
+    "stored_length_error_m": 9.491652849558108e-05,
+    "max_joint_error_m": 4.998856098314379e-05,
+    "max_joint_error_mm": 0.04998856098314379,
+    "max_compression_error_m": 2.660184652982997e-05,
+    "max_compression_error_mm": 0.02660184652982997,
+    "max_steer_error_rad": 0.0002563060485435975,
+    "max_steer_error_deg": 0.014685254845223338,
+    "max_quat_norm_error": 2.220446049250313e-16,
+    "max_world_transform_consistency_m": 0.0,
+    "solver_meta": {
+      "newton_version": "1.9.0",
+      "warp_version": "1.19.0",
+      "device_requested": "cuda:0",
+      "device_alias": "cuda:0",
+      "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "is_cuda": true,
+      "arch": 120,
+      "solver": "newton.solvers.SolverXPBD",
+      "xpbd_iterations": 80,
+      "joint_linear_relaxation": 0.25,
+      "joint_angular_relaxation": 0.25,
+      "joint_linear_compliance": 0.0,
+      "joint_angular_compliance": 0.0,
+      "sim_dt": 0.008333333333333333,
+      "joint_tol_m": 5e-05,
+      "comp_tol_m": 5e-05,
+      "steer_tol_rad": 0.0002,
+      "use_cuda_graph": false,
+      "num_corners": 16,
+      "physx_source": "/work/jobs/physfit02/race.npz",
+      "manifest_source": "/src/cars/manifest.json",
+      "frames": 2719,
+      "stride": 1,
+      "init_sec": 3.1214,
+      "solve_sec": 629.6718,
+      "avg_outer_iters": 2.949,
+      "avg_xpbd_passes": 6.369
+    }
+  },
+  "per_corner": {
+    "FL": {
+      "max_length_error_mm": 0.08391560797937903,
+      "max_joint_error_mm": 0.04998856098314379,
+      "max_compression_error_mm": 0.02660184652982997,
+      "max_steer_error_deg": 0.014685254845223338,
+      "peak_rocker_angle_deg": 5.070822457164967,
+      "peak_rack_slide_mm": 24.375006914138797,
+      "peak_upright_steer_deg": 15.852052092372357
+    },
+    "FR": {
+      "max_length_error_mm": 0.08316093580884587,
+      "max_joint_error_mm": 0.049955418348148366,
+      "max_compression_error_mm": 0.02374731449903203,
+      "max_steer_error_deg": 0.013716836541455734,
+      "peak_rocker_angle_deg": 5.229061352247263,
+      "peak_rack_slide_mm": 28.273842871189114,
+      "peak_upright_steer_deg": 15.855975964978551
+    },
+    "RL": {
+      "max_length_error_mm": 0.09491652849558108,
+      "max_joint_error_mm": 0.04998534367144865,
+      "max_compression_error_mm": 0.022532159365686033,
+      "max_steer_error_deg": 0.0,
+      "peak_rocker_angle_deg": 10.905950343863974,
+      "peak_rack_slide_mm": 0.0,
+      "peak_upright_steer_deg": 0.07302249807271094
+    },
+    "RR": {
+      "max_length_error_mm": 0.0949111305178496,
+      "max_joint_error_mm": 0.04996740305544188,
+      "max_compression_error_mm": 0.023115685306518766,
+      "max_steer_error_deg": 0.0,
+      "peak_rocker_angle_deg": 10.788497242071129,
+      "peak_rack_slide_mm": 0.0,
+      "peak_upright_steer_deg": 0.07218220500361537
+    }
+  },
+  "input_ranges": {
+    "compression_min_mm": -8.501114310747651,
+    "compression_max_mm": 33.82975970296684,
+    "front_steer_min_deg": -15.85736162052617,
+    "front_steer_max_deg": 5.84657021254463
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "surface_sha256": "31ad8c3e219486a1a3c9d5422a8bfcae3b73cbcc952cd313166e684087157b33",
+  "triangles": 53544,
+  "median_error_m": 0.0004250208536782374,
+  "p90_error_m": 0.0019408861796062827,
+  "height_sha256": "cef36459ce28b1d0b712d039656bab0c0169a512ce2cf06b8f0fc0ded9292c8d",
+  "apron": "bh::ground from the original track header",
+  "spacing_m": 0.25,
+  "track_sha256": "f1b21fd49f82734cedf1a77a7e2314eec1589c5b7ff2ead7679cadbf52405b27"
+}

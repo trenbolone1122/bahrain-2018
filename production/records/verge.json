@@ -1,0 +1,58 @@
+{
+  "resolution": [
+    4096,
+    4096
+  ],
+  "counts": {
+    "ASPHALT": 208,
+    "TURF": 45,
+    "RUNOFF": 6,
+    "ROADPAINT": 13
+  },
+  "kerb": {
+    "edge_vertices": 190,
+    "edge_faces": 192,
+    "mat_vertices": 578,
+    "mat_faces": 832,
+    "block_vertices": 1649,
+    "block_faces": 1670,
+    "support_meshes": 21,
+    "support_faces": 190
+  },
+  "kerb_sha256": "8e6ba49318f30e2929a900d4a386a9c7c9d917bfcb5528d30a168b24b13b6bdc",
+  "base_sha256": "516f855a7a9816d55bbedd24b57fe7f6fbc5f2a5b01bfa977d0202d5dbd8f27b",
+  "sha256": "78e6a82040a6429cf0a88ce665ff1a893cdd53fd5bc4bbd43a864bf063a2cb3f",
+  "tiles": {
+    "Runoff.png": "7b7719a9fe5b3d0979ee4fceeae665bf4824b023e0865d70e074cf547d95c26e",
+    "Turf.png": "8a34d3b2909e374e4729a09c5fdb51d46cf9c5c4fd79e8038103148a83bea0b9"
+  },
+  "physics": {
+    "physics": "b042619bc462776bc6583934c7edb4cd128731f8b7f0f931b94bed2a543475ab",
+    "links": "40b6f5cbe3a5fce2f73a3f20a4ba87da9a0d4cfce5e13cf193adab8896269c9c",
+    "manifest": "4d589d51bb39fea166f872084bc0cb7e59d41cf3af6e1f2fd969fd1bd39abe7e",
+    "cameras": "27bae6e5479f0def1013922a6658cdf32fd970bba718d4ef346cc23b13cea432"
+  },
+  "settings": {
+    "lane": 0,
+    "lanes": 1
+  },
+  "geometry_stage": "ogstraightvaluesmasterverge01",
+  "geometry_sha256": "2db9f06ed28ace31289e3d204914d5306aa9a9300c8d2436df9eb4b9f3187edb",
+  "new_lights": 1,
+  "diffuse_fill": {
+    "path": "/World/Bounce/Verge",
+    "intensity": 2.5,
+    "specular": 0.0,
+    "ghostFactor": 0.0,
+    "receivers": [
+      "/World/Track/Circuit/Geometry",
+      "/World/Track/Pavement/Geometry"
+    ]
+  },
+  "lighting_options": {
+    "kind": "verge",
+    "power": 2.5,
+    "lane": 0,
+    "lanes": 1
+  }
+}

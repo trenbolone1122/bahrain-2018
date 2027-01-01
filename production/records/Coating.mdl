@@ -1,0 +1,9 @@
+mdl 1.7;
+import ::df::*;
+import ::tex::*;
+import ::state::*;
+export material PaintedLine(uniform texture_2d paint = texture_2d()) =
+let {
+    color pigment=tex::lookup_color(paint, float2(state::texture_coordinate(0).x,state::texture_coordinate(0).y));
+    bsdf substrate=df::diffuse_reflection_bsdf(tint:pigment,roughness:0.4);
+} in material(surface:material_surface(scattering: df::weighted_layer(weight: 0.04,layer: df::microfacet_ggx_smith_bsdf(roughness_u: 0.4624,roughness_v: 0.4624,tint:color(1.0)),base:substrate)));
